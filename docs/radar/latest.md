@@ -1,19 +1,16 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-11-29 13:17 UTC · public web sources only_
+_Updated 2026-11-29 22:39 UTC · public web sources only_
 
 ## AI / DC
 
-- [DIGITALEUROPE names 40 nominees for its 2027 Future Unicorn and Dual-Use Technology Awards - Dealroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjBHUFNsNy1kT2l3OEhaRjA5WnNTb2laVWU3dmJVMFl2ME9RUjlBS3lnVnZQS3lXYm5hVnJMSnltYm4zcElkcWZtel9aTnRHNWFhR295emY0eGpNdlVaQUtKTlR0bHJNOHBMbm1jYXE0ZzB6blZpWnNrNlF3OTJfZXRQTUp0clFFZnpRdzVCMnl3NDFvRnFsb0w5cFJud01ObnZF?oc=5) · 2026-11-24 — Dealroom
-- [PubConcierge, Largest IPv4 Leasing Provider, Expands to 28 New Markets for AI - The Detroit News](https://news.google.com/rss/articles/CBMiywFBVV95cUxOWFFoZGFTUDZlbFpkNHY1V2kyb2dGY3kxbHI4T3B4RGtlVk5Ka3V1bzgxWVdPUkRrZmhhazR6UzN6SEhYV0tMMjZ0a2p5QkJkQktXUHhYcThlckl5WUpRVnZTaVl0UjU0a210blJkMHhJNmVJajFvT3M2YzdpZWdkSk14d0dTZ3NTLVNxX3hJLVJOTTRpdDdqc1JoNEMxZVlZNjJEQm9JajRNUXJfU2NPb3FycXQyZ1k5M1B6c2Q3SEt6eldYNkxjSU1qTQ?oc=5) · 2026-11-19 — The Detroit News
 - [What makes the North Sea attractive to telecoms companies? - Capacity Media](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNEhwdDI2YWFwOGI1VmNTb3BBcWFBTWFFQVdxd3JNWEFrNmR1cUFkZG0yQi1ndlptcGoybEVzQ09wRE12SFdwVFZ4ZGhUZ19IRWdVdlNSSDFYSFUtSzhuVzhBakxDM1RPTTRuY0Ewa2pjVlpOdm9LZlFjTEYwQVZrenBnd0F3VHBBV1F1Qk84OW5DMmpr?oc=5) · 2026-11-17 — Capacity Media
-- [US Senate advances bill to fast-track data center permits - ET Datacenters](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPem1IOGZhVHRuaUIxbUFzSzhlcXZIandIZUlmVlI2QjI1aTRrXzFlQ2RoZmxDc0EzX1Z6WndsYTZfTFRmSEhLSERraWtKaERrN0ZQQ3VDU0VRQ2RQVGxrNk5pdWE0NFEzM2s4dHNZUUdKV1MwNHE5VDlGQWtoQjZxM2JCZzNHT09FTEZOODh1dE5DczFWdHE0X1g2U2NaMjUxYzNDbjJyS2J5OW1odHR2V2szckFPWWlGdzE5OFFJZkN4ekdoOUR2QTNpVEIzVENCa0Z2ctIB2gFBVV95cUxNZ2FQLVVOVWpyRTg3Q1JINjNhLTc5d01DOXNkdTZxYkJiYzJzcnNzaElEZTF1VXRNdXpFNTdnbDZjZGJIS3doMGJ3eWlDX2ozYmNVSVV2ZjMwbXNyaXJTUUMyLVNfVmxEUnJWT3NudmpZeDUzaTJqZ3VENW5abXE2cEZLeTZiXzVWYVlvbElXSkJEV1pmakg2aHJVNFZtUnZ5VkRVU2JGOENzT1FWZnFGa2ZpTmg4b0dISGtkdUUwVl9hZmZPMTQzSldFWk5VZnBXS1BrQVV6ZTNGZw?oc=5) · 2026-11-11 — ET Datacenters
+- [Armada and Johnson Controls Begin Dublin AI Data Center Production - Securities.io](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbHYtMlVMQkQ4ejFITHlEeC1weTNVajVxVGtnUm9yWVRJQjE3ZWh4RUtwQnhybE9qa01wQ1ZocXZxQmJnQ29lRjR1QjZGVzhPOHhJWFRkSFNXSS1rLUdROWY3Rk02d3pyMjg0YlVIc1BtQ2Y4T1plY19xaWJxa0FiSzBrem5lV21sRTdlQ3FxdVhvX0wzX1BURQ?oc=5) · 2026-11-11 — Securities.io
 - [Norway pauses data centre grid access, plans licensing - ET Datacenters](https://news.google.com/rss/articles/CBMizwFBVV95cUxQYlhSTFVaYUpuR29wUjVjdmJqLW1NOXVhZ0VzQml1SEJWQ052OERwYmw2LVU3UE9FS19YdVlFeWVfRGFXWmJYTVAxLUc5TmVSa1ljRXhJMmR2dVhuSkMxUGw1elN1S01uMGZiYXp6c2lFb2hzdHc2VDBWQWZsSzctVDdvZG1fSlJsQl9yT0l4UnRjM1VKV3JSZnZNRENEWXZPQ05pNVhmLWl2RFVlUXE1OGNFQUR4eWpNWTNqX0xKUEFZRXVoaDgyTXZnWVAxUk3SAdQBQVVfeXFMTTMzX3BYbjdIZWxVX1hkNXNTM3o2VDFwU1hBM01JN3JVdU95S3dhS0JodUpybHMtbUszUi02Tkp3aUdWSzdwVjNtdG5ITUstRVVlT2I2VXhKWEdPQ25RSGVQQ3ZpZTdQekl3amM1dnRfOXB4bGVOTy1XUVBzX0J2eV9IOFM0dUIteVhuM290bUhjbjg3NlB6b05QQnd3QTRFdFR1X3E1ck80cDVKaDVNOE5QMXpJY2tIeDgwNERQOUJScGhtTjFQNHZRWEZjVmV6cVdDMnU?oc=5) · 2026-11-10 — ET Datacenters
 
 ## Telecom
 
 - [Telia wins contract with Norway's NAV - www.marketscreener.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjFXZ2xhcXI4b0xVWkk0bjRPVV8yMkdtYTB4RVY2TTBPeXBpcVU1ZEljZVpldS1DUzA0Q1lqR3A0WENsX0ptNWl0UDRHZ2V4UmVVOHpya2xjVkNEcTRKQzRULWQwZTFmTUhBY25NVlFIbnU0cnFPWmJqR0pPZDVxSnhfQTNjN2JqTUNwcG9WNEk3S1pD?oc=5) · 2026-11-25 — www.marketscreener.com
-- [Telia to acquire Nordic MVNO Telavox's customer base for $381m - Data Center Dynamics](https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0FKUGlROVJwenl4bDBRRXREV3BkLWZCdVJlV3RMdm9JUXI0Z0d2bmV4T1FFdHBBdTBMcXliRWg1dUNCeG53ckswTHk5TmhmSk5KTjlSeFlfRnlXbFQzLV96T1VyVElxNVJ3eVpITHhrRV9lMnF3UW5UcWxyY2lkdFRBOVRPd1dtQzdMN3NlME9VcWM?oc=5) · 2026-11-12 — Data Center Dynamics
 
 ## Regulation
 
