@@ -8,60 +8,37 @@ X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
 UID:da24b7fab2a4108151c6676116efbaad8909cb8f@globeair.com
-DTSTAMP:20261130T224824Z
+DTSTAMP:20261201T112538Z
 DTSTART:20261201T184000Z
 DTEND:20261201T195500Z
 SUMMARY:Barcelona → Madrid
 LOCATION:Barcelona
-DESCRIPTION:Price: €1\,290\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: BCN → MAD\nSource: GlobeAir\nOriginal price: €8\
- ,900\nCurrent price: €1\,290 (–86%)\n(whole jet\, max. 4 pax)\n\nFlight#
- : GAC927Z\nFBO: AviaVIP\n\nBook now:\nhttps://fly.globeair.com/el/da24b7
- fa\n\nPlease note: All empty leg flights are subject to schedule change!
- \n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\nTotal flig
- ht time: 75 minutes\nDistance: 260 miles\n\nContact us 24/7\nWhatsApp: h
- ttps://wa.me/437221727400\nPhone: +437221727400\nEmail: customercare@glo
- beair.com\nBooking / source: https://fly.globeair.com/el/da24b7fa\nEmpty
- -leg schedules can change or disappear at short notice. Confirm with the
-  operator/broker before making connecting travel plans.
+DESCRIPTION:Price: €990\nAircraft: Cessna Citation Mustang\nCapacity: 4 p
+ assengers\nAirports: BCN → MAD\nSource: GlobeAir\nOriginal price: €8\,90
+ 0\nCurrent price: €990 (–89%)\n(whole jet\, max. 4 pax)\n\nFlight#: GAC9
+ 27Z\nFBO: AviaVIP\n\nBook now:\nhttps://fly.globeair.com/el/da24b7fa\n\n
+ Please note: All empty leg flights are subject to schedule change!\n\nAi
+ rcraft: Cessna Citation Mustang\, operated by GlobeAir\nTotal flight tim
+ e: 75 minutes\nDistance: 260 miles\n\nContact us 24/7\nWhatsApp: https:/
+ /wa.me/437221727400\nPhone: +437221727400\nEmail: customercare@globeair.
+ com\nBooking / source: https://fly.globeair.com/el/da24b7fa\nEmpty-leg s
+ chedules can change or disappear at short notice. Confirm with the opera
+ tor/broker before making connecting travel plans.
 URL:https://fly.globeair.com/el/da24b7fa
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:882f19010f955d015e32b291e1b08450bc57fe18@globeair.com
-DTSTAMP:20261130T224824Z
-DTSTART:20261201T132200Z
-DTEND:20261201T145000Z
-SUMMARY:Basel → Rome
-LOCATION:Basel
-DESCRIPTION:Price: €1\,810\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: BSL → CIA\nSource: GlobeAir\nOriginal price: €16
- \,700\nCurrent price: €1\,810 (–89%)\n(whole jet\, max. 4 pax)\n\nFlight
- #: GAC892K\nFBO: Air Service Basel\n\nBook now:\nhttps://fly.globeair.co
- m/el/882f1901\n\nPlease note: All empty leg flights are subject to sched
- ule change!\n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\
- nTotal flight time: 88 minutes\nDistance: 409 miles\n\nContact us 24/7\n
- WhatsApp: https://wa.me/437221727400\nPhone: +437221727400\nEmail: custo
- mercare@globeair.com\nBooking / source: https://fly.globeair.com/el/882f
- 1901\nEmpty-leg schedules can change or disappear at short notice. Confi
- rm with the operator/broker before making connecting travel plans.
-URL:https://fly.globeair.com/el/882f1901
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:cad5c607a9d2d55e498298600e1251596f8d0277@globeair.com
-DTSTAMP:20261130T224824Z
+DTSTAMP:20261201T112538Z
 DTSTART:20261201T162800Z
 DTEND:20261201T170700Z
 SUMMARY:Bolzano → Milan Linate
 LOCATION:Bolzano
-DESCRIPTION:Price: €1\,390\nAircraft: Cessna Citation Mustang\nCapacity: 
+DESCRIPTION:Price: €1\,090\nAircraft: Cessna Citation Mustang\nCapacity: 
  4 passengers\nAirports: BZO → LIN\nSource: GlobeAir\nOriginal price: €5\
- ,600\nCurrent price: €1\,390 (–75%)\n(whole jet\, max. 4 pax)\n\nFlight#
+ ,600\nCurrent price: €1\,090 (–81%)\n(whole jet\, max. 4 pax)\n\nFlight#
  : GAC622L\nFBO: Abd Airport Spa\n\nBook now:\nhttps://fly.globeair.com/e
  l/cad5c607\n\nPlease note: All empty leg flights are subject to schedule
   change!\n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\nTo
@@ -77,12 +54,12 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5c66a3a97e5f9aea2e9d79ef218d3da676d71397@emptylegs.local
-DTSTAMP:20261130T224824Z
+DTSTAMP:20261201T112538Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Nuernberg → Copenhagen
 LOCATION:Nuernberg
-DESCRIPTION:Price: €1\,419\nAircraft: Cessna Citation Mustang\nCapacity: 
+DESCRIPTION:Price: €1\,089\nAircraft: Cessna Citation Mustang\nCapacity: 
  4 passengers\nAirports: EDDN → EKCH\nSource: PrivJet\nPrice shown by Pri
  vJet includes its stated service fee. Confirm live availability before b
  ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
@@ -94,80 +71,37 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:63eea54621dbcf78fc51daf8870c52545c983a6b@emptylegs.local
-DTSTAMP:20261130T224824Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Braunschweig Wolfsburg Airport → Budapest Ferenc Liszt Internatio
- nal Airport
-LOCATION:Braunschweig Wolfsburg Airport
-DESCRIPTION:Price: €1\,650\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: EDVE → LHBP\nSource: PrivJet\nPrice shown by Pri
- vJet includes its stated service fee. Confirm live availability before b
- ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
- leg schedules can change or disappear at short notice. Confirm with the 
- operator/broker before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:10459d827b7459c44405b4ad85899f0e9b5ec34c@globeair.com
-DTSTAMP:20261130T224824Z
+DTSTAMP:20261201T112538Z
 DTSTART:20261201T155100Z
 DTEND:20261201T171700Z
 SUMMARY:Graz → Dusseldorf
 LOCATION:Graz
-DESCRIPTION:Price: €1\,290\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: GRZ → DUS\nSource: GlobeAir\nOriginal price: €17
- \,550\nCurrent price: €1\,290 (–93%)\n(whole jet\, max. 4 pax)\n\nFlight
- #: GAC915Q\nFBO: General Aviation Terminal (GAC)\n\nBook now:\nhttps://f
- ly.globeair.com/el/10459d82\n\nPlease note: All empty leg flights are su
- bject to schedule change!\n\nAircraft: Cessna Citation Mustang\, operate
- d by GlobeAir\nTotal flight time: 86 minutes\nDistance: 426 miles\n\nCon
- tact us 24/7\nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400
- \nEmail: customercare@globeair.com\nBooking / source: https://fly.globea
- ir.com/el/10459d82\nEmpty-leg schedules can change or disappear at short
-  notice. Confirm with the operator/broker before making connecting trave
- l plans.
+DESCRIPTION:Price: €990\nAircraft: Cessna Citation Mustang\nCapacity: 4 p
+ assengers\nAirports: GRZ → DUS\nSource: GlobeAir\nOriginal price: €17\,5
+ 50\nCurrent price: €990 (–94%)\n(whole jet\, max. 4 pax)\n\nFlight#: GAC
+ 915Q\nFBO: General Aviation Terminal (GAC)\n\nBook now:\nhttps://fly.glo
+ beair.com/el/10459d82\n\nPlease note: All empty leg flights are subject 
+ to schedule change!\n\nAircraft: Cessna Citation Mustang\, operated by G
+ lobeAir\nTotal flight time: 86 minutes\nDistance: 426 miles\n\nContact u
+ s 24/7\nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400\nEmai
+ l: customercare@globeair.com\nBooking / source: https://fly.globeair.com
+ /el/10459d82\nEmpty-leg schedules can change or disappear at short notic
+ e. Confirm with the operator/broker before making connecting travel plan
+ s.
 URL:https://fly.globeair.com/el/10459d82
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:fbfe1ca0663c055068dc31eb7c62003b3431ab0c@globeair.com
-DTSTAMP:20261130T224824Z
-DTSTART:20261201T102500Z
-DTEND:20261201T111800Z
-SUMMARY:Paris Le Bourget → Cologne-Bonn
-LOCATION:Paris Le Bourget
-DESCRIPTION:Price: €1\,710\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: LBG → CGN\nSource: GlobeAir\nOriginal price: €8\
- ,400\nCurrent price: €1\,710 (–80%)\n(whole jet\, max. 4 pax)\n\nFlight#
- : GAC360T\nFBO: JetAviation (ex Astonsky)\n\nBook now:\nhttps://fly.glob
- eair.com/el/fbfe1ca0\n\nPlease note: All empty leg flights are subject t
- o schedule change!\n\nAircraft: Cessna Citation Mustang\, operated by Gl
- obeAir\nTotal flight time: 53 minutes\nDistance: 214 miles\n\nContact us
-  24/7\nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400\nEmail
- : customercare@globeair.com\nBooking / source: https://fly.globeair.com/
- el/fbfe1ca0\nEmpty-leg schedules can change or disappear at short notice
- . Confirm with the operator/broker before making connecting travel plans
- .
-URL:https://fly.globeair.com/el/fbfe1ca0
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:6cb14afb3275e4c50e5c991013c0234747ef6554@emptylegs.local
-DTSTAMP:20261130T224824Z
+DTSTAMP:20261201T112538Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Paris Le Bourget → Cologne-Bonn
 LOCATION:Paris Le Bourget
-DESCRIPTION:Price: €1\,881\nAircraft: Cessna Citation Mustang\nCapacity: 
+DESCRIPTION:Price: €1\,551\nAircraft: Cessna Citation Mustang\nCapacity: 
  4 passengers\nAirports: LFPB → EDDK\nSource: PrivJet\nPrice shown by Pri
  vJet includes its stated service fee. Confirm live availability before b
  ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
@@ -180,7 +114,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:327112be1ecb6f75f9cca81dee6dce3a4bde2433@emptylegs.local
-DTSTAMP:20261130T224824Z
+DTSTAMP:20261201T112538Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Bolzano Airport → Stuttgart Airport
@@ -198,12 +132,12 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:483895e1a59f08cbd1e6447806f08c6a229a4270@emptylegs.local
-DTSTAMP:20261130T224824Z
+DTSTAMP:20261201T112538Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Venice → Dortmund
 LOCATION:Venice
-DESCRIPTION:Price: €1\,529\nAircraft: Cessna Citation Mustang\nCapacity: 
+DESCRIPTION:Price: €1\,199\nAircraft: Cessna Citation Mustang\nCapacity: 
  4 passengers\nAirports: LIPZ → EDLW\nSource: PrivJet\nPrice shown by Pri
  vJet includes its stated service fee. Confirm live availability before b
  ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
@@ -215,24 +149,42 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:fdb2b6ae734278158cb028d33f53ae64c3e6256a@emptylegs.local
+DTSTAMP:20261201T112538Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Graz → Dusseldorf
+LOCATION:Graz
+DESCRIPTION:Price: €1\,089\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: LOWG → EDDL\nSource: PrivJet\nPrice shown by Pri
+ vJet includes its stated service fee. Confirm live availability before b
+ ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
+ leg schedules can change or disappear at short notice. Confirm with the 
+ operator/broker before making connecting travel plans.
+URL:https://www.privjet.net/en/empty-legs
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:38e6f57ce3db7a7497e20e506f0b1678ba3bafbf@globeair.com
-DTSTAMP:20261130T224824Z
+DTSTAMP:20261201T112538Z
 DTSTART:20261201T182100Z
 DTEND:20261201T195000Z
 SUMMARY:Nuernberg → Copenhagen
 LOCATION:Nuernberg
-DESCRIPTION:Price: €1\,290\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: NUE → CPH\nSource: GlobeAir\nOriginal price: €9\
- ,500\nCurrent price: €1\,290 (–86%)\n(whole jet\, max. 4 pax)\n\nFlight#
- : GAC003D\nFBO: General Aviation Terminal (GAC)\n\nBook now:\nhttps://fl
- y.globeair.com/el/38e6f57c\n\nPlease note: All empty leg flights are sub
- ject to schedule change!\n\nAircraft: Cessna Citation Mustang\, operated
-  by GlobeAir\nTotal flight time: 89 minutes\nDistance: 371 miles\n\nCont
- act us 24/7\nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400\
- nEmail: customercare@globeair.com\nBooking / source: https://fly.globeai
- r.com/el/38e6f57c\nEmpty-leg schedules can change or disappear at short 
- notice. Confirm with the operator/broker before making connecting travel
-  plans.
+DESCRIPTION:Price: €990\nAircraft: Cessna Citation Mustang\nCapacity: 4 p
+ assengers\nAirports: NUE → CPH\nSource: GlobeAir\nOriginal price: €9\,50
+ 0\nCurrent price: €990 (–90%)\n(whole jet\, max. 4 pax)\n\nFlight#: GAC0
+ 03D\nFBO: General Aviation Terminal (GAC)\n\nBook now:\nhttps://fly.glob
+ eair.com/el/38e6f57c\n\nPlease note: All empty leg flights are subject t
+ o schedule change!\n\nAircraft: Cessna Citation Mustang\, operated by Gl
+ obeAir\nTotal flight time: 89 minutes\nDistance: 371 miles\n\nContact us
+  24/7\nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400\nEmail
+ : customercare@globeair.com\nBooking / source: https://fly.globeair.com/
+ el/38e6f57c\nEmpty-leg schedules can change or disappear at short notice
+ . Confirm with the operator/broker before making connecting travel plans
+ .
 URL:https://fly.globeair.com/el/38e6f57c
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -240,14 +192,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e3a8604403142be30222c966857cc20a9b13167d@globeair.com
-DTSTAMP:20261130T224824Z
+DTSTAMP:20261201T112538Z
 DTSTART:20261201T140000Z
 DTEND:20261201T154000Z
 SUMMARY:Venice → Dortmund
 LOCATION:Venice
-DESCRIPTION:Price: €1\,390\nAircraft: Cessna Citation Mustang\nCapacity: 
+DESCRIPTION:Price: €1\,090\nAircraft: Cessna Citation Mustang\nCapacity: 
  4 passengers\nAirports: VCE → DTM\nSource: GlobeAir\nOriginal price: €16
- \,750\nCurrent price: €1\,390 (–92%)\n(whole jet\, max. 4 pax)\n\nFlight
+ \,750\nCurrent price: €1\,090 (–93%)\n(whole jet\, max. 4 pax)\n\nFlight
  #: GAC087V\nFBO: AviaVIP\n\nBook now:\nhttps://fly.globeair.com/el/e3a86
  044\n\nPlease note: All empty leg flights are subject to schedule change
  !\n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\nTotal fli
@@ -262,8 +214,55 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:9f200eabf3f5e645ba145b7460997d5a5e9bb41f@globeair.com
+DTSTAMP:20261201T112538Z
+DTSTART:20261202T112600Z
+DTEND:20261202T123600Z
+SUMMARY:Dortmund → Paris Le Bourget
+LOCATION:Dortmund
+DESCRIPTION:Price: €1\,290\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: DTM → LBG\nSource: GlobeAir\nOriginal price: €5\
+ ,950\nCurrent price: €1\,290 (–78%)\n(whole jet\, max. 4 pax)\n\nFlight#
+ : GAC185J\nFBO: General Aviation Terminal (GAC)\n\nBook now:\nhttps://fl
+ y.globeair.com/el/9f200eab\n\nPlease note: All empty leg flights are sub
+ ject to schedule change!\n\nAircraft: Cessna Citation Mustang\, operated
+  by GlobeAir\nTotal flight time: 70 minutes\nDistance: 250 miles\n\nCont
+ act us 24/7\nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400\
+ nEmail: customercare@globeair.com\nBooking / source: https://fly.globeai
+ r.com/el/9f200eab\nEmpty-leg schedules can change or disappear at short 
+ notice. Confirm with the operator/broker before making connecting travel
+  plans.
+URL:https://fly.globeair.com/el/9f200eab
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c2b6a78f89360f30dc4e08c5824eb4b334a0357e@globeair.com
+DTSTAMP:20261201T112538Z
+DTSTART:20261202T075000Z
+DTEND:20261202T081500Z
+SUMMARY:Badenbaden → Basel
+LOCATION:Badenbaden
+DESCRIPTION:Price: €1\,290\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: FKB → BSL\nSource: GlobeAir\nOriginal price: €5\
+ ,950\nCurrent price: €1\,290 (–78%)\n(whole jet\, max. 4 pax)\n\nFlight#
+ : GAC622D\nFBO: AVANGARD\n\nBook now:\nhttps://fly.globeair.com/el/c2b6a
+ 78f\n\nPlease note: All empty leg flights are subject to schedule change
+ !\n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\nTotal fli
+ ght time: 25 minutes\nDistance: 74 miles\n\nContact us 24/7\nWhatsApp: h
+ ttps://wa.me/437221727400\nPhone: +437221727400\nEmail: customercare@glo
+ beair.com\nBooking / source: https://fly.globeair.com/el/c2b6a78f\nEmpty
+ -leg schedules can change or disappear at short notice. Confirm with the
+  operator/broker before making connecting travel plans.
+URL:https://fly.globeair.com/el/c2b6a78f
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:3bb016b730ebf9bd1bc4f4c6e7da0dce93585f3f@emptylegs.local
-DTSTAMP:20261130T224824Z
+DTSTAMP:20261201T112538Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Mengen-Hohentengen Airport → Nuremberg Airport
@@ -281,7 +280,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2f5e8aa9e04b9e8fdb3d03cc6d9f86d79b44c8b4@emptylegs.local
-DTSTAMP:20261130T224824Z
+DTSTAMP:20261201T112538Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Sion Airport → Mengen-Hohentengen Airport
@@ -299,7 +298,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:67288e983561ef93ceeff4c6200789f98891d5ab@emptylegs.local
-DTSTAMP:20261130T224824Z
+DTSTAMP:20261201T112538Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Mengen-Hohentengen Airport → Sion Airport
