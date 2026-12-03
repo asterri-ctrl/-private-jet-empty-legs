@@ -1,8 +1,22 @@
 # Weekly Nordic Infrastructure Brief
 
-_Seven days through 2026-12-02 · public sources only_
+_Seven days through 2026-12-03 · public sources only_
 
 ## What matters
 
+- **GlobalConnect strengthens its fiber network in Norway with 446 kilometers of new routes - Mynewsdesk** — Connectivity demand / network. [Mynewsdesk](https://news.google.com/rss/articles/CBMixwJBVV95cUxNTDFqRWk3dExsUmdUeElqNnRXaFhSOTlOaXNYNVEwSjJJSGlQV2thcXNpNmFDS0FvVEdQSVFpZW44QjVuNnE1RXV2ZWZlTXhaeERlWmlWbDNFdEtYNWtlN1FQamUzeFpzaFNHeXZncWJrdHlQV244aXJHSTJMbnZPZHZiTlNIZ3lpMjA0T2FvNExCSmVBTlFyaExDM3JQT2xYalBFRXZUbkZrMGlGV1JSTjJvZjlrX0Y5SmdzZnpiaEZ4T19TWDUzSlphZDg4T2JDSmJ1WkdKOXRVTGxheXhac1hwY0pOdzJMUUR1dkhNQURvSWdEdGFwS09PZlNnckZfbzAzWWFoN2hxNmkyWVBwZ0RoSVNrZHBEUkxMV0RXcGFMTFBNd1RTUGRhYmRJM2Q5cGluSUFmNGdTT3RMRUtLdnhhQUhRTm8?oc=5)
+- **GlobalConnect brings Aland stretch of new cable from Finland ashore in Sweden - Telecompaper** — Nordic infrastructure signal. [Telecompaper](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWNzVGZRRmZuZHItTjRXZzBzTklXeDlCWUluQTFaM0hERTJqNm9Bc0xaT0MwQ3NvbWppcGFjdVNta2dQMFF6Q0VpVWtRdVNFLS14OGNWN014X1JjMWRYaVZqVWtJZ3RjTUU1Z2lZVXNiZDJYb283dm9EZ2FVcnFyM1N0ZWU2T0ZnQlBQVElXa19waGVQWVZ2a25qNHotZFQ4QXZ5aV9XR20xeVVHcTJ0Q3BOUVFUbUJSUTNVRA?oc=5)
+- **Nordic Outlook: Growth at different speeds - Danske Bank** — Nordic infrastructure signal. [Danske Bank](https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHZsMUZzTHJoekFoYUR3R2dScEJLNVJ4S0R3ODk3cjVWenE3dmhUUFpzUGo2dldobjRvVTBlQUtQOFhEOFNUbXFYRTNObDROZ0NJLWpjaVB0ZjU5NG5jcVZGcHNhSGo5TU5BSXlJN2F6WUVtblZNSHg0aFk1V3k3ZmZB?oc=5)
+- **Colt runs out 800G Wave to meet growing AI capacity demand - Computer Weekly** — Capacity / investment signal. [Computer Weekly](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcDV5OUhjUGRtbGhndUJ5WDdkTGN1TlQtcW84ZXZKWGF3OUJENlpXV2R1dWZGbk5md3FCUFl6U0ZhbXFGZVgtYl8tWEV1TWctOFpOSHRDS0tBNVBJdDV5WkF4c08ybGVLSjlyZWpBVFRYMHhIZkR6eHFESGRLUGdEam1CeW9iU1ROR29MZXZ0NjZYVndFNkk0bmx3Y0RscWdvU1R1R216SQ?oc=5)
 
 ## By theme
+
+### AI / DC
+
+- [Nordic Outlook: Growth at different speeds - Danske Bank](https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHZsMUZzTHJoekFoYUR3R2dScEJLNVJ4S0R3ODk3cjVWenE3dmhUUFpzUGo2dldobjRvVTBlQUtQOFhEOFNUbXFYRTNObDROZ0NJLWpjaVB0ZjU5NG5jcVZGcHNhSGo5TU5BSXlJN2F6WUVtblZNSHg0aFk1V3k3ZmZB?oc=5) — Nordic infrastructure signal
+- [Colt runs out 800G Wave to meet growing AI capacity demand - Computer Weekly](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcDV5OUhjUGRtbGhndUJ5WDdkTGN1TlQtcW84ZXZKWGF3OUJENlpXV2R1dWZGbk5md3FCUFl6U0ZhbXFGZVgtYl8tWEV1TWctOFpOSHRDS0tBNVBJdDV5WkF4c08ybGVLSjlyZWpBVFRYMHhIZkR6eHFESGRLUGdEam1CeW9iU1ROR29MZXZ0NjZYVndFNkk0bmx3Y0RscWdvU1R1R216SQ?oc=5) — Capacity / investment signal
+
+### Telecom
+
+- [GlobalConnect strengthens its fiber network in Norway with 446 kilometers of new routes - Mynewsdesk](https://news.google.com/rss/articles/CBMixwJBVV95cUxNTDFqRWk3dExsUmdUeElqNnRXaFhSOTlOaXNYNVEwSjJJSGlQV2thcXNpNmFDS0FvVEdQSVFpZW44QjVuNnE1RXV2ZWZlTXhaeERlWmlWbDNFdEtYNWtlN1FQamUzeFpzaFNHeXZncWJrdHlQV244aXJHSTJMbnZPZHZiTlNIZ3lpMjA0T2FvNExCSmVBTlFyaExDM3JQT2xYalBFRXZUbkZrMGlGV1JSTjJvZjlrX0Y5SmdzZnpiaEZ4T19TWDUzSlphZDg4T2JDSmJ1WkdKOXRVTGxheXhac1hwY0pOdzJMUUR1dkhNQURvSWdEdGFwS09PZlNnckZfbzAzWWFoN2hxNmkyWVBwZ0RoSVNrZHBEUkxMV0RXcGFMTFBNd1RTUGRhYmRJM2Q5cGluSUFmNGdTT3RMRUtLdnhhQUhRTm8?oc=5) — Connectivity demand / network
+- [GlobalConnect brings Aland stretch of new cable from Finland ashore in Sweden - Telecompaper](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWNzVGZRRmZuZHItTjRXZzBzTklXeDlCWUluQTFaM0hERTJqNm9Bc0xaT0MwQ3NvbWppcGFjdVNta2dQMFF6Q0VpVWtRdVNFLS14OGNWN014X1JjMWRYaVZqVWtJZ3RjTUU1Z2lZVXNiZDJYb283dm9EZ2FVcnFyM1N0ZWU2T0ZnQlBQVElXa19waGVQWVZ2a25qNHotZFQ4QXZ5aV9XR20xeVVHcTJ0Q3BOUVFUbUJSUTNVRA?oc=5) — Nordic infrastructure signal
