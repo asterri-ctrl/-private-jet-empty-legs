@@ -8,9 +8,9 @@ X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
 UID:8fe06f14feba4760cefae8bbacde1b01cf1347ef@globeair.com
-DTSTAMP:20261205T135734Z
+DTSTAMP:20261205T214359Z
 DTSTART:20261206T100500Z
-DTEND:20261206T110900Z
+DTEND:20261206T111100Z
 SUMMARY:Innsbruck → Perugia
 LOCATION:Innsbruck
 DESCRIPTION:Price: €1\,390\nAircraft: Cessna Citation Mustang\nCapacity: 
@@ -19,7 +19,7 @@ DESCRIPTION:Price: €1\,390\nAircraft: Cessna Citation Mustang\nCapacity:
  : GAC678S\nFBO: Tiroler Flughafen\n\nBook now:\nhttps://fly.globeair.com
  /el/8fe06f14\n\nPlease note: All empty leg flights are subject to schedu
  le change!\n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\n
- Total flight time: 64 minutes\nDistance: 254 miles\n\nContact us 24/7\nW
+ Total flight time: 66 minutes\nDistance: 254 miles\n\nContact us 24/7\nW
  hatsApp: https://wa.me/437221727400\nPhone: +437221727400\nEmail: custom
  ercare@globeair.com\nBooking / source: https://fly.globeair.com/el/8fe06
  f14\nEmpty-leg schedules can change or disappear at short notice. Confir
@@ -30,42 +30,18 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:c9e3ef4784d0878691b593004eb7fadd813cd459@globeair.com
-DTSTAMP:20261205T135734Z
-DTSTART:20261206T124500Z
-DTEND:20261206T135700Z
-SUMMARY:Paris Le Bourget → Bordeaux
-LOCATION:Paris Le Bourget
-DESCRIPTION:Price: €1\,710\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: LBG → BOD\nSource: GlobeAir\nOriginal price: €6\
- ,450\nCurrent price: €1\,710 (–73%)\n(whole jet\, max. 4 pax)\n\nFlight#
- : GAC892N\nFBO: JetAviation (ex Astonsky)\n\nBook now:\nhttps://fly.glob
- eair.com/el/c9e3ef47\n\nPlease note: All empty leg flights are subject t
- o schedule change!\n\nAircraft: Cessna Citation Mustang\, operated by Gl
- obeAir\nTotal flight time: 72 minutes\nDistance: 280 miles\n\nContact us
-  24/7\nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400\nEmail
- : customercare@globeair.com\nBooking / source: https://fly.globeair.com/
- el/c9e3ef47\nEmpty-leg schedules can change or disappear at short notice
- . Confirm with the operator/broker before making connecting travel plans
- .
-URL:https://fly.globeair.com/el/c9e3ef47
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:4413fadfe2842c16ab31a6cf46e0b8f72d18fb76@emptylegs.local
-DTSTAMP:20261205T135734Z
+UID:2719a52fcb9156f47c2c72a70eb59a3fc0195f3a@emptylegs.local
+DTSTAMP:20261205T214359Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:Linate Airport → Lugano Airport
-LOCATION:Linate Airport
-DESCRIPTION:Price: €1\,540\nAircraft: Cessna Citation CJ1\nCapacity: 6 pa
- ssengers\nAirports: LIML → LSZA\nSource: PrivJet\nPrice shown by PrivJet
-  includes its stated service fee. Confirm live availability before booki
- ng.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg 
- schedules can change or disappear at short notice. Confirm with the oper
- ator/broker before making connecting travel plans.
+SUMMARY:Milan Linate → Lugano
+LOCATION:Milan Linate
+DESCRIPTION:Price: €1\,426\nAircraft: Citation CJ1\nCapacity: 5 passenger
+ s\nAirports: LIML → LSZA\nSource: PrivJet\nPrice shown by PrivJet includ
+ es its stated service fee. Confirm live availability before booking.\nBo
+ oking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedul
+ es can change or disappear at short notice. Confirm with the operator/br
+ oker before making connecting travel plans.
 URL:https://www.privjet.net/en/empty-legs
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -73,7 +49,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2740718a3c2043a99719a36ccde706b6d46441c2@emptylegs.local
-DTSTAMP:20261205T135734Z
+DTSTAMP:20261205T214359Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Innsbruck → Perugia
@@ -91,7 +67,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:afd78f24feab2cd5b10a2e7d34d118353f5e0867@globeair.com
-DTSTAMP:20261205T135734Z
+DTSTAMP:20261205T214359Z
 DTSTART:20261206T134000Z
 DTEND:20261206T145800Z
 SUMMARY:Lyon → Maastricht
@@ -115,9 +91,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:42672f5a7ce6e0f050502a37b1830ea828803cd2@globeair.com
-DTSTAMP:20261205T135734Z
+DTSTAMP:20261205T214359Z
 DTSTART:20261206T114500Z
-DTEND:20261206T122500Z
+DTEND:20261206T122700Z
 SUMMARY:Madrid → Valencia
 LOCATION:Madrid
 DESCRIPTION:Price: €1\,290\nAircraft: Cessna Citation Mustang\nCapacity: 
@@ -126,7 +102,7 @@ DESCRIPTION:Price: €1\,290\nAircraft: Cessna Citation Mustang\nCapacity:
  : GAC438T\nFBO: AviaVIP\n\nBook now:\nhttps://fly.globeair.com/el/42672f
  5a\n\nPlease note: All empty leg flights are subject to schedule change!
  \n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\nTotal flig
- ht time: 40 minutes\nDistance: 153 miles\n\nContact us 24/7\nWhatsApp: h
+ ht time: 42 minutes\nDistance: 153 miles\n\nContact us 24/7\nWhatsApp: h
  ttps://wa.me/437221727400\nPhone: +437221727400\nEmail: customercare@glo
  beair.com\nBooking / source: https://fly.globeair.com/el/42672f5a\nEmpty
  -leg schedules can change or disappear at short notice. Confirm with the
@@ -138,7 +114,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:205aa151d035be37497f0be7f99b39da90e85abd@emptylegs.local
-DTSTAMP:20261205T135734Z
+DTSTAMP:20261205T214359Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:EuroAirport Basel-Mulhouse-Freiburg Airport → Mengen-Hohentengen 
@@ -157,7 +133,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3bb016b730ebf9bd1bc4f4c6e7da0dce93585f3f@emptylegs.local
-DTSTAMP:20261205T135734Z
+DTSTAMP:20261205T214359Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Mengen-Hohentengen Airport → Nuremberg Airport
@@ -175,7 +151,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:67288e983561ef93ceeff4c6200789f98891d5ab@emptylegs.local
-DTSTAMP:20261205T135734Z
+DTSTAMP:20261205T214359Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Mengen-Hohentengen Airport → Sion Airport
