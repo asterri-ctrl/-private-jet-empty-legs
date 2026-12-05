@@ -1,6 +1,6 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-05 07:36 UTC · public web sources only_
+_Updated 2026-12-05 17:08 UTC · public web sources only_
 
 ## AI / DC
 
@@ -14,8 +14,6 @@ _Updated 2026-12-05 07:36 UTC · public web sources only_
 ## Telecom
 
 - [GlobalConnect Expands Norway Fiber With 446km Backbone - Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxPYk14eEtET3dxMDc3Z1dpNUxlTjRLODd3N0xFYVZnMkJyTzNwdXJ2OTJNaTlVVDQ4MVBPOGZScnVMMzM0YTJqdWJIVTQ1dF9DT1lqQy1QbGlObDBiWmNCZDZBUFdjYTFqc3ZlNG9LUkRsMDd1LVh4Y3A1ZnJaQ0ZicGtkZUthdmU2bmNDMVROQnpqVFI1QnNZUQ?oc=5) · 2026-12-03 — Wisevoter
-- [GlobalConnect strengthens its fiber network in Norway with 446 kilometers of new routes - Mynewsdesk](https://news.google.com/rss/articles/CBMixwJBVV95cUxNTDFqRWk3dExsUmdUeElqNnRXaFhSOTlOaXNYNVEwSjJJSGlQV2thcXNpNmFDS0FvVEdQSVFpZW44QjVuNnE1RXV2ZWZlTXhaeERlWmlWbDNFdEtYNWtlN1FQamUzeFpzaFNHeXZncWJrdHlQV244aXJHSTJMbnZPZHZiTlNIZ3lpMjA0T2FvNExCSmVBTlFyaExDM3JQT2xYalBFRXZUbkZrMGlGV1JSTjJvZjlrX0Y5SmdzZnpiaEZ4T19TWDUzSlphZDg4T2JDSmJ1WkdKOXRVTGxheXhac1hwY0pOdzJMUUR1dkhNQURvSWdEdGFwS09PZlNnckZfbzAzWWFoN2hxNmkyWVBwZ0RoSVNrZHBEUkxMV0RXcGFMTFBNd1RTUGRhYmRJM2Q5cGluSUFmNGdTT3RMRUtLdnhhQUhRTm8?oc=5) · 2026-12-03 — Mynewsdesk
-- [GlobalConnect brings Aland stretch of new cable from Finland ashore in Sweden - Telecompaper](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWNzVGZRRmZuZHItTjRXZzBzTklXeDlCWUluQTFaM0hERTJqNm9Bc0xaT0MwQ3NvbWppcGFjdVNta2dQMFF6Q0VpVWtRdVNFLS14OGNWN014X1JjMWRYaVZqVWtJZ3RjTUU1Z2lZVXNiZDJYb283dm9EZ2FVcnFyM1N0ZWU2T0ZnQlBQVElXa19waGVQWVZ2a25qNHotZFQ4QXZ5aV9XR20xeVVHcTJ0Q3BOUVFUbUJSUTNVRA?oc=5) · 2026-12-02 — Telecompaper
 - [Telia Norway wins network service and data coms contract from labour and welfare administration - Telecompaper](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZVA5Vms3aDE3QkNRaHBNS0VnTnhlWG1USXBLYmw1bVd6Q29IQ25uRHZabVI3QXNacV9uNHU3VVR2Z290UXA0dkVaWHc5ajJ1RU1oc0tJMlJ5ZzhQR0tHcUlqVU5uQ0Z1WTBGWEVVTl9rWndHS09tUm9YNFhHR21EVmtvSlZtdUhpZDVrZFFOM2h3OFZOTVhRdU4yVnprbUp3ZXdObi1VMHRrT3pCSzRLeUN6OUJlbm1DNFh3SUk1akE5LTJQM1RDM0lITTFlNkxNVmtoXw?oc=5) · 2026-11-25 — Telecompaper
 - [Telia Cygate and Evroc tie up to offer Government Cloud service in Sweden - Telecompaper](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZEtubzJTVDdhb0NsYzVhV1RsMGREeE5wN1haeG9NWVJaSnZCQ0tsTEg3Rjc1b3Nmc0dsWFdBMzB6RE1DWlM5aUZmZFhkSUVrVzNsbEJuZGFuNU5KcFZrRGxENml3SW9rNGc5ZDFWQ3FYZEg4a0JFcGlLZnR5WnBJeW9tT2lpZHBGcGN2UWMxTXhucWJFdnU0NDVCRTVQMEhKMXpXdXM5S2pqVm13TTA4SnBwYUVJdlU?oc=5) · 2026-11-19 — Telecompaper
 - [Telia Joins Consortium for Nordic-Baltic AI Infrastructure - The Globe and Mail](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdF84cmZjeWxwMlVvLWJFdDc1ZGl2elJaSXpnTWFWUEJvRkdCY013Q3VJWVBEUGRpa3gtOTZwSXRzTXRqNkdSb2RFZzNxenBrbXpPRXA3eWlSQkN6Z1NYUDJwWW1GSE4yU1kwU1ZrUnktUEluWHFTQWU5c1FnVnRZdVJ6WGlnQ3hmUkJuWkZmOWlXRFdzckt0MllrQXo1c2kxazRfSHEwVWxJbjE2OW55by1pMHBha09hbzVLdGxMSGl3STBBTXJsdHJaeXpJamItTUNOOHhDNThhSkRL?oc=5) · 2026-11-17 — The Globe and Mail
