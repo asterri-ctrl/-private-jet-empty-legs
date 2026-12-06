@@ -1,11 +1,12 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-05 17:08 UTC · public web sources only_
+_Updated 2026-12-06 01:39 UTC · public web sources only_
 
 ## AI / DC
 
 - [Telecom news: GlobalConnect, Project BRIDGE, Sequans, AT&T, Ericsson - TelecomLead](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVU8zN0NZUzNkXzVwaUVYUXZrTkRwMHpOOWRQaUR3eWFPckt4NFhsWTFULVBFREFiWVBXbHJPcXZoZno1RXlHZ1pmMGxpY1NqbUZVTTlHYnNhbkNkcXV4bmdMemd3M2M2cjF0Q21yVW1RbGxXc0QwbEZZVHFlZHNWMy1SQ3FEYnhCZEZsVGRNWW5IWmJNcTZnT01PVG5ZdHc?oc=5) · 2026-12-04 — TelecomLead
 - [Nordic Outlook: Growth at different speeds - Danske Bank](https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHZsMUZzTHJoekFoYUR3R2dScEJLNVJ4S0R3ODk3cjVWenE3dmhUUFpzUGo2dldobjRvVTBlQUtQOFhEOFNUbXFYRTNObDROZ0NJLWpjaVB0ZjU5NG5jcVZGcHNhSGo5TU5BSXlJN2F6WUVtblZNSHg0aFk1V3k3ZmZB?oc=5) · 2026-12-03 — Danske Bank
+- [GlobalConnect lands new Nordic subsea cable in Sweden - Data Center Dynamics](https://news.google.com/rss/articles/CBMingFBVV95cUxPclB1eUFUbVhvMFh5VjQ2VGJ3TUV4RkNxdXFiYW5sUVU5UnJPX1Z6MXA5X1JqTm5zdzJEaEM5ZUhuOHhUbkw4U0F2M1FrY05VNThlZ1BYTFExV2ZCMWs5OEZBXzRxUERiWURDN2dSMi1NcS1pc0NwaUlrY3ZDVmVfQnZEaFVWdnBpMC1jTXlSM0lKQzA3Vy1ibzZvaDUzZw?oc=5) · 2026-12-02 — Data Center Dynamics
 - [Colt runs out 800G Wave to meet growing AI capacity demand - Computer Weekly](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcDV5OUhjUGRtbGhndUJ5WDdkTGN1TlQtcW84ZXZKWGF3OUJENlpXV2R1dWZGbk5md3FCUFl6U0ZhbXFGZVgtYl8tWEV1TWctOFpOSHRDS0tBNVBJdDV5WkF4c08ybGVLSjlyZWpBVFRYMHhIZkR6eHFESGRLUGdEam1CeW9iU1ROR29MZXZ0NjZYVndFNkk0bmx3Y0RscWdvU1R1R216SQ?oc=5) · 2026-11-27 — Computer Weekly
 - [PubConcierge, Largest IPv4 Leasing Provider, Expands to 28 New Markets for AI - The Detroit News](https://news.google.com/rss/articles/CBMiywFBVV95cUxOWFFoZGFTUDZlbFpkNHY1V2kyb2dGY3kxbHI4T3B4RGtlVk5Ka3V1bzgxWVdPUkRrZmhhazR6UzN6SEhYV0tMMjZ0a2p5QkJkQktXUHhYcThlckl5WUpRVnZTaVl0UjU0a210blJkMHhJNmVJajFvT3M2YzdpZWdkSk14d0dTZ3NTLVNxX3hJLVJOTTRpdDdqc1JoNEMxZVlZNjJEQm9JajRNUXJfU2NPb3FycXQyZ1k5M1B6c2Q3SEt6eldYNkxjSU1qTQ?oc=5) · 2026-11-19 — The Detroit News
 - [PubConcierge, Largest IPv4 Leasing Provider, Expands to 28 New Markets for AI - Marshfield News-Herald](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWjBMVEdsd2J1ekd0Wi1UbUplOG1za1NhNFdEOThYQkxnMnVUS1dDUElHU1ZSdzRBaGFMcURvRjFacjhMMmFBbFlNUGtEWF9RVTljT0xwNmJ3U1FVWG96TzRFU3o5MUgxYmZxeW05QnVScElkYUptVzRuaTB0WlJ5UlgzT2pkSmY2RGFLZUNLZDRVREpjVEduQUQ3YWVTdzlpZlM1OHVSN3dRbU5qdXVKMHBTLWRZT2p1Z3lxQ0YxbWNQNzRrU25VY0l1dDRwNFZPWlFnQmNDcw?oc=5) · 2026-11-19 — Marshfield News-Herald
@@ -23,7 +24,6 @@ _Updated 2026-12-05 17:08 UTC · public web sources only_
 
 ## Regulation
 
-- [European approach to artificial intelligence - Shaping Europe’s digital future](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzFFVGloanZ0d3hUN3pBSE9UXzY0eFl1ZUhBNEdIYW1QcThVWUR6NzRWZzQ1NU14c2x6VEd6QnJOblB0N0tsNG5pSmFQd1dZYlhxa2hwV295MXpuZU5wUnFRUjV3NDl0V3ZvU0tIRjRyYVFxdG1MeDlNMFM0R283RDhxelAtYnE2QWFWYlM4eVhaMF9pblE?oc=5) · 2026-12-02 — Shaping Europe’s digital future
 - [Artificial Intelligence in Health - Shaping Europe’s digital future](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNmpOZ3ZFT1NxSTNRSVdMTURNbzJLVmtoUVYtSVdGakFGbEE2VnJMVXNReloyUXI4ZUJkLTUxaHpfRTlCcHJTQi1USFhNa1BWdEdFSUJuVTA4V1JqOU81bTZ3b0I0M2FMLWNEYlhyOHFOellHQnBwTnNqR0wtaTlMQTRHd3gzbUE?oc=5) · 2026-11-25 — Shaping Europe’s digital future
 - [Apply AI Strategy - Shaping Europe’s digital future](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRVHVoUjN6emZxOWVrMjcwbk9uYW5KVjZrTEcyX1lEYVJaMl83M1o0cjhaall2UlJDZFd4ZFJOWGRmOGd3QmE2SmRlbXVDRWJsNi1qd29IdEFONUh3bExOU2phSlhSekEwNXc?oc=5) · 2026-11-25 — Shaping Europe’s digital future
 - [Cloud and AI Development Act - Shaping Europe’s digital future](https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1lHSHd0SV9ZYTE0MDA4OVZKcmhIZkVwemhVZXFIMzJONjlaZzY4R2tHaElVN2lMSnUwSlN4d1lhODNnWlE5RzNBUlhLaEhxVTJuNzhkeTRDeU5fNFNKOGNBckQzYjVpNHNxUndmYnNxZnZrZmc3ZndwV0RqUVNieWJHcFU?oc=5) · 2026-11-24 — Shaping Europe’s digital future
