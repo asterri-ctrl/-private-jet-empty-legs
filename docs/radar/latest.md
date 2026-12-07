@@ -1,15 +1,15 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-06 22:45 UTC · public web sources only_
+_Updated 2026-12-07 07:57 UTC · public web sources only_
 
 ## AI / DC
 
+- [Danske Bank Nordic Outlook: AI Infrastructure and Resilient Demand Drive Global Economic Growth - FF News](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zWHBCUXVIcGExTUZITUI4SmtBVUZiMzlWMjFnbU9FWnZIRFNGdjV3V2dEVVRSZVhpYzYzYU9mUFhpSVIyVFFrUnVZa0Z4c1JIMzV6SlNBYUJhb1JkU1VTOGVlbUtHTkNZNlU4NHZ0eUpPYm5zbHhEcVVFRXhnUUk?oc=5) · 2026-12-07 — FF News
 - [Telecom news: GlobalConnect, Project BRIDGE, Sequans, AT&T, Ericsson - TelecomLead](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVU8zN0NZUzNkXzVwaUVYUXZrTkRwMHpOOWRQaUR3eWFPckt4NFhsWTFULVBFREFiWVBXbHJPcXZoZno1RXlHZ1pmMGxpY1NqbUZVTTlHYnNhbkNkcXV4bmdMemd3M2M2cjF0Q21yVW1RbGxXc0QwbEZZVHFlZHNWMy1SQ3FEYnhCZEZsVGRNWW5IWmJNcTZnT01PVG5ZdHc?oc=5) · 2026-12-04 — TelecomLead
 - [GlobalConnect beefs up Norwegian fiber network with 446km of new routes - Data Center Dynamics](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUERRa3k2QWhuaWNKSTBBbGgwMW9sRWtaQmhlY20yU3ZpWFF4ejZjY3FyZ0NXSnhsYVRHTFVIM3p3cDExNW90SjRTb1cycmhVRkRpdV9RenlxRUROV0FrUGd6WWx0WjB2MUc2eEZ0WXhYNmhlcGthbkU5Z2hCSHF5QVQ5SWJXUDVvVEcxaGtGVzhRMVJPOFA0cjQ2MGhIMzRWSV9ta25oYlV5MmtrX1ZMRUNQY2phdw?oc=5) · 2026-12-03 — Data Center Dynamics
 - [Nordic Outlook: Growth at different speeds - Danske Bank](https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHZsMUZzTHJoekFoYUR3R2dScEJLNVJ4S0R3ODk3cjVWenE3dmhUUFpzUGo2dldobjRvVTBlQUtQOFhEOFNUbXFYRTNObDROZ0NJLWpjaVB0ZjU5NG5jcVZGcHNhSGo5TU5BSXlJN2F6WUVtblZNSHg0aFk1V3k3ZmZB?oc=5) · 2026-12-03 — Danske Bank
 - [Colt runs out 800G Wave to meet growing AI capacity demand - Computer Weekly](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcDV5OUhjUGRtbGhndUJ5WDdkTGN1TlQtcW84ZXZKWGF3OUJENlpXV2R1dWZGbk5md3FCUFl6U0ZhbXFGZVgtYl8tWEV1TWctOFpOSHRDS0tBNVBJdDV5WkF4c08ybGVLSjlyZWpBVFRYMHhIZkR6eHFESGRLUGdEam1CeW9iU1ROR29MZXZ0NjZYVndFNkk0bmx3Y0RscWdvU1R1R216SQ?oc=5) · 2026-11-27 — Computer Weekly
 - [PubConcierge, Largest IPv4 Leasing Provider, Expands to 28 New Markets for AI - The Detroit News](https://news.google.com/rss/articles/CBMiywFBVV95cUxOWFFoZGFTUDZlbFpkNHY1V2kyb2dGY3kxbHI4T3B4RGtlVk5Ka3V1bzgxWVdPUkRrZmhhazR6UzN6SEhYV0tMMjZ0a2p5QkJkQktXUHhYcThlckl5WUpRVnZTaVl0UjU0a210blJkMHhJNmVJajFvT3M2YzdpZWdkSk14d0dTZ3NTLVNxX3hJLVJOTTRpdDdqc1JoNEMxZVlZNjJEQm9JajRNUXJfU2NPb3FycXQyZ1k5M1B6c2Q3SEt6eldYNkxjSU1qTQ?oc=5) · 2026-11-19 — The Detroit News
-- [PubConcierge, Largest IPv4 Leasing Provider, Expands to 28 New Markets for AI - Marshfield News-Herald](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWjBMVEdsd2J1ekd0Wi1UbUplOG1za1NhNFdEOThYQkxnMnVUS1dDUElHU1ZSdzRBaGFMcURvRjFacjhMMmFBbFlNUGtEWF9RVTljT0xwNmJ3U1FVWG96TzRFU3o5MUgxYmZxeW05QnVScElkYUptVzRuaTB0WlJ5UlgzT2pkSmY2RGFLZUNLZDRVREpjVEduQUQ3YWVTdzlpZlM1OHVSN3dRbU5qdXVKMHBTLWRZT2p1Z3lxQ0YxbWNQNzRrU25VY0l1dDRwNFZPWlFnQmNDcw?oc=5) · 2026-11-19 — Marshfield News-Herald
 - [What makes the North Sea attractive to telecoms companies? - Capacity Media](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNEhwdDI2YWFwOGI1VmNTb3BBcWFBTWFFQVdxd3JNWEFrNmR1cUFkZG0yQi1ndlptcGoybEVzQ09wRE12SFdwVFZ4ZGhUZ19IRWdVdlNSSDFYSFUtSzhuVzhBakxDM1RPTTRuY0Ewa2pjVlpOdm9LZlFjTEYwQVZrenBnd0F3VHBBV1F1Qk84OW5DMmpr?oc=5) · 2026-11-17 — Capacity Media
 
 ## Telecom
