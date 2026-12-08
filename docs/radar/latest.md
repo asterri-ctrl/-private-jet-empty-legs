@@ -1,6 +1,6 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-08 10:52 UTC · public web sources only_
+_Updated 2026-12-08 23:29 UTC · public web sources only_
 
 ## AI / DC
 
@@ -9,10 +9,10 @@ _Updated 2026-12-08 10:52 UTC · public web sources only_
 - [Nordic Outlook: Growth at different speeds - Danske Bank](https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHZsMUZzTHJoekFoYUR3R2dScEJLNVJ4S0R3ODk3cjVWenE3dmhUUFpzUGo2dldobjRvVTBlQUtQOFhEOFNUbXFYRTNObDROZ0NJLWpjaVB0ZjU5NG5jcVZGcHNhSGo5TU5BSXlJN2F6WUVtblZNSHg0aFk1V3k3ZmZB?oc=5) · 2026-12-03 — Danske Bank
 - [Colt runs out 800G Wave to meet growing AI capacity demand - Computer Weekly](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcDV5OUhjUGRtbGhndUJ5WDdkTGN1TlQtcW84ZXZKWGF3OUJENlpXV2R1dWZGbk5md3FCUFl6U0ZhbXFGZVgtYl8tWEV1TWctOFpOSHRDS0tBNVBJdDV5WkF4c08ybGVLSjlyZWpBVFRYMHhIZkR6eHFESGRLUGdEam1CeW9iU1ROR29MZXZ0NjZYVndFNkk0bmx3Y0RscWdvU1R1R216SQ?oc=5) · 2026-11-27 — Computer Weekly
 - [PubConcierge, Largest IPv4 Leasing Provider, Expands to 28 New Markets for AI - The Detroit News](https://news.google.com/rss/articles/CBMiywFBVV95cUxOWFFoZGFTUDZlbFpkNHY1V2kyb2dGY3kxbHI4T3B4RGtlVk5Ka3V1bzgxWVdPUkRrZmhhazR6UzN6SEhYV0tMMjZ0a2p5QkJkQktXUHhYcThlckl5WUpRVnZTaVl0UjU0a210blJkMHhJNmVJajFvT3M2YzdpZWdkSk14d0dTZ3NTLVNxX3hJLVJOTTRpdDdqc1JoNEMxZVlZNjJEQm9JajRNUXJfU2NPb3FycXQyZ1k5M1B6c2Q3SEt6eldYNkxjSU1qTQ?oc=5) · 2026-11-19 — The Detroit News
-- [What makes the North Sea attractive to telecoms companies? - Capacity Media](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNEhwdDI2YWFwOGI1VmNTb3BBcWFBTWFFQVdxd3JNWEFrNmR1cUFkZG0yQi1ndlptcGoybEVzQ09wRE12SFdwVFZ4ZGhUZ19IRWdVdlNSSDFYSFUtSzhuVzhBakxDM1RPTTRuY0Ewa2pjVlpOdm9LZlFjTEYwQVZrenBnd0F3VHBBV1F1Qk84OW5DMmpr?oc=5) · 2026-11-17 — Capacity Media
 
 ## Telecom
 
+- [Dark Fiber Network Market to Reach US$16.76 Billion by 2035 as - openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWlaZ25pZkJuaFhGWWxGRTFEdl9hdHdXYjFTYlE2cW5QQWpiY3ZtX3hqc0ZGdXEtQVdmSEc4NkY1ZVVQNW16eGUxRl9OaDhDMnJ0Q21wc2dsSjFMbWlMcW05SHJZTXZRQzZtVlBnR1ByUmtfWjBrMWVQWE1ZNHI0al93cHJOdzRxU0hVXy15QVNCQVhTWjdqWEFWLWFmZDg?oc=5) · 2026-12-08 — openPR.com
 - [Telia Norway wins network service and data coms contract from labour and welfare administration - Telecompaper](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZVA5Vms3aDE3QkNRaHBNS0VnTnhlWG1USXBLYmw1bVd6Q29IQ25uRHZabVI3QXNacV9uNHU3VVR2Z290UXA0dkVaWHc5ajJ1RU1oc0tJMlJ5ZzhQR0tHcUlqVU5uQ0Z1WTBGWEVVTl9rWndHS09tUm9YNFhHR21EVmtvSlZtdUhpZDVrZFFOM2h3OFZOTVhRdU4yVnprbUp3ZXdObi1VMHRrT3pCSzRLeUN6OUJlbm1DNFh3SUk1akE5LTJQM1RDM0lITTFlNkxNVmtoXw?oc=5) · 2026-11-25 — Telecompaper
 - [Telia Cygate and Evroc tie up to offer Government Cloud service in Sweden - Telecompaper](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZEtubzJTVDdhb0NsYzVhV1RsMGREeE5wN1haeG9NWVJaSnZCQ0tsTEg3Rjc1b3Nmc0dsWFdBMzB6RE1DWlM5aUZmZFhkSUVrVzNsbEJuZGFuNU5KcFZrRGxENml3SW9rNGc5ZDFWQ3FYZEg4a0JFcGlLZnR5WnBJeW9tT2lpZHBGcGN2UWMxTXhucWJFdnU0NDVCRTVQMEhKMXpXdXM5S2pqVm13TTA4SnBwYUVJdlU?oc=5) · 2026-11-19 — Telecompaper
 
