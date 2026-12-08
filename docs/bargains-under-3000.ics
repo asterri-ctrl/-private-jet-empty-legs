@@ -8,12 +8,12 @@ X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
 UID:ccb0702ab05915559c079a04281c0654df594b38@emptylegs.local
-DTSTAMP:20261207T235602Z
+DTSTAMP:20261208T093841Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Frankfurt International → Luxembourg
 LOCATION:Frankfurt International
-DESCRIPTION:Price: €1\,419\nAircraft: Cessna Citation Mustang\nCapacity: 
+DESCRIPTION:Price: €1\,089\nAircraft: Cessna Citation Mustang\nCapacity: 
  4 passengers\nAirports: EDDF → ELLX\nSource: PrivJet\nPrice shown by Pri
  vJet includes its stated service fee. Confirm live availability before b
  ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
@@ -25,47 +25,23 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:c35d21baccf78a87ff0e8e4b565f892324942317@globeair.com
-DTSTAMP:20261207T235602Z
-DTSTART:20261208T171500Z
-DTEND:20261208T174500Z
-SUMMARY:Frankfurt International → Luxembourg
-LOCATION:Frankfurt International
-DESCRIPTION:Price: €1\,290\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: FRA → LUX\nSource: GlobeAir\nOriginal price: €9\
- ,950\nCurrent price: €1\,290 (–87%)\n(whole jet\, max. 4 pax)\n\nFlight#
- : GAC922S\nFBO: Jet Aviation (handled by BACF in Frankfurt)\n\nBook now:
- \nhttps://fly.globeair.com/el/c35d21ba\n\nPlease note: All empty leg fli
- ghts are subject to schedule change!\n\nAircraft: Cessna Citation Mustan
- g\, operated by GlobeAir\nTotal flight time: 30 minutes\nDistance: 94 mi
- les\n\nContact us 24/7\nWhatsApp: https://wa.me/437221727400\nPhone: +43
- 7221727400\nEmail: customercare@globeair.com\nBooking / source: https://
- fly.globeair.com/el/c35d21ba\nEmpty-leg schedules can change or disappea
- r at short notice. Confirm with the operator/broker before making connec
- ting travel plans.
-URL:https://fly.globeair.com/el/c35d21ba
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:810bb842ab918389c07d9c507e0596ecf71b7849@globeair.com
-DTSTAMP:20261207T235602Z
+DTSTAMP:20261208T093841Z
 DTSTART:20261208T155800Z
 DTEND:20261208T164200Z
 SUMMARY:Linz → Innsbruck
 LOCATION:Linz
-DESCRIPTION:Price: €1\,290\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: LNZ → INN\nSource: GlobeAir\nOriginal price: €6\
- ,900\nCurrent price: €1\,290 (–81%)\n(whole jet\, max. 4 pax)\n\nFlight#
- : GAC755P\nFBO: Airport Ops (ga)\n\nBook now:\nhttps://fly.globeair.com/
- el/810bb842\n\nPlease note: All empty leg flights are subject to schedul
- e change!\n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\nT
- otal flight time: 44 minutes\nDistance: 128 miles\n\nContact us 24/7\nWh
- atsApp: https://wa.me/437221727400\nPhone: +437221727400\nEmail: custome
- rcare@globeair.com\nBooking / source: https://fly.globeair.com/el/810bb8
- 42\nEmpty-leg schedules can change or disappear at short notice. Confirm
-  with the operator/broker before making connecting travel plans.
+DESCRIPTION:Price: €990\nAircraft: Cessna Citation Mustang\nCapacity: 4 p
+ assengers\nAirports: LNZ → INN\nSource: GlobeAir\nOriginal price: €6\,90
+ 0\nCurrent price: €990 (–86%)\n(whole jet\, max. 4 pax)\n\nFlight#: GAC7
+ 55P\nFBO: Airport Ops (ga)\n\nBook now:\nhttps://fly.globeair.com/el/810
+ bb842\n\nPlease note: All empty leg flights are subject to schedule chan
+ ge!\n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\nTotal f
+ light time: 44 minutes\nDistance: 128 miles\n\nContact us 24/7\nWhatsApp
+ : https://wa.me/437221727400\nPhone: +437221727400\nEmail: customercare@
+ globeair.com\nBooking / source: https://fly.globeair.com/el/810bb842\nEm
+ pty-leg schedules can change or disappear at short notice. Confirm with 
+ the operator/broker before making connecting travel plans.
 URL:https://fly.globeair.com/el/810bb842
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -73,12 +49,12 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5f57a7ccf37f1db357c5726166906083c47b4147@emptylegs.local
-DTSTAMP:20261207T235602Z
+DTSTAMP:20261208T093841Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Linz → Innsbruck
 LOCATION:Linz
-DESCRIPTION:Price: €1\,419\nAircraft: Cessna Citation Mustang\nCapacity: 
+DESCRIPTION:Price: €1\,089\nAircraft: Cessna Citation Mustang\nCapacity: 
  4 passengers\nAirports: LOWL → LOWI\nSource: PrivJet\nPrice shown by Pri
  vJet includes its stated service fee. Confirm live availability before b
  ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
@@ -90,55 +66,55 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:140d5cee4a252b7a3f48ec10c6b790777acec663@globeair.com
-DTSTAMP:20261207T235602Z
-DTSTART:20261208T112100Z
-DTEND:20261208T131800Z
-SUMMARY:Nice → St Brieuc
-LOCATION:Nice
-DESCRIPTION:Price: €1\,710\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: NCE → SBK\nSource: GlobeAir\nOriginal price: €8\
- ,600\nCurrent price: €1\,710 (–80%)\n(whole jet\, max. 4 pax)\n\nFlight#
- : GAC648M\nFBO: Signature Flight Support\n\nBook now:\nhttps://fly.globe
- air.com/el/140d5cee\n\nPlease note: All empty leg flights are subject to
-  schedule change!\n\nAircraft: Cessna Citation Mustang\, operated by Glo
- beAir\nTotal flight time: 117 minutes\nDistance: 510 miles\n\nContact us
-  24/7\nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400\nEmail
- : customercare@globeair.com\nBooking / source: https://fly.globeair.com/
- el/140d5cee\nEmpty-leg schedules can change or disappear at short notice
- . Confirm with the operator/broker before making connecting travel plans
- .
-URL:https://fly.globeair.com/el/140d5cee
+UID:72dd7546f30cf5eacb4abf794ff92648fa06d717@globeair.com
+DTSTAMP:20261208T093841Z
+DTSTART:20261209T064300Z
+DTEND:20261209T072700Z
+SUMMARY:Genoa → Bolzano
+LOCATION:Genoa
+DESCRIPTION:Price: €1\,390\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: GOA → BZO\nSource: GlobeAir\nOriginal price: €5\
+ ,550\nCurrent price: €1\,390 (–75%)\n(whole jet\, max. 4 pax)\n\nFlight#
+ : GAC460S\nFBO: Ags Ops\n\nBook now:\nhttps://fly.globeair.com/el/72dd75
+ 46\n\nPlease note: All empty leg flights are subject to schedule change!
+ \n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\nTotal flig
+ ht time: 44 minutes\nDistance: 161 miles\n\nContact us 24/7\nWhatsApp: h
+ ttps://wa.me/437221727400\nPhone: +437221727400\nEmail: customercare@glo
+ beair.com\nBooking / source: https://fly.globeair.com/el/72dd7546\nEmpty
+ -leg schedules can change or disappear at short notice. Confirm with the
+  operator/broker before making connecting travel plans.
+URL:https://fly.globeair.com/el/72dd7546
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:ef7c685bfce80f4667e02536ccce63ab765db69f@globeair.com
-DTSTAMP:20261207T235602Z
-DTSTART:20261208T105000Z
-DTEND:20261208T113200Z
-SUMMARY:Turin → Bolzano
-LOCATION:Turin
-DESCRIPTION:Price: €1\,390\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: TRN → BZO\nSource: GlobeAir\nOriginal price: €6\
- ,500\nCurrent price: €1\,390 (–79%)\n(whole jet\, max. 4 pax)\n\nFlight#
- : GAC347Y\nFBO: AviaVIP\n\nBook now:\nhttps://fly.globeair.com/el/ef7c68
- 5b\n\nPlease note: All empty leg flights are subject to schedule change!
- \n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\nTotal flig
- ht time: 42 minutes\nDistance: 171 miles\n\nContact us 24/7\nWhatsApp: h
- ttps://wa.me/437221727400\nPhone: +437221727400\nEmail: customercare@glo
- beair.com\nBooking / source: https://fly.globeair.com/el/ef7c685b\nEmpty
- -leg schedules can change or disappear at short notice. Confirm with the
-  operator/broker before making connecting travel plans.
-URL:https://fly.globeair.com/el/ef7c685b
+UID:61f9be7e3d88f95f4cc69e4d4962e8620355b27d@globeair.com
+DTSTAMP:20261208T093841Z
+DTSTART:20261209T044300Z
+DTEND:20261209T055500Z
+SUMMARY:Hamburg → Luxembourg
+LOCATION:Hamburg
+DESCRIPTION:Price: €1\,290\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: HAM → LUX\nSource: GlobeAir\nOriginal price: €16
+ \,850\nCurrent price: €1\,290 (–92%)\n(whole jet\, max. 4 pax)\n\nFlight
+ #: GAC922S\nFBO: Executive Handling Hamburg\n\nBook now:\nhttps://fly.gl
+ obeair.com/el/61f9be7e\n\nPlease note: All empty leg flights are subject
+  to schedule change!\n\nAircraft: Cessna Citation Mustang\, operated by 
+ GlobeAir\nTotal flight time: 72 minutes\nDistance: 278 miles\n\nContact 
+ us 24/7\nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400\nEma
+ il: customercare@globeair.com\nBooking / source: https://fly.globeair.co
+ m/el/61f9be7e\nEmpty-leg schedules can change or disappear at short noti
+ ce. Confirm with the operator/broker before making connecting travel pla
+ ns.
+URL:https://fly.globeair.com/el/61f9be7e
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:205aa151d035be37497f0be7f99b39da90e85abd@emptylegs.local
-DTSTAMP:20261207T235602Z
+DTSTAMP:20261208T093841Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:EuroAirport Basel-Mulhouse-Freiburg Airport → Mengen-Hohentengen 
@@ -157,7 +133,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3bb016b730ebf9bd1bc4f4c6e7da0dce93585f3f@emptylegs.local
-DTSTAMP:20261207T235602Z
+DTSTAMP:20261208T093841Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Mengen-Hohentengen Airport → Nuremberg Airport
@@ -175,7 +151,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:67288e983561ef93ceeff4c6200789f98891d5ab@emptylegs.local
-DTSTAMP:20261207T235602Z
+DTSTAMP:20261208T093841Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Mengen-Hohentengen Airport → Sion Airport
