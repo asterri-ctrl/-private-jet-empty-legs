@@ -1,6 +1,6 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-08 23:29 UTC · public web sources only_
+_Updated 2026-12-09 11:10 UTC · public web sources only_
 
 ## AI / DC
 
@@ -12,6 +12,7 @@ _Updated 2026-12-08 23:29 UTC · public web sources only_
 
 ## Telecom
 
+- [EdgeConneX Enters Finland with €3 Billion Investment in Vaasa Data Center Campus - 01net](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0RMX3hsUVRZY0MxeExLbm1VZVVYeDFlN0dPSjY5cXFrYk5qWWVwaTFTcXV0MzIxUkJLZWJZcFlUcDFjRm1tUE5Ta2pid19lTUtSNnhydmJwb1FNZTdjQ0Q4WmdGS01lcUxHQzF4VVNzV095MWJPLUZxa2RxYmM2cHFDMG5qM1E4UXdIMUFZdG1razlWQTZNRkxGRVZvdm9TNmVIZg?oc=5) · 2026-12-09 — 01net
 - [Dark Fiber Network Market to Reach US$16.76 Billion by 2035 as - openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWlaZ25pZkJuaFhGWWxGRTFEdl9hdHdXYjFTYlE2cW5QQWpiY3ZtX3hqc0ZGdXEtQVdmSEc4NkY1ZVVQNW16eGUxRl9OaDhDMnJ0Q21wc2dsSjFMbWlMcW05SHJZTXZRQzZtVlBnR1ByUmtfWjBrMWVQWE1ZNHI0al93cHJOdzRxU0hVXy15QVNCQVhTWjdqWEFWLWFmZDg?oc=5) · 2026-12-08 — openPR.com
 - [Telia Norway wins network service and data coms contract from labour and welfare administration - Telecompaper](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZVA5Vms3aDE3QkNRaHBNS0VnTnhlWG1USXBLYmw1bVd6Q29IQ25uRHZabVI3QXNacV9uNHU3VVR2Z290UXA0dkVaWHc5ajJ1RU1oc0tJMlJ5ZzhQR0tHcUlqVU5uQ0Z1WTBGWEVVTl9rWndHS09tUm9YNFhHR21EVmtvSlZtdUhpZDVrZFFOM2h3OFZOTVhRdU4yVnprbUp3ZXdObi1VMHRrT3pCSzRLeUN6OUJlbm1DNFh3SUk1akE5LTJQM1RDM0lITTFlNkxNVmtoXw?oc=5) · 2026-11-25 — Telecompaper
 - [Telia Cygate and Evroc tie up to offer Government Cloud service in Sweden - Telecompaper](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZEtubzJTVDdhb0NsYzVhV1RsMGREeE5wN1haeG9NWVJaSnZCQ0tsTEg3Rjc1b3Nmc0dsWFdBMzB6RE1DWlM5aUZmZFhkSUVrVzNsbEJuZGFuNU5KcFZrRGxENml3SW9rNGc5ZDFWQ3FYZEg4a0JFcGlLZnR5WnBJeW9tT2lpZHBGcGN2UWMxTXhucWJFdnU0NDVCRTVQMEhKMXpXdXM5S2pqVm13TTA4SnBwYUVJdlU?oc=5) · 2026-11-19 — Telecompaper
