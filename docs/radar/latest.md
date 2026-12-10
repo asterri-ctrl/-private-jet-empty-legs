@@ -1,6 +1,6 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-09 11:10 UTC · public web sources only_
+_Updated 2026-12-10 02:56 UTC · public web sources only_
 
 ## AI / DC
 
@@ -12,6 +12,9 @@ _Updated 2026-12-09 11:10 UTC · public web sources only_
 
 ## Telecom
 
+- [EdgeConneX Announces €3 Billion Investment In Finland Data Center Campus To Support AI And Cloud Infrastructure - Pulse 2.0](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaEt2bGdrZHJZMjRWOGEwUlJ6cmFPaUZPZXU5NW5zYkwwVkFrUzB6WFhyQUVNWkN1OWljRlhXWkZsTnZtUTNjdXAwZXFOT3IzdWdiWTZXZm1IQVNWWURVT2tycXNXOXNRa2trcXZYWHNaRjNDa3J5bGZiWnlxVkpEbXVPNEI0VzlhUFZRNy1DWTN0Ui1rSWFwZGlIUUZYVGRDUTFRM1oxeVlsNkZ0SlRKZ2xuZ1ExTXhMVGhDRFlaQzBwN0prMndGanF4RQ?oc=5) · 2026-12-09 — Pulse 2.0
+- [EdgeConneX enters Finland with €3 billion data centre investment - Intelligent CIO](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDR3ekxlUzBnOGZDZFlXYXB1MUVfdDI0ZDgzTFdYSklzWkRnd3A0QlB2TjliaWgzVTc4OVFXZFM5WDZKZEVjN1A3dElDMVh4b0pLc3NiZkVnODRtUzU4MXFXb1NOM191QU5lTUR0NjFZVEZoTU1zczBwS0phTGVhZzMxZGEyLTF2NlNadmRBLXVGMHpUZDRPRnlZWHBwVW1jSVJmNXM5a3h5UlFXVkZR?oc=5) · 2026-12-09 — Intelligent CIO
+- [EdgeConneX enters Finland with €3b investment - Institutional Real Estate, Inc.](https://news.google.com/rss/articles/CBMid0FVX3lxTFBOMDJVdTA5QWljOHFpVTl5Tk9fUXk2dUR2U1BzTFlQTTlaSzNaa3VzMkI5ckR5LTJFMVZDTHhTN0luT1RfV3FKYk1panhIM2IzRFF3SUJxRFdMUW9iSzhya1pPYzExSTlrbUNpNjd3dFFhcl9YVnBR?oc=5) · 2026-12-09 — Institutional Real Estate, Inc.
 - [EdgeConneX Enters Finland with €3 Billion Investment in Vaasa Data Center Campus - 01net](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0RMX3hsUVRZY0MxeExLbm1VZVVYeDFlN0dPSjY5cXFrYk5qWWVwaTFTcXV0MzIxUkJLZWJZcFlUcDFjRm1tUE5Ta2pid19lTUtSNnhydmJwb1FNZTdjQ0Q4WmdGS01lcUxHQzF4VVNzV095MWJPLUZxa2RxYmM2cHFDMG5qM1E4UXdIMUFZdG1razlWQTZNRkxGRVZvdm9TNmVIZg?oc=5) · 2026-12-09 — 01net
 - [Dark Fiber Network Market to Reach US$16.76 Billion by 2035 as - openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWlaZ25pZkJuaFhGWWxGRTFEdl9hdHdXYjFTYlE2cW5QQWpiY3ZtX3hqc0ZGdXEtQVdmSEc4NkY1ZVVQNW16eGUxRl9OaDhDMnJ0Q21wc2dsSjFMbWlMcW05SHJZTXZRQzZtVlBnR1ByUmtfWjBrMWVQWE1ZNHI0al93cHJOdzRxU0hVXy15QVNCQVhTWjdqWEFWLWFmZDg?oc=5) · 2026-12-08 — openPR.com
 - [Telia Norway wins network service and data coms contract from labour and welfare administration - Telecompaper](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZVA5Vms3aDE3QkNRaHBNS0VnTnhlWG1USXBLYmw1bVd6Q29IQ25uRHZabVI3QXNacV9uNHU3VVR2Z290UXA0dkVaWHc5ajJ1RU1oc0tJMlJ5ZzhQR0tHcUlqVU5uQ0Z1WTBGWEVVTl9rWndHS09tUm9YNFhHR21EVmtvSlZtdUhpZDVrZFFOM2h3OFZOTVhRdU4yVnprbUp3ZXdObi1VMHRrT3pCSzRLeUN6OUJlbm1DNFh3SUk1akE5LTJQM1RDM0lITTFlNkxNVmtoXw?oc=5) · 2026-11-25 — Telecompaper
