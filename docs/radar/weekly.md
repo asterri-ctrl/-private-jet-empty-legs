@@ -1,6 +1,6 @@
 # Weekly Nordic Infrastructure Brief
 
-_Seven days through 2026-12-10 · public sources only_
+_Seven days through 2026-12-11 · public sources only_
 
 ## What matters
 
@@ -13,10 +13,6 @@ _Seven days through 2026-12-10 · public sources only_
 - **Resolven targets 1.05 GW capacity with Telangana data center MoU - ET Datacenters** — AI / datacentre demand. [ET Datacenters](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUVJwQklpdWVlMUxvUUxCa3lmbnlXX1ozWDkyRWVkWTBBbk5sZGk4R0dBc19zWFZGOVcxXzJINXBkSS1mUmVZZkU2N3FMazVQVTBBOFRsQ1FhY3AwcnhvZG55dmJSZUdrb1c2ek1Oa0k2cXJSYk1DeTdvNnAwRWFjWnZ4d2VsSVZtdjBSVWdwUWpCOTRmb1VuY1Y2ZGs2QUdhdHhVRFNXd0VKYWRoV2l6eF9hY1ZRZVJVX0dOXzlaX1FOM2U4T0lCY1JFYXNteDd6bDktc0t3SlgtU1FHLWtJ0gHkAUFVX3lxTE5ReFZTODBhenBoa180Nl8ybldpSEJhcW9aMFZzbXhlVXJXZUlYZnNrTGkxWHgwTU9lbEZnRnBtNE4ybFRZR2pnaEliQXFJNDVnaXBOSnk2aFF4Z21iT05SSHF6bkp4dWh5WTVYODN6T0xkdkVuYnFSWHdUSlJmWUg1LWdtVmxvUEZrZ3UybGM3angxdnhUWWs2SDhDTEtsV0sxTGIzWWdzMkNDVTJPeE45cFBWSmlYaDFieTBMaEdHZFpPTl9rRzhNdWdHRy1YejlDdXNla1hPSXJJWWl1c0dfc1R6MQ?oc=5)
 
 ## By theme
-
-### AI / DC
-
-- [Telecom news: GlobalConnect, Project BRIDGE, Sequans, AT&T, Ericsson - TelecomLead](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVU8zN0NZUzNkXzVwaUVYUXZrTkRwMHpOOWRQaUR3eWFPckt4NFhsWTFULVBFREFiWVBXbHJPcXZoZno1RXlHZ1pmMGxpY1NqbUZVTTlHYnNhbkNkcXV4bmdMemd3M2M2cjF0Q21yVW1RbGxXc0QwbEZZVHFlZHNWMy1SQ3FEYnhCZEZsVGRNWW5IWmJNcTZnT01PVG5ZdHfSAacBQVVfeXFMUDdJeEdfcjhvRm5tTHZLak5vcUxVcHYxVWtvYTNBSHJ0eW9ZOFJLMUJOcWNxNmthd2MtcWNZLVhiTHhvaGo3OHlvX3ZjMkVhLXF5UFdIa1lDOXREMFNNRG1PcjlLdnBLWDNlU2M4eEpuaXJUcG1xVElUOVQyeEFBY2dGT2htSy1iRF9fQlNMRFFCX29vR1RwSnpDZ1YxYjRrX3ZzRk9sZms?oc=5) — Nordic infrastructure signal
 
 ### Telecom
 
