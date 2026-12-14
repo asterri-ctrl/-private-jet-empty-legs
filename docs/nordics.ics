@@ -7,26 +7,8 @@ X-WR-CALNAME:Empty Legs · Nordics
 X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
-UID:f1c0f2f1216b3bf478e74bf32285cd145e24c002@emptylegs.local
-DTSTAMP:20261213T162157Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Sønderborg Airport → Braunschweig-Wolfsburg Airport
-LOCATION:Sønderborg Airport
-DESCRIPTION:Price: $2\,272\nAircraft: Pilatus PC 12\nCapacity: 6 passenge
- rs\nAirports: EKSB → EDVE\nSource: PrivJet\nPrice shown by PrivJet inclu
- des its stated service fee. Confirm live availability before booking.\nB
- ooking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedu
- les can change or disappear at short notice. Confirm with the operator/b
- roker before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:jetfly-18580@emptylegs.local
-DTSTAMP:20261213T162157Z
+DTSTAMP:20261214T063649Z
 DTSTART:20261218T082000Z
 DTEND:20261218T110000Z
 SUMMARY:Zweibrucken → Jonkoping
