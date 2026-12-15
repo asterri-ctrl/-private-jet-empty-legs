@@ -1,6 +1,6 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-14 06:23 UTC · public web sources only_
+_Updated 2026-12-15 04:59 UTC · public web sources only_
 
 ## AI / DC
 
@@ -10,7 +10,6 @@ _Updated 2026-12-14 06:23 UTC · public web sources only_
 
 ## Telecom
 
-- [EdgeConneX commits €3 billion to data center campus in Vaasa - ET Datacenters](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOFF6WTZxRi1xM2ZUUEdrck15OE51X0tVcUhteVpfcDE2VG80SV9qS0pieS05SVJpM0ZjRndZQm1XMGt0aGdOeUtSWHN1VG5mMDBWYzRmc1JGVnBGMEVDcTB6cUdFZ3dndER5TUVXRzJ3djRhdENMb1VtaFVpbDhWNW9CbHQwQWp4WWZOdWYtc18tUlFndE1QOWlPRTQxMlNORThsTS1oclh4VTRVY0MtdUFkcHZDMG45NEFaNkRublVQS0VTU1JrS3hhV1BSaEhlei1QdlBiMkjSAd4BQVVfeXFMT2thYzh1WVhrV3lEY3djYU8zb3ZPd2pScjlpY2I5T1ZDeTJoTmtORGdCZEJBZ21qdm1YcEx4dkZfenlwNnZxeW9xT0pRRDNTOTFNQm5Oem5jVFVlRER5eGp1OGRmX0FOekl3Yzk1RzVWV1docTVKcmZRb3VuVmVUeTB2aFlteHJ1T2wwNi1xZHh5THlmMkN3a1kyZERxYmZtdGl6cTRfLVJpUHBBLUItZXRkakdVZWJlbVVVWk5yOEVEV1kxb2FuTUo4a040dDUyX0cxd0MxTlcxNUVRM29B?oc=5) · 2026-12-11 — ET Datacenters
 - [EdgeConneX makes Finland debut with EUR 3 bln investment in Vaasa campus - Telecompaper](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSkZNajFwY0t5XzZkWUpjZlM4N1R6eXphSWJSZm9zd1Y5WC1wREI0TzRBYm1rRERmc2dMc2xkSDluUk1NZUk3cVFvM0RGNnJMY3VELU5TMi15bXpISzl6VmdEazNlNEF2REVMdm1Xd09faUx5RTlPV0NqODltS3VkRmlnc3dtbnk0NXEyaFhVNHNqdno5cGZWYkpBUWljWHJkSUpGSUtGMld1Tkl0Sk1hNG55M1V3Zw?oc=5) · 2026-12-10 — Telecompaper
 - [Resolven targets 1.05 GW capacity with Telangana data center MoU - ET Datacenters](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUVJwQklpdWVlMUxvUUxCa3lmbnlXX1ozWDkyRWVkWTBBbk5sZGk4R0dBc19zWFZGOVcxXzJINXBkSS1mUmVZZkU2N3FMazVQVTBBOFRsQ1FhY3AwcnhvZG55dmJSZUdrb1c2ek1Oa0k2cXJSYk1DeTdvNnAwRWFjWnZ4d2VsSVZtdjBSVWdwUWpCOTRmb1VuY1Y2ZGs2QUdhdHhVRFNXd0VKYWRoV2l6eF9hY1ZRZVJVX0dOXzlaX1FOM2U4T0lCY1JFYXNteDd6bDktc0t3SlgtU1FHLWtJ0gHkAUFVX3lxTE5ReFZTODBhenBoa180Nl8ybldpSEJhcW9aMFZzbXhlVXJXZUlYZnNrTGkxWHgwTU9lbEZnRnBtNE4ybFRZR2pnaEliQXFJNDVnaXBOSnk2aFF4Z21iT05SSHF6bkp4dWh5WTVYODN6T0xkdkVuYnFSWHdUSlJmWUg1LWdtVmxvUEZrZ3UybGM3angxdnhUWWs2SDhDTEtsV0sxTGIzWWdzMkNDVTJPeE45cFBWSmlYaDFieTBMaEdHZFpPTl9rRzhNdWdHRy1YejlDdXNla1hPSXJJWWl1c0dfc1R6MQ?oc=5) · 2026-12-10 — ET Datacenters
 - [EdgeConneX commits €3 billion to data center project in Vaasa, Finland - W.Media](https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDlwMnc0bFZFUVZkcGlPaDMtUW5qYkY0QXNEVW10QTR5UmhXS1g3dU43YVNCWlZ6RG9BeUJEUmdoS044MXI2QkJfUGZQSlJwRkZMaG1SbTBmQTZjcWw1MkFkV2VUVnJNR3NKaHJCc0JIekpPNEc5Wkl1aTFadmZaMm8yUm1aNUQ4N011dmJ5QQ?oc=5) · 2026-12-10 — W.Media
