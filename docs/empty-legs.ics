@@ -7,235 +7,108 @@ X-WR-CALNAME:Private Jet Empty Legs
 X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
-UID:jetfly-18447@emptylegs.local
-DTSTAMP:20261214T063649Z
-DTSTART:20261214T160000Z
-DTEND:20261214T171000Z
-SUMMARY:Bournemouth → Laval
-LOCATION:Bournemouth
-DESCRIPTION:Aircraft: PC-12\nAirports: EGHH → LFOV\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-TUA. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:jetfly-18450@emptylegs.local
-DTSTAMP:20261214T063649Z
-DTSTART:20261214T101500Z
-DTEND:20261214T122000Z
-SUMMARY:Farnborough → Saanen
-LOCATION:Farnborough
-DESCRIPTION:Aircraft: PC-12\nAirports: EGLF → LSGK\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-TWD. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:jetfly-18589@emptylegs.local
-DTSTAMP:20261214T063649Z
-DTSTART:20261214T110000Z
-DTEND:20261214T120500Z
-SUMMARY:Annecy → Nice
-LOCATION:Annecy
-DESCRIPTION:Aircraft: PC-12\nAirports: LFLP → LFMN\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-RDS. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:07c00c0a42118f9011b22df01fe3a347ea0d3c1e@emptylegs.local
-DTSTAMP:20261214T063649Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Salzburg → Linz
-LOCATION:Salzburg
-DESCRIPTION:Price: €1\,102\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: LOWS → LOWL\nSource: PrivJet\nPrice shown by Pri
- vJet includes its stated service fee. Confirm live availability before b
- ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
- leg schedules can change or disappear at short notice. Confirm with the 
- operator/broker before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:jetfly-18401@emptylegs.local
-DTSTAMP:20261214T063649Z
-DTSTART:20261214T140500Z
-DTEND:20261214T144000Z
-SUMMARY:Geneva → Sion
-LOCATION:Geneva
-DESCRIPTION:Aircraft: PC-12\nAirports: LSGG → LSGS\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-BNZ. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:f6880b65752381aaf2e95c38c013ab337dfcf052@emptylegs.local
-DTSTAMP:20261214T063649Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Zürich → Rome
-LOCATION:Zürich
-DESCRIPTION:Price: €1\,199\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: LSZH → LIRA\nSource: PrivJet\nPrice shown by Pri
- vJet includes its stated service fee. Confirm live availability before b
- ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
- leg schedules can change or disappear at short notice. Confirm with the 
- operator/broker before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:a7b6c7f58828da8a7cfca01a8e7ecbbcea23e75e@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261214T094300Z
-DTEND:20261214T100400Z
-SUMMARY:Salzburg → Linz
-LOCATION:Salzburg
-DESCRIPTION:Price: €1\,002\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: SZG → LNZ\nSource: GlobeAir\nOriginal price: €8\
- ,450\nCurrent price: €1\,002 (–88%)\n(whole jet\, max. 4 pax)\n\nFlight#
- : GAC542T\nFBO: General Aviation Handling Service\n\nBook now:\nhttps://
- fly.globeair.com/el/a7b6c7f5\n\nPlease note: All empty leg flights are s
- ubject to schedule change!\n\nAircraft: Cessna Citation Mustang\, operat
- ed by GlobeAir\nTotal flight time: 21 minutes\nDistance: 54 miles\n\nCon
- tact us 24/7\nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400
- \nEmail: customercare@globeair.com\nBooking / source: https://fly.globea
- ir.com/el/a7b6c7f5\nEmpty-leg schedules can change or disappear at short
-  notice. Confirm with the operator/broker before making connecting trave
- l plans.
-URL:https://fly.globeair.com/el/a7b6c7f5
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:7350c8b35c45e6d9ece80946e679e0d71fab2a97@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261214T104500Z
-DTEND:20261214T115600Z
-SUMMARY:Zürich → Rome
-LOCATION:Zürich
-DESCRIPTION:Price: €1\,090\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: ZRH → CIA\nSource: GlobeAir\nOriginal price: €9\
- ,650\nCurrent price: €1\,090 (–89%)\n(whole jet\, max. 4 pax)\n\nFlight#
- : GAC465G\nFBO: Jet Aviation (South)\n\nBook now:\nhttps://fly.globeair.
- com/el/7350c8b3\n\nPlease note: All empty leg flights are subject to sch
- edule change!\n\nAircraft: Cessna Citation Mustang\, operated by GlobeAi
- r\nTotal flight time: 71 minutes\nDistance: 381 miles\n\nContact us 24/7
- \nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400\nEmail: cus
- tomercare@globeair.com\nBooking / source: https://fly.globeair.com/el/73
- 50c8b3\nEmpty-leg schedules can change or disappear at short notice. Con
- firm with the operator/broker before making connecting travel plans.
-URL:https://fly.globeair.com/el/7350c8b3
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:685880a574416a5fcee0c78c78c1710dc7e59bc6@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261215T182200Z
-DTEND:20261215T200900Z
+DTSTAMP:20261215T030413Z
+DTSTART:20261215T182500Z
+DTEND:20261215T201800Z
 SUMMARY:Antwerp → Dublin
 LOCATION:Antwerp
-DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  ANR → DUB\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 27%.\nBooking / source: https:/
- /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
- disappear at short notice. Confirm with the operator/broker before makin
- g connecting travel plans.
-URL:https://www.globeair.com/emptylegs/calendar
+DESCRIPTION:Price: €1\,000\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: ANR → DUB\nSource: GlobeAir\nOriginal price: €12
+ \,550\nCurrent price: €1\,000 (–92%)\n(whole jet\, max. 4 pax)\n\nFlight
+ #: GAC151F\nFBO: ASL Handling Services\n\nBook now:\nhttps://fly.globeai
+ r.com/el/685880a5\n\nPlease note: All empty leg flights are subject to s
+ chedule change!\n\nAircraft: Cessna Citation Mustang\, operated by Globe
+ Air\nTotal flight time: 113 minutes\nDistance: 415 miles\n\nContact us 2
+ 4/7\nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400\nEmail: 
+ customercare@globeair.com\nBooking / source: https://fly.globeair.com/el
+ /685880a5\nEmpty-leg schedules can change or disappear at short notice. 
+ Confirm with the operator/broker before making connecting travel plans.
+URL:https://fly.globeair.com/el/685880a5
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:93f36bf800faa90562693d0770c88afdc8318db7@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261215T095200Z
-DTEND:20261215T105300Z
-SUMMARY:Düsseldorf → Berlin
-LOCATION:Düsseldorf
-DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  DUS → BER\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 61%.\nBooking / source: https:/
- /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
- disappear at short notice. Confirm with the operator/broker before makin
- g connecting travel plans.
-URL:https://www.globeair.com/emptylegs/calendar
+UID:08d1551111ca6a417de82b11a2ae984cd9fdb526@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Paderborn → Cardiff
+LOCATION:Paderborn
+DESCRIPTION:Price: €1\,107\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: EDLP → EGFF\nSource: PrivJet\nPrice shown by Pri
+ vJet includes its stated service fee. Confirm live availability before b
+ ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
+ leg schedules can change or disappear at short notice. Confirm with the 
+ operator/broker before making connecting travel plans.
+URL:https://www.privjet.net/en/empty-legs
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:780c6ae453d049d1456c6f47488d586b1de29a28@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Badenbaden → London City
+LOCATION:Badenbaden
+DESCRIPTION:Price: €1\,107\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: EDSB → EGLC\nSource: PrivJet\nPrice shown by Pri
+ vJet includes its stated service fee. Confirm live availability before b
+ ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
+ leg schedules can change or disappear at short notice. Confirm with the 
+ operator/broker before making connecting travel plans.
+URL:https://www.privjet.net/en/empty-legs
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4a94edff00ae7d073a0081fae1485bb87a21664c@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261215T155300Z
-DTEND:20261215T172500Z
+DTSTAMP:20261215T030413Z
+DTSTART:20261215T143500Z
+DTEND:20261215T162800Z
 SUMMARY:Badenbaden → London City
 LOCATION:Badenbaden
-DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  FKB → LCY\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 43%.\nBooking / source: https:/
- /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
- disappear at short notice. Confirm with the operator/broker before makin
- g connecting travel plans.
-URL:https://www.globeair.com/emptylegs/calendar
+DESCRIPTION:Price: €1\,006\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: FKB → LCY\nSource: GlobeAir\nOriginal price: €9\
+ ,150\nCurrent price: €1\,006 (–89%)\n(whole jet\, max. 4 pax)\n\nFlight#
+ : GAC636D\nFBO: AVANGARD\n\nBook now:\nhttps://fly.globeair.com/el/4a94e
+ dff\n\nPlease note: All empty leg flights are subject to schedule change
+ !\n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\nTotal fli
+ ght time: 113 minutes\nDistance: 349 miles\n\nContact us 24/7\nWhatsApp:
+  https://wa.me/437221727400\nPhone: +437221727400\nEmail: customercare@g
+ lobeair.com\nBooking / source: https://fly.globeair.com/el/4a94edff\nEmp
+ ty-leg schedules can change or disappear at short notice. Confirm with t
+ he operator/broker before making connecting travel plans.
+URL:https://fly.globeair.com/el/4a94edff
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:308ba1e16f8e84b1bc762f580f7fc50c7f1a0a10@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261215T110100Z
-DTEND:20261215T115400Z
-SUMMARY:Paris Le Bourget → London Biggin Hill
-LOCATION:Paris Le Bourget
-DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  LBG → BQH\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 66%.\nBooking / source: https:/
- /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
- disappear at short notice. Confirm with the operator/broker before makin
- g connecting travel plans.
-URL:https://www.globeair.com/emptylegs/calendar
+UID:8d832898c26197ed930453c6b7151ab51fc8a305@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Annecy → Geneva
+LOCATION:Annecy
+DESCRIPTION:Price: €1\,551\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: LFLP → LSGG\nSource: PrivJet\nPrice shown by Pri
+ vJet includes its stated service fee. Confirm live availability before b
+ ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
+ leg schedules can change or disappear at short notice. Confirm with the 
+ operator/broker before making connecting travel plans.
+URL:https://www.privjet.net/en/empty-legs
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18474@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261215T143500Z
 DTEND:20261215T152000Z
 SUMMARY:Bolzano → Venezia
@@ -252,33 +125,190 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:a137cecaa31904913327598a5a4b2fabba605168@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261215T150500Z
-DTEND:20261215T164500Z
-SUMMARY:Annecy → London Biggin Hill
+UID:a5f3833688e227a31e0cec6101d30085624138cb@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261215T132800Z
+DTEND:20261215T135600Z
+SUMMARY:Linz → Innsbruck
+LOCATION:Linz
+DESCRIPTION:Price: €1\,002\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: LNZ → INN\nSource: GlobeAir\nOriginal price: €11
+ \,900\nCurrent price: €1\,002 (–92%)\n(whole jet\, max. 4 pax)\n\nFlight
+ #: GAC586L\nFBO: Airport Ops (ga)\n\nBook now:\nhttps://fly.globeair.com
+ /el/a5f38336\n\nPlease note: All empty leg flights are subject to schedu
+ le change!\n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\n
+ Total flight time: 28 minutes\nDistance: 128 miles\n\nContact us 24/7\nW
+ hatsApp: https://wa.me/437221727400\nPhone: +437221727400\nEmail: custom
+ ercare@globeair.com\nBooking / source: https://fly.globeair.com/el/a5f38
+ 336\nEmpty-leg schedules can change or disappear at short notice. Confir
+ m with the operator/broker before making connecting travel plans.
+URL:https://fly.globeair.com/el/a5f38336
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0ad1a80a814131ba87af683df2eb691efada2cc1@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Linz → Innsbruck
+LOCATION:Linz
+DESCRIPTION:Price: €1\,102\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: LOWL → LOWI\nSource: PrivJet\nPrice shown by Pri
+ vJet includes its stated service fee. Confirm live availability before b
+ ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
+ leg schedules can change or disappear at short notice. Confirm with the 
+ operator/broker before making connecting travel plans.
+URL:https://www.privjet.net/en/empty-legs
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b2721f1b23420e5119ffe861205bcbdf3d043662@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Vienna → Linz
+LOCATION:Vienna
+DESCRIPTION:Price: €1\,102\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: LOWW → LOWL\nSource: PrivJet\nPrice shown by Pri
+ vJet includes its stated service fee. Confirm live availability before b
+ ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
+ leg schedules can change or disappear at short notice. Confirm with the 
+ operator/broker before making connecting travel plans.
+URL:https://www.privjet.net/en/empty-legs
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6497871308e4a9aa90ec47c646457b71c0f65f23@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261215T144000Z
+DTEND:20261215T145400Z
+SUMMARY:Annecy → Geneva
 LOCATION:Annecy
-DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  NCY → BQH\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 39%.\nBooking / source: https:/
- /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
- disappear at short notice. Confirm with the operator/broker before makin
- g connecting travel plans.
-URL:https://www.globeair.com/emptylegs/calendar
+DESCRIPTION:Price: €1\,410\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: NCY → GVA\nSource: GlobeAir\nOriginal price: €7\
+ ,950\nCurrent price: €1\,410 (–82%)\n(whole jet\, max. 4 pax)\n\nFlight#
+ : GAC656P\nFBO: VINCI Aéroport Annecy\n\nBook now:\nhttps://fly.globeair
+ .com/el/64978713\n\nPlease note: All empty leg flights are subject to sc
+ hedule change!\n\nAircraft: Cessna Citation Mustang\, operated by GlobeA
+ ir\nTotal flight time: 14 minutes\nDistance: 18 miles\n\nContact us 24/7
+ \nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400\nEmail: cus
+ tomercare@globeair.com\nBooking / source: https://fly.globeair.com/el/64
+ 978713\nEmpty-leg schedules can change or disappear at short notice. Con
+ firm with the operator/broker before making connecting travel plans.
+URL:https://fly.globeair.com/el/64978713
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:909a95ff56ee54d30e2c1a3fa834a0a3002f6525@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261215T172700Z
+DTSTAMP:20261215T030413Z
+DTSTART:20261215T173100Z
 DTEND:20261215T191900Z
 SUMMARY:Paderborn → Cardiff
 LOCATION:Paderborn
+DESCRIPTION:Price: €1\,006\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: PAD → CWL\nSource: GlobeAir\nOriginal price: €10
+ \,850\nCurrent price: €1\,006 (–91%)\n(whole jet\, max. 4 pax)\n\nFlight
+ #: GAC789C\nFBO: Operations PAD\n\nBook now:\nhttps://fly.globeair.com/e
+ l/909a95ff\n\nPlease note: All empty leg flights are subject to schedule
+  change!\n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\nTo
+ tal flight time: 108 minutes\nDistance: 446 miles\n\nContact us 24/7\nWh
+ atsApp: https://wa.me/437221727400\nPhone: +437221727400\nEmail: custome
+ rcare@globeair.com\nBooking / source: https://fly.globeair.com/el/909a95
+ ff\nEmpty-leg schedules can change or disappear at short notice. Confirm
+  with the operator/broker before making connecting travel plans.
+URL:https://fly.globeair.com/el/909a95ff
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0dcd5bbff1069c216df96d77d4ebfb9117cff522@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261215T150600Z
+DTEND:20261215T160400Z
+SUMMARY:Perpignan → La Rochelle
+LOCATION:Perpignan
+DESCRIPTION:Price: €1\,410\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: PGF → LRH\nSource: GlobeAir\nOriginal price: €7\
+ ,900\nCurrent price: €1\,410 (–82%)\n(whole jet\, max. 4 pax)\n\nFlight#
+ : GAC485Y\nFBO: Aeroport Perpignan Sud de France\n\nBook now:\nhttps://f
+ ly.globeair.com/el/0dcd5bbf\n\nPlease note: All empty leg flights are su
+ bject to schedule change!\n\nAircraft: Cessna Citation Mustang\, operate
+ d by GlobeAir\nTotal flight time: 58 minutes\nDistance: 270 miles\n\nCon
+ tact us 24/7\nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400
+ \nEmail: customercare@globeair.com\nBooking / source: https://fly.globea
+ ir.com/el/0dcd5bbf\nEmpty-leg schedules can change or disappear at short
+  notice. Confirm with the operator/broker before making connecting trave
+ l plans.
+URL:https://fly.globeair.com/el/0dcd5bbf
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ad3df6cce18370f3d578b39aa8c7c4b641e397fa@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261215T100500Z
+DTEND:20261215T105900Z
+SUMMARY:Turin → Pisa
+LOCATION:Turin
+DESCRIPTION:Price: €1\,090\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: TRN → PSA\nSource: GlobeAir\nOriginal price: €5\
+ ,900\nCurrent price: €1\,090 (–82%)\n(whole jet\, max. 4 pax)\n\nFlight#
+ : GAC932E\nFBO: AviaVIP\n\nBook now:\nhttps://fly.globeair.com/el/ad3df6
+ cc\n\nPlease note: All empty leg flights are subject to schedule change!
+ \n\nAircraft: Cessna Citation Mustang\, operated by GlobeAir\nTotal flig
+ ht time: 54 minutes\nDistance: 148 miles\n\nContact us 24/7\nWhatsApp: h
+ ttps://wa.me/437221727400\nPhone: +437221727400\nEmail: customercare@glo
+ beair.com\nBooking / source: https://fly.globeair.com/el/ad3df6cc\nEmpty
+ -leg schedules can change or disappear at short notice. Confirm with the
+  operator/broker before making connecting travel plans.
+URL:https://fly.globeair.com/el/ad3df6cc
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ae1923d3838b1b22d52ae631a206cd553b390daa@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261215T051800Z
+DTEND:20261215T053900Z
+SUMMARY:Vienna → Linz
+LOCATION:Vienna
+DESCRIPTION:Price: €1\,002\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: VIE → LNZ\nSource: GlobeAir\nOriginal price: €14
+ \,700\nCurrent price: €1\,002 (–93%)\n(whole jet\, max. 4 pax)\n\nFlight
+ #: GAC647E\nFBO: Jet Aviation Vienna\n\nBook now:\nhttps://fly.globeair.
+ com/el/ae1923d3\n\nPlease note: All empty leg flights are subject to sch
+ edule change!\n\nAircraft: Cessna Citation Mustang\, operated by GlobeAi
+ r\nTotal flight time: 21 minutes\nDistance: 95 miles\n\nContact us 24/7\
+ nWhatsApp: https://wa.me/437221727400\nPhone: +437221727400\nEmail: cust
+ omercare@globeair.com\nBooking / source: https://fly.globeair.com/el/ae1
+ 923d3\nEmpty-leg schedules can change or disappear at short notice. Conf
+ irm with the operator/broker before making connecting travel plans.
+URL:https://fly.globeair.com/el/ae1923d3
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cb617a026bf2e4539fb8de2925f5536b42c24c46@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261216T123300Z
+DTEND:20261216T131000Z
+SUMMARY:Bolzano → Munich
+LOCATION:Bolzano
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  PAD → CWL\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 32%.\nBooking / source: https:/
+  BZO → MUC\nSource: GlobeAir\nPlease note: This empty leg flight is not 
+ confirmed yet.\n\nCurrent probability is 75%.\nBooking / source: https:/
  /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
  disappear at short notice. Confirm with the operator/broker before makin
  g connecting travel plans.
@@ -288,14 +318,14 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:0dcd5bbff1069c216df96d77d4ebfb9117cff522@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261215T150300Z
-DTEND:20261215T161900Z
-SUMMARY:Perpignan → La Rochelle
-LOCATION:Perpignan
+UID:4bb05f8e1049abe75211c4cb98b54d729bed6f85@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261216T083800Z
+DTEND:20261216T095400Z
+SUMMARY:Cologne-Bonn → London Biggin Hill
+LOCATION:Cologne-Bonn
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  PGF → LRH\nSource: GlobeAir\nPlease note: This empty leg flight is not 
+  CGN → BQH\nSource: GlobeAir\nPlease note: This empty leg flight is not 
  confirmed yet.\n\nCurrent probability is 53%.\nBooking / source: https:/
  /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
  disappear at short notice. Confirm with the operator/broker before makin
@@ -306,105 +336,15 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:ad3df6cce18370f3d578b39aa8c7c4b641e397fa@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261215T101500Z
-DTEND:20261215T105500Z
-SUMMARY:Turin → Pisa
-LOCATION:Turin
+UID:8617ce17597cf8a6e9f7743d07463b302e334da3@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261216T132300Z
+DTEND:20261216T142400Z
+SUMMARY:Paris Le Bourget → Dortmund
+LOCATION:Paris Le Bourget
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  TRN → PSA\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 74%.\nBooking / source: https:/
- /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
- disappear at short notice. Confirm with the operator/broker before makin
- g connecting travel plans.
-URL:https://www.globeair.com/emptylegs/calendar
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:8fd4fd286092a6e987e79241a50f9e016b76d49a@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261215T125100Z
-DTEND:20261215T135500Z
-SUMMARY:Vienna → Innsbruck
-LOCATION:Vienna
-DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  VIE → INN\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 60%.\nBooking / source: https:/
- /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
- disappear at short notice. Confirm with the operator/broker before makin
- g connecting travel plans.
-URL:https://www.globeair.com/emptylegs/calendar
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:cb617a026bf2e4539fb8de2925f5536b42c24c46@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261216T123300Z
-DTEND:20261216T131000Z
-SUMMARY:Bolzano → Munich
-LOCATION:Bolzano
-DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  BZO → MUC\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 59%.\nBooking / source: https:/
- /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
- disappear at short notice. Confirm with the operator/broker before makin
- g connecting travel plans.
-URL:https://www.globeair.com/emptylegs/calendar
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:843d0063fa7f95d08bc8443a345f130460f0f8f9@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261216T123500Z
-DTEND:20261216T135400Z
-SUMMARY:Cologne-Bonn → London Northolt
-LOCATION:Cologne-Bonn
-DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  CGN → NHT\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 40%.\nBooking / source: https:/
- /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
- disappear at short notice. Confirm with the operator/broker before makin
- g connecting travel plans.
-URL:https://www.globeair.com/emptylegs/calendar
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:jetfly-18540@emptylegs.local
-DTSTAMP:20261214T063649Z
-DTSTART:20261216T130000Z
-DTEND:20261216T140500Z
-SUMMARY:Zweibrucken → Lausanne
-LOCATION:Zweibrucken
-DESCRIPTION:Aircraft: PC-12\nAirports: EDRZ → LSGL\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-RJD. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:046734aba1ae35e70c7a73660004ee62f2669854@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261216T133500Z
-DTEND:20261216T145400Z
-SUMMARY:Geneva → Dortmund
-LOCATION:Geneva
-DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  GVA → DTM\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 40%.\nBooking / source: https:/
+  LBG → DTM\nSource: GlobeAir\nPlease note: This empty leg flight is not 
+ confirmed yet.\n\nCurrent probability is 61%.\nBooking / source: https:/
  /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
  disappear at short notice. Confirm with the operator/broker before makin
  g connecting travel plans.
@@ -415,14 +355,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:54b4deaa948698d3bf41e44f65b990c240e6252a@globeair.com
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261216T080700Z
 DTEND:20261216T092400Z
 SUMMARY:Paris Le Bourget → Humberside
 LOCATION:Paris Le Bourget
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   LBG → HUY\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 41%.\nBooking / source: https:/
+ confirmed yet.\n\nCurrent probability is 52%.\nBooking / source: https:/
  /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
  disappear at short notice. Confirm with the operator/broker before makin
  g connecting travel plans.
@@ -432,13 +372,49 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ef652ed11c833729b7f5125c0c0236b46616b875@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261216T111000Z
+DTEND:20261216T120700Z
+SUMMARY:Paris Le Bourget → London Northolt
+LOCATION:Paris Le Bourget
+DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
+  LBG → NHT\nSource: GlobeAir\nPlease note: This empty leg flight is not 
+ confirmed yet.\n\nCurrent probability is 64%.\nBooking / source: https:/
+ /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
+ disappear at short notice. Confirm with the operator/broker before makin
+ g connecting travel plans.
+URL:https://www.globeair.com/emptylegs/calendar
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jetfly-18685@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART:20261216T120000Z
+DTEND:20261216T142000Z
+SUMMARY:Girona → Zweibrucken
+LOCATION:Girona
+DESCRIPTION:Aircraft: PC-12\nAirports: LEGE → EDRZ\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-BSL. Confirm live 
+ availability directly with Jetfly.\nBooking / source: https://empty-legs
+ .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
+ t notice. Confirm with the operator/broker before making connecting trav
+ el plans.
+URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jetfly-18506@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261216T130000Z
-DTEND:20261216T145500Z
-SUMMARY:Biarritz → Paris
+DTEND:20261216T150000Z
+SUMMARY:Biarritz → Saanen
 LOCATION:Biarritz
-DESCRIPTION:Aircraft: PC-12\nAirports: LFBZ → LFPB\nSource: Jetfly\nJetfl
+DESCRIPTION:Aircraft: PC-12\nAirports: LFBZ → LSGK\nSource: Jetfly\nJetfl
  y/Fly7 published empty leg. Aircraft registration: OH-RDS. Confirm live 
  availability directly with Jetfly.\nBooking / source: https://empty-legs
  .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
@@ -450,15 +426,33 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jetfly-18676@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART:20261216T075500Z
+DTEND:20261216T091000Z
+SUMMARY:Geneva → Nice
+LOCATION:Geneva
+DESCRIPTION:Aircraft: PC-12\nAirports: LSGG → LFMN\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-DPL. Confirm live 
+ availability directly with Jetfly.\nBooking / source: https://empty-legs
+ .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
+ t notice. Confirm with the operator/broker before making connecting trav
+ el plans.
+URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:37233a23dc2daccbc87fa604aa2e7b5d7ad4fbad@globeair.com
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261217T112000Z
 DTEND:20261217T115700Z
 SUMMARY:Bern → Badenbaden
 LOCATION:Bern
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   BRN → FKB\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 42%.\nBooking / source: https:/
+ confirmed yet.\n\nCurrent probability is 59%.\nBooking / source: https:/
  /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
  disappear at short notice. Confirm with the operator/broker before makin
  g connecting travel plans.
@@ -469,14 +463,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:56dd0a2c0d4a27ec3ecac19e561669917842afe0@globeair.com
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261217T125600Z
 DTEND:20261217T143900Z
 SUMMARY:Cardiff → Hamburg
 LOCATION:Cardiff
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   CWL → HAM\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 21%.\nBooking / source: https:/
+ confirmed yet.\n\nCurrent probability is 29%.\nBooking / source: https:/
  /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
  disappear at short notice. Confirm with the operator/broker before makin
  g connecting travel plans.
@@ -487,7 +481,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18534@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261217T163000Z
 DTEND:20261217T174000Z
 SUMMARY:Brussels → London
@@ -504,26 +498,8 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:e4c7ee70bafbb15945d6095d7e8dae00d3414a0e@emptylegs.local
-DTSTAMP:20261214T063649Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Friedrichshafen/Bodensee → Zurich
-LOCATION:Friedrichshafen/Bodensee
-DESCRIPTION:Price: €2\,662\nAircraft: Phenom 300E\nCapacity: 9 passengers
- \nAirports: EDNY → LSZH\nSource: PrivJet\nPrice shown by PrivJet include
- s its stated service fee. Confirm live availability before booking.\nBoo
- king / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedule
- s can change or disappear at short notice. Confirm with the operator/bro
- ker before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:4919292794a39703ba74642dceaf4306eea62deb@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Rostock-Laage Airport → Berlin Brandenburg Airport
@@ -541,7 +517,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:42cda055984e17666ac474e69d63fa5614c12ded@globeair.com
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261217T152800Z
 DTEND:20261217T162000Z
 SUMMARY:Florence → Cuneo
@@ -559,7 +535,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18535@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261217T060000Z
 DTEND:20261217T070000Z
 SUMMARY:Clermont Ferrand → Montpellier
@@ -577,7 +553,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18572@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261217T120000Z
 DTEND:20261217T125500Z
 SUMMARY:Lyon → Buochs
@@ -595,7 +571,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18585@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261217T200000Z
 DTEND:20261217T205500Z
 SUMMARY:Montpellier → Clermont Ferrand
@@ -612,8 +588,26 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:d7f210497124bafb3ec774c66a19f6cd71690a56@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261217T153800Z
+DTEND:20261217T170900Z
+SUMMARY:Linz → Hamburg
+LOCATION:Linz
+DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
+  LNZ → HAM\nSource: GlobeAir\nPlease note: This empty leg flight is not 
+ confirmed yet.\n\nCurrent probability is 25%.\nBooking / source: https:/
+ /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
+ disappear at short notice. Confirm with the operator/broker before makin
+ g connecting travel plans.
+URL:https://www.globeair.com/emptylegs/calendar
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:1240cfd67140716c011611c1a38e75fc716eb21a@globeair.com
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261217T175200Z
 DTEND:20261217T185700Z
 SUMMARY:Linz → Brescia
@@ -630,8 +624,26 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jetfly-18707@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART:20261217T143000Z
+DTEND:20261217T155000Z
+SUMMARY:Saanen → Paris
+LOCATION:Saanen
+DESCRIPTION:Aircraft: PC-12\nAirports: LSGK → LFPB\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-RDS. Confirm live 
+ availability directly with Jetfly.\nBooking / source: https://empty-legs
+ .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
+ t notice. Confirm with the operator/broker before making connecting trav
+ el plans.
+URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jetfly-18571@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261217T090000Z
 DTEND:20261217T095500Z
 SUMMARY:Buochs → Lyon
@@ -649,14 +661,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7409c0ae410802cd86fda1b36891616859e3af8a@globeair.com
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261217T121300Z
 DTEND:20261217T132900Z
 SUMMARY:London Luton → Bremen
 LOCATION:London Luton
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   LTN → BRE\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 30%.\nBooking / source: https:/
+ confirmed yet.\n\nCurrent probability is 41%.\nBooking / source: https:/
  /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
  disappear at short notice. Confirm with the operator/broker before makin
  g connecting travel plans.
@@ -667,14 +679,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aa1fe2814c3383c21cddbfcd65c305fa6ded4606@globeair.com
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261218T125200Z
 DTEND:20261218T135500Z
 SUMMARY:Avignon → Olbia
 LOCATION:Avignon
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   AVN → OLB\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 21%.\nBooking / source: https:/
+ confirmed yet.\n\nCurrent probability is 34%.\nBooking / source: https:/
  /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
  disappear at short notice. Confirm with the operator/broker before makin
  g connecting travel plans.
@@ -685,7 +697,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18580@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261218T082000Z
 DTEND:20261218T110000Z
 SUMMARY:Zweibrucken → Jonkoping
@@ -702,8 +714,26 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jetfly-18540@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART:20261218T100000Z
+DTEND:20261218T110500Z
+SUMMARY:Zweibrucken → Lausanne
+LOCATION:Zweibrucken
+DESCRIPTION:Aircraft: PC-12\nAirports: EDRZ → LSGL\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-RJD. Confirm live 
+ availability directly with Jetfly.\nBooking / source: https://empty-legs
+ .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
+ t notice. Confirm with the operator/broker before making connecting trav
+ el plans.
+URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jetfly-18581@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261218T160000Z
 DTEND:20261218T175000Z
 SUMMARY:Luxembourg → Bournemouth
@@ -720,26 +750,8 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:72c95f801c8ed849458aa542816af9f648983256@globeair.com
-DTSTAMP:20261214T063649Z
-DTSTART:20261218T090300Z
-DTEND:20261218T095500Z
-SUMMARY:Paris Le Bourget → Basel
-LOCATION:Paris Le Bourget
-DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  LBG → BSL\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 23%.\nBooking / source: https:/
- /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
- disappear at short notice. Confirm with the operator/broker before makin
- g connecting travel plans.
-URL:https://www.globeair.com/emptylegs/calendar
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:jetfly-18584@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261218T154500Z
 DTEND:20261218T162000Z
 SUMMARY:Chambéry → Geneva
@@ -757,7 +769,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18609@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261218T100000Z
 DTEND:20261218T110000Z
 SUMMARY:Cannes → Saint Moritz
@@ -775,7 +787,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18578@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261218T095500Z
 DTEND:20261218T110000Z
 SUMMARY:Laval → Farnborough
@@ -793,7 +805,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18583@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261218T074500Z
 DTEND:20261218T110000Z
 SUMMARY:Paris → Naples
@@ -811,12 +823,12 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18579@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261218T140000Z
-DTEND:20261218T150000Z
-SUMMARY:Deauville → Woking
+DTEND:20261218T145000Z
+SUMMARY:Deauville → Laval
 LOCATION:Deauville
-DESCRIPTION:Aircraft: PC-12\nAirports: LFRG → EGTF\nSource: Jetfly\nJetfl
+DESCRIPTION:Aircraft: PC-12\nAirports: LFRG → LFOV\nSource: Jetfly\nJetfl
  y/Fly7 published empty leg. Aircraft registration: OH-TUA. Confirm live 
  availability directly with Jetfly.\nBooking / source: https://empty-legs
  .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
@@ -829,12 +841,12 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18582@emptylegs.local
-DTSTAMP:20261214T063649Z
-DTSTART:20261218T150000Z
-DTEND:20261218T160500Z
-SUMMARY: Saint-Tropez → Geneva
+DTSTAMP:20261215T030413Z
+DTSTART:20261218T151500Z
+DTEND:20261218T163000Z
+SUMMARY: Saint-Tropez → Payerne
 LOCATION: Saint-Tropez
-DESCRIPTION:Aircraft: PC-12\nAirports: LFTZ → LSGG\nSource: Jetfly\nJetfl
+DESCRIPTION:Aircraft: PC-12\nAirports: LFTZ → LSMP\nSource: Jetfly\nJetfl
  y/Fly7 published empty leg. Aircraft registration: OH-DDK. Confirm live 
  availability directly with Jetfly.\nBooking / source: https://empty-legs
  .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
@@ -846,32 +858,32 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20ad94b1be7eeb56e95c2e5885ec4c6724b9a037@emptylegs.local
-DTSTAMP:20261214T063649Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Salzburg Airport → Zurich Airport
-LOCATION:Salzburg Airport
-DESCRIPTION:Price: $2\,750\nAircraft: Pilatus PC-12\nCapacity: 8 passenge
- rs\nAirports: LOWS → LSZH\nSource: PrivJet\nPrice shown by PrivJet inclu
- des its stated service fee. Confirm live availability before booking.\nB
- ooking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedu
- les can change or disappear at short notice. Confirm with the operator/b
- roker before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
+UID:jetfly-18679@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART:20261218T134500Z
+DTEND:20261218T142500Z
+SUMMARY:Saanen → Annemasse
+LOCATION:Saanen
+DESCRIPTION:Aircraft: PC-12\nAirports: LSGK → LFLI\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-DPL. Confirm live 
+ availability directly with Jetfly.\nBooking / source: https://empty-legs
+ .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
+ t notice. Confirm with the operator/broker before making connecting trav
+ el plans.
+URL:https://empty-legs.jetfly.com/watched
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:jetfly-18577@emptylegs.local
-DTSTAMP:20261214T063649Z
+UID:jetfly-18678@emptylegs.local
+DTSTAMP:20261215T030413Z
 DTSTART:20261218T080000Z
 DTEND:20261218T101000Z
 SUMMARY:Lausanne → Woking
 LOCATION:Lausanne
 DESCRIPTION:Aircraft: PC-12\nAirports: LSGL → EGTF\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-MAN. Confirm live 
+ y/Fly7 published empty leg. Aircraft registration: OH-DPL. Confirm live 
  availability directly with Jetfly.\nBooking / source: https://empty-legs
  .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
  t notice. Confirm with the operator/broker before making connecting trav
@@ -883,14 +895,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4e18f98852db0034caeb48e6a74afc25cbf81043@globeair.com
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261218T075500Z
 DTEND:20261218T081000Z
 SUMMARY:Nice → Cannes
 LOCATION:Nice
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   NCE → CEQ\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 27%.\nBooking / source: https:/
+ confirmed yet.\n\nCurrent probability is 45%.\nBooking / source: https:/
  /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
  disappear at short notice. Confirm with the operator/broker before makin
  g connecting travel plans.
@@ -901,14 +913,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8e365525cb1ae1b42d637ddad5f84a78ab71c97d@globeair.com
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261219T112400Z
 DTEND:20261219T115400Z
 SUMMARY:Bremen → Paderborn
 LOCATION:Bremen
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   BRE → PAD\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 10%.\nBooking / source: https:/
+ confirmed yet.\n\nCurrent probability is 27%.\nBooking / source: https:/
  /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
  disappear at short notice. Confirm with the operator/broker before makin
  g connecting travel plans.
@@ -919,7 +931,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3bb016b730ebf9bd1bc4f4c6e7da0dce93585f3f@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Mengen-Hohentengen Airport → Nuremberg Airport
@@ -937,7 +949,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c5274e511321eca9e2e7f68076907ea452d7f234@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Manchester Airport → Mengen-Hohentengen Airport
@@ -954,26 +966,62 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jetfly-18704@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART:20261219T103000Z
+DTEND:20261219T124000Z
+SUMMARY:Bournemouth → Saanen
+LOCATION:Bournemouth
+DESCRIPTION:Aircraft: PC-12\nAirports: EGHH → LSGK\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-FUK. Confirm live 
+ availability directly with Jetfly.\nBooking / source: https://empty-legs
+ .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
+ t notice. Confirm with the operator/broker before making connecting trav
+ el plans.
+URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:a912893e7091d259cce21f40e3948239f2b414cd@globeair.com
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261219T121100Z
 DTEND:20261219T125700Z
 SUMMARY:Figari → Florence
 LOCATION:Figari
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   FSC → FLR\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 9%.\nBooking / source: https://
- www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or d
- isappear at short notice. Confirm with the operator/broker before making
-  connecting travel plans.
+ confirmed yet.\n\nCurrent probability is 24%.\nBooking / source: https:/
+ /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
+ disappear at short notice. Confirm with the operator/broker before makin
+ g connecting travel plans.
 URL:https://www.globeair.com/emptylegs/calendar
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jetfly-18681@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART:20261219T113000Z
+DTEND:20261219T121500Z
+SUMMARY:Valence → Geneva
+LOCATION:Valence
+DESCRIPTION:Aircraft: PC-12\nAirports: LFLU → LSGG\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-JJR. Confirm live 
+ availability directly with Jetfly.\nBooking / source: https://empty-legs
+ .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
+ t notice. Confirm with the operator/broker before making connecting trav
+ el plans.
+URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jetfly-18620@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261219T163000Z
 DTEND:20261219T173500Z
 SUMMARY:Cannes → Geneva
@@ -991,7 +1039,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18614@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261219T091500Z
 DTEND:20261219T103500Z
 SUMMARY:Nice → Munich
@@ -1009,7 +1057,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18621@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261219T080000Z
 DTEND:20261219T095500Z
 SUMMARY:Salzburg → Hamburg
@@ -1027,17 +1075,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:405b10b3cee4d3e2b92d3af1fb4b2f435616ef80@globeair.com
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261219T070700Z
 DTEND:20261219T075400Z
 SUMMARY:La Rochelle → Toulouse
 LOCATION:La Rochelle
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   LRH → TLS\nSource: GlobeAir\nPlease note: This empty leg flight is not 
- confirmed yet.\n\nCurrent probability is 8%.\nBooking / source: https://
- www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or d
- isappear at short notice. Confirm with the operator/broker before making
-  connecting travel plans.
+ confirmed yet.\n\nCurrent probability is 24%.\nBooking / source: https:/
+ /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
+ disappear at short notice. Confirm with the operator/broker before makin
+ g connecting travel plans.
 URL:https://www.globeair.com/emptylegs/calendar
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1045,7 +1093,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18618@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261219T100500Z
 DTEND:20261219T110000Z
 SUMMARY:Geneva → Milano
@@ -1062,14 +1110,14 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:jetfly-18617@emptylegs.local
-DTSTAMP:20261214T063649Z
-DTSTART:20261219T140500Z
-DTEND:20261219T160000Z
-SUMMARY:Saanen → Laval
+UID:jetfly-18708@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART:20261219T080000Z
+DTEND:20261219T084500Z
+SUMMARY:Saanen → Gray
 LOCATION:Saanen
-DESCRIPTION:Aircraft: PC-12\nAirports: LSGK → LFOV\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-TUA. Confirm live 
+DESCRIPTION:Aircraft: PC-12\nAirports: LSGK → LFEV\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-TWD. Confirm live 
  availability directly with Jetfly.\nBooking / source: https://empty-legs
  .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
  t notice. Confirm with the operator/broker before making connecting trav
@@ -1081,7 +1129,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18622@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261219T141500Z
 DTEND:20261219T153500Z
 SUMMARY:St. Stephan → Salzburg
@@ -1099,7 +1147,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18619@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261219T134000Z
 DTEND:20261219T144500Z
 SUMMARY:Saint Moritz → Geneva
@@ -1116,8 +1164,44 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:e8e3b98cbc665953170e94f1f40862bc0778ee3f@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261220T114100Z
+DTEND:20261220T122400Z
+SUMMARY:London Biggin Hill → Rotterdam
+LOCATION:London Biggin Hill
+DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
+  BQH → RTM\nSource: GlobeAir\nPlease note: This empty leg flight is not 
+ confirmed yet.\n\nCurrent probability is 9%.\nBooking / source: https://
+ www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or d
+ isappear at short notice. Confirm with the operator/broker before making
+  connecting travel plans.
+URL:https://www.globeair.com/emptylegs/calendar
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:840d6ef64d3d34f5c121bdaabc5f84977c30758f@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261220T061500Z
+DTEND:20261220T065000Z
+SUMMARY:Kortrijk → Amsterdam
+LOCATION:Kortrijk
+DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
+  KJK → AMS\nSource: GlobeAir\nPlease note: This empty leg flight is not 
+ confirmed yet.\n\nCurrent probability is 9%.\nBooking / source: https://
+ www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or d
+ isappear at short notice. Confirm with the operator/broker before making
+  connecting travel plans.
+URL:https://www.globeair.com/emptylegs/calendar
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jetfly-18644@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261220T140500Z
 DTEND:20261220T150000Z
 SUMMARY:Milano → Geneva
@@ -1135,7 +1219,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18643@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261220T085000Z
 DTEND:20261220T102000Z
 SUMMARY:Geneva → Paris
@@ -1152,8 +1236,26 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jetfly-18712@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART:20261220T130000Z
+DTEND:20261220T134000Z
+SUMMARY:Geneva → Lausanne
+LOCATION:Geneva
+DESCRIPTION:Aircraft: PC-12\nAirports: LSGG → LSGL\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-PBL. Confirm live 
+ availability directly with Jetfly.\nBooking / source: https://empty-legs
+ .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
+ t notice. Confirm with the operator/broker before making connecting trav
+ el plans.
+URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:2f5e8aa9e04b9e8fdb3d03cc6d9f86d79b44c8b4@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Sion Airport → Mengen-Hohentengen Airport
@@ -1171,7 +1273,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18642@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261220T113500Z
 DTEND:20261220T131000Z
 SUMMARY:Bern → London
@@ -1189,13 +1291,31 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f1b1b0e4211c421a122432965454583149531a03@globeair.com
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261220T053200Z
 DTEND:20261220T062400Z
 SUMMARY:St.Moritz - Samedan → Siena
 LOCATION:St.Moritz - Samedan
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   SMV → SAY\nSource: GlobeAir\nPlease note: This empty leg flight is not 
+ confirmed yet.\n\nCurrent probability is 8%.\nBooking / source: https://
+ www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or d
+ isappear at short notice. Confirm with the operator/broker before making
+  connecting travel plans.
+URL:https://www.globeair.com/emptylegs/calendar
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8836e3aba8d9baf42531bb44a2ed568cc8106974@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261221T132200Z
+DTEND:20261221T145200Z
+SUMMARY:Augsburg → Paris Le Bourget
+LOCATION:Augsburg
+DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
+  AGB → LBG\nSource: GlobeAir\nPlease note: This empty leg flight is not 
  confirmed yet.\n\nCurrent probability is 10%.\nBooking / source: https:/
  /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
  disappear at short notice. Confirm with the operator/broker before makin
@@ -1206,27 +1326,26 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:55bd0c577d9d66820226fd4c76f595aeb4da9fb0@emptylegs.local
-DTSTAMP:20261214T063649Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Frankfurt am Main International Airport → Paris-Le Bourget Airpor
- t
-LOCATION:Frankfurt am Main International Airport
-DESCRIPTION:Price: €2\,750\nAircraft: Citation XLS\nCapacity: 8 passenger
- s\nAirports: EDDF → LFPB\nSource: PrivJet\nPrice shown by PrivJet includ
- es its stated service fee. Confirm live availability before booking.\nBo
- oking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedul
- es can change or disappear at short notice. Confirm with the operator/br
- oker before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
+UID:656b23ba4d8965d90df6ceb39cd5c12feaec818d@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261221T133000Z
+DTEND:20261221T141900Z
+SUMMARY:Blackbushe → Brussels
+LOCATION:Blackbushe
+DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
+  BBS → BRU\nSource: GlobeAir\nPlease note: This empty leg flight is not 
+ confirmed yet.\n\nCurrent probability is 10%.\nBooking / source: https:/
+ /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
+ disappear at short notice. Confirm with the operator/broker before makin
+ g connecting travel plans.
+URL:https://www.globeair.com/emptylegs/calendar
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18675@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261221T100000Z
 DTEND:20261221T121000Z
 SUMMARY:Farnborough → Sion
@@ -1244,13 +1363,139 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18674@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART:20261221T150000Z
-DTEND:20261221T154500Z
-SUMMARY:Vannes → Laval
+DTEND:20261221T165000Z
+SUMMARY:Vannes → Geneva
 LOCATION:Vannes
-DESCRIPTION:Aircraft: PC-12\nAirports: LFRV → LFOV\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-TUA. Confirm live 
+DESCRIPTION:Aircraft: PC-12\nAirports: LFRV → LSGG\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-DDK. Confirm live 
+ availability directly with Jetfly.\nBooking / source: https://empty-legs
+ .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
+ t notice. Confirm with the operator/broker before making connecting trav
+ el plans.
+URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jetfly-18713@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART:20261221T093000Z
+DTEND:20261221T113000Z
+SUMMARY:Salzburg → Nice
+LOCATION:Salzburg
+DESCRIPTION:Aircraft: PC-12\nAirports: LOWS → LFMN\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-YEA. Confirm live 
+ availability directly with Jetfly.\nBooking / source: https://empty-legs
+ .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
+ t notice. Confirm with the operator/broker before making connecting trav
+ el plans.
+URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9fefd171e2d6e17afc289fffee0089624e9ba909@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261221T070600Z
+DTEND:20261221T075500Z
+SUMMARY:Nice → Geneva
+LOCATION:Nice
+DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
+  NCE → GVA\nSource: GlobeAir\nPlease note: This empty leg flight is not 
+ confirmed yet.\n\nCurrent probability is 10%.\nBooking / source: https:/
+ /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
+ disappear at short notice. Confirm with the operator/broker before makin
+ g connecting travel plans.
+URL:https://www.globeair.com/emptylegs/calendar
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b8df4d1e651aab4bbc6eeec333d6f427d023e487@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261221T080000Z
+DTEND:20261221T085700Z
+SUMMARY:Poitiers → Annecy
+LOCATION:Poitiers
+DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
+  PIS → NCY\nSource: GlobeAir\nPlease note: This empty leg flight is not 
+ confirmed yet.\n\nCurrent probability is 10%.\nBooking / source: https:/
+ /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
+ disappear at short notice. Confirm with the operator/broker before makin
+ g connecting travel plans.
+URL:https://www.globeair.com/emptylegs/calendar
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4a123b20d5ccda2ea0cefaf43a070646aeae718b@globeair.com
+DTSTAMP:20261215T030413Z
+DTSTART:20261221T073800Z
+DTEND:20261221T095400Z
+SUMMARY:Salzburg → Comiso
+LOCATION:Salzburg
+DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
+  SZG → CIY\nSource: GlobeAir\nPlease note: This empty leg flight is not 
+ confirmed yet.\n\nCurrent probability is 10%.\nBooking / source: https:/
+ /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
+ disappear at short notice. Confirm with the operator/broker before makin
+ g connecting travel plans.
+URL:https://www.globeair.com/emptylegs/calendar
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jetfly-18716@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART:20261222T184000Z
+DTEND:20261222T203500Z
+SUMMARY:Biarritz → Paris
+LOCATION:Biarritz
+DESCRIPTION:Aircraft: PC-12\nAirports: LFBZ → LFPB\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-RDS. Confirm live 
+ availability directly with Jetfly.\nBooking / source: https://empty-legs
+ .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
+ t notice. Confirm with the operator/broker before making connecting trav
+ el plans.
+URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jetfly-18715@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART:20261222T090500Z
+DTEND:20261222T103000Z
+SUMMARY:Geneva → Girona
+LOCATION:Geneva
+DESCRIPTION:Aircraft: PC-24\nAirports: LSGG → LEGE\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: LX-ZAP. Confirm live 
+ availability directly with Jetfly.\nBooking / source: https://empty-legs
+ .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
+ t notice. Confirm with the operator/broker before making connecting trav
+ el plans.
+URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jetfly-18717@emptylegs.local
+DTSTAMP:20261215T030413Z
+DTSTART:20261222T115000Z
+DTEND:20261222T130500Z
+SUMMARY:Geneva →  Saint-Tropez
+LOCATION:Geneva
+DESCRIPTION:Aircraft: PC-12\nAirports: LSGG → LFTZ\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-DDK. Confirm live 
  availability directly with Jetfly.\nBooking / source: https://empty-legs
  .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
  t notice. Confirm with the operator/broker before making connecting trav
@@ -1262,7 +1507,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7beb7e0efcc5ac11b0be5d25186ed28164315415@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Friedrichshafen Airport → Grenoble-Isere Airport
@@ -1280,7 +1525,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:67288e983561ef93ceeff4c6200789f98891d5ab@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Mengen-Hohentengen Airport → Sion Airport
@@ -1298,7 +1543,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2aa6ceb8eae84cd61e701fc3f4550a0d4a2df92b@emptylegs.local
-DTSTAMP:20261214T063649Z
+DTSTAMP:20261215T030413Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Zurich Airport → Innsbruck Airport
