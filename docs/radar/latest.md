@@ -1,6 +1,6 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-16 15:19 UTC · public web sources only_
+_Updated 2026-12-16 23:00 UTC · public web sources only_
 
 ## AI / DC
 
@@ -11,7 +11,6 @@ _Updated 2026-12-16 15:19 UTC · public web sources only_
 
 ## Telecom
 
-- [Optical Add-Drop Multiplexers Market Growth Tracks Cloud Buildout and Dark-Fiber Demand Through 2035 - News and Statistics - IndexBox](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOXd2enFZQ2tRd2p6Rl84WjBGemJwU3R4dW1XNTdGZ19TSXZ6R25RaVhCXzdiZ2RTRnVhUy1ITzR4QlVHODFIY3lpTHlDYXJrRnJuYWhBbFpUNWdleFVKS2xYSmRsSGtnaWdmMlphLUJQaFdBeE1XaG9jVnNUZE1GdW5KWF9ySTZaZ2lHU0hDdFdQMTQxYmljRVVidnNsMW9ZVF93YjN3RzExbmRaZXpSREpmWlpsNGl3M3BtbWktbXpuNkdrQ2N4M0Uwb3BZczE2bXhDQmVMc1V0TW5yYW9CTlV2Tk1mQlE?oc=5) · 2026-12-15 — IndexBox
 - [EdgeConneX enters Finland with €3 billion data centre investment - Intelligent CIO](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDR3ekxlUzBnOGZDZFlXYXB1MUVfdDI0ZDgzTFdYSklzWkRnd3A0QlB2TjliaWgzVTc4OVFXZFM5WDZKZEVjN1A3dElDMVh4b0pLc3NiZkVnODRtUzU4MXFXb1NOM191QU5lTUR0NjFZVEZoTU1zczBwS0phTGVhZzMxZGEyLTF2NlNadmRBLXVGMHpUZDRPRnlZWHBwVW1jSVJmNXM5a3h5UlFXVkZR?oc=5) · 2026-12-09 — Intelligent CIO
 - [EdgeConneX Enters Finland with €3 Billion Investment in Vaasa Data Center Campus - 01net](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0RMX3hsUVRZY0MxeExLbm1VZVVYeDFlN0dPSjY5cXFrYk5qWWVwaTFTcXV0MzIxUkJLZWJZcFlUcDFjRm1tUE5Ta2pid19lTUtSNnhydmJwb1FNZTdjQ0Q4WmdGS01lcUxHQzF4VVNzV095MWJPLUZxa2RxYmM2cHFDMG5qM1E4UXdIMUFZdG1razlWQTZNRkxGRVZvdm9TNmVIZg?oc=5) · 2026-12-09 — 01net
 - [Dark Fiber Network Market to Reach US$16.76 Billion by 2035 as - openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWlaZ25pZkJuaFhGWWxGRTFEdl9hdHdXYjFTYlE2cW5QQWpiY3ZtX3hqc0ZGdXEtQVdmSEc4NkY1ZVVQNW16eGUxRl9OaDhDMnJ0Q21wc2dsSjFMbWlMcW05SHJZTXZRQzZtVlBnR1ByUmtfWjBrMWVQWE1ZNHI0al93cHJOdzRxU0hVXy15QVNCQVhTWjdqWEFWLWFmZDg?oc=5) · 2026-12-08 — openPR.com
