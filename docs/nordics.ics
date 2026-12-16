@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
 UID:jetfly-18580@emptylegs.local
-DTSTAMP:20261215T233451Z
+DTSTAMP:20261216T104658Z
 DTSTART:20261218T082000Z
 DTEND:20261218T110000Z
 SUMMARY:Zweibrucken → Jonkoping
@@ -20,6 +20,24 @@ DESCRIPTION:Aircraft: PC-12\nAirports: EDRZ → ESGJ\nSource: Jetfly\nJetfl
  t notice. Confirm with the operator/broker before making connecting trav
  el plans.
 URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8da26f5d5ac3aa2b1d020cb63ef6c5a35d646c16@globeair.com
+DTSTAMP:20261216T104658Z
+DTSTART:20261223T090100Z
+DTEND:20261223T095300Z
+SUMMARY:Nancy → Milan Malpensa
+LOCATION:Nancy
+DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
+  ENC → MXP\nSource: GlobeAir\nPlease note: This empty leg flight is not 
+ confirmed yet.\n\nCurrent probability is 10%.\nBooking / source: https:/
+ /www.globeair.com/emptylegs/calendar\nEmpty-leg schedules can change or 
+ disappear at short notice. Confirm with the operator/broker before makin
+ g connecting travel plans.
+URL:https://www.globeair.com/emptylegs/calendar
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
