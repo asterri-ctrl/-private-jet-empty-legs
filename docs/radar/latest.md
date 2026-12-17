@@ -1,6 +1,6 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-17 15:01 UTC · public web sources only_
+_Updated 2026-12-17 20:32 UTC · public web sources only_
 
 ## AI / DC
 
@@ -11,5 +11,5 @@ _Updated 2026-12-17 15:01 UTC · public web sources only_
 
 ## Telecom
 
-- [EdgeConneX Enters Finland with €3 Billion Investment in Vaasa Data Center Campus - Business Wire](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR2dKa0czTGduaERSRVB5TkJDeVY0cnhfbk9yWWpzZ3ZNc29oVXd3YWlDVFRYUDIxaTF2dUtpQUx0SDhLY1F0aFZJQmhGcmNKQWR0ZHVXczI1S192STJtaHg4OU1VYlE5bWxMVDJRclNoV3ByZUExNVkxN2VCeWVEOVZ1S1lQbDhlZDdVRElfRzAtXzdmRzkzU0tQZ3VDS2FBM3pydHMtYzNkNGFjRlMtcDIwSU9tU3hBNFNTMWVXd0J4X3Y1TzdtNjlDZVV0OThlbklGMExVVG9GYWVKOUE?oc=5) · 2026-12-09 — Business Wire
+- [EdgeConneX Enters Finland with €3 Billion Investment in Vaasa Data Center Campus - 01net](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0RMX3hsUVRZY0MxeExLbm1VZVVYeDFlN0dPSjY5cXFrYk5qWWVwaTFTcXV0MzIxUkJLZWJZcFlUcDFjRm1tUE5Ta2pid19lTUtSNnhydmJwb1FNZTdjQ0Q4WmdGS01lcUxHQzF4VVNzV095MWJPLUZxa2RxYmM2cHFDMG5qM1E4UXdIMUFZdG1razlWQTZNRkxGRVZvdm9TNmVIZg?oc=5) · 2026-12-09 — 01net
 - [Dark Fiber Network Market to Reach US$16.76 Billion by 2035 as - openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWlaZ25pZkJuaFhGWWxGRTFEdl9hdHdXYjFTYlE2cW5QQWpiY3ZtX3hqc0ZGdXEtQVdmSEc4NkY1ZVVQNW16eGUxRl9OaDhDMnJ0Q21wc2dsSjFMbWlMcW05SHJZTXZRQzZtVlBnR1ByUmtfWjBrMWVQWE1ZNHI0al93cHJOdzRxU0hVXy15QVNCQVhTWjdqWEFWLWFmZDg?oc=5) · 2026-12-08 — openPR.com
