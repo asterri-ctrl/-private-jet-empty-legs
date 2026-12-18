@@ -4,10 +4,15 @@ _Seven days through 2026-12-18 · public sources only_
 
 ## What matters
 
-- **Telia Company (OM:TELIA) - Stock Analysis - Simply Wall St** — Nordic infrastructure signal. [Simply Wall St](https://news.google.com/rss/articles/CBMib0FVX3lxTE1pS2FpdmlMV2VZZk5udU42QXJ4VkRMLXB3LTQxbWJYTnVhdUtKb0RVYmRqZVY2a2QtS054SFk4eGtnaGlKWXpmaXNpQVdmbGVxQlhuWWtFZ2NEVnk2RlRNdHl1TW83bDBJWFdQalVjZw?oc=5)
+- **Bitzero Closes 2026 with Major Nordic Infrastructure Milestones, Setting the Stage for a Transformative 2027 - TradingView** — Nordic infrastructure signal. [TradingView](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQnhxeXU5LW91LS1hMy12dTlqZFV4QnlkZ21mbkpSMW1HVkNOc3NoZTNYN1hOT1ZhOTk0a25DbzJaWWY5VW9Uc2I2cTVDeGdZeEVJUlR0dmozd1hQQkpnZFduOEtSVlUxc1pic0tPRlFnYXhUVS01aTkyems3SDcwMGhRWGQtNW9YTVBZNXVNTVZnWUlmb21lQzR5YlZkV09rNU40WTZUTWZ2QWJFYzMzalRwOElYWDVKZkU4Y0pKcFE3RGJNMUhQc2FCOG5lMU1PYWxCckdEMHVSQWltWXctUjVPM2p0ck5SN2RTeWpUWVdBTUF3cE8wRW0tTWxiMXc?oc=5)
+- **Optical Add-Drop Multiplexers Market Growth Tracks Cloud Buildout and Dark-Fiber Demand Through 2035 - News and Statistics - IndexBox** — Nordic infrastructure signal. [IndexBox](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOXd2enFZQ2tRd2p6Rl84WjBGemJwU3R4dW1XNTdGZ19TSXZ6R25RaVhCXzdiZ2RTRnVhUy1ITzR4QlVHODFIY3lpTHlDYXJrRnJuYWhBbFpUNWdleFVKS2xYSmRsSGtnaWdmMlphLUJQaFdBeE1XaG9jVnNUZE1GdW5KWF9ySTZaZ2lHU0hDdFdQMTQxYmljRVVidnNsMW9ZVF93YjN3RzExbmRaZXpSREpmWlpsNGl3M3BtbWktbXpuNkdrQ2N4M0Uwb3BZczE2bXhDQmVMc1V0TW5yYW9CTlV2Tk1mQlE?oc=5)
 
 ## By theme
 
 ### AI / DC
 
-- [Telia Company (OM:TELIA) - Stock Analysis - Simply Wall St](https://news.google.com/rss/articles/CBMib0FVX3lxTE1pS2FpdmlMV2VZZk5udU42QXJ4VkRMLXB3LTQxbWJYTnVhdUtKb0RVYmRqZVY2a2QtS054SFk4eGtnaGlKWXpmaXNpQVdmbGVxQlhuWWtFZ2NEVnk2RlRNdHl1TW83bDBJWFdQalVjZw?oc=5) — Nordic infrastructure signal
+- [Bitzero Closes 2026 with Major Nordic Infrastructure Milestones, Setting the Stage for a Transformative 2027 - TradingView](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQnhxeXU5LW91LS1hMy12dTlqZFV4QnlkZ21mbkpSMW1HVkNOc3NoZTNYN1hOT1ZhOTk0a25DbzJaWWY5VW9Uc2I2cTVDeGdZeEVJUlR0dmozd1hQQkpnZFduOEtSVlUxc1pic0tPRlFnYXhUVS01aTkyems3SDcwMGhRWGQtNW9YTVBZNXVNTVZnWUlmb21lQzR5YlZkV09rNU40WTZUTWZ2QWJFYzMzalRwOElYWDVKZkU4Y0pKcFE3RGJNMUhQc2FCOG5lMU1PYWxCckdEMHVSQWltWXctUjVPM2p0ck5SN2RTeWpUWVdBTUF3cE8wRW0tTWxiMXc?oc=5) — Nordic infrastructure signal
+
+### Telecom
+
+- [Optical Add-Drop Multiplexers Market Growth Tracks Cloud Buildout and Dark-Fiber Demand Through 2035 - News and Statistics - IndexBox](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOXd2enFZQ2tRd2p6Rl84WjBGemJwU3R4dW1XNTdGZ19TSXZ6R25RaVhCXzdiZ2RTRnVhUy1ITzR4QlVHODFIY3lpTHlDYXJrRnJuYWhBbFpUNWdleFVKS2xYSmRsSGtnaWdmMlphLUJQaFdBeE1XaG9jVnNUZE1GdW5KWF9ySTZaZ2lHU0hDdFdQMTQxYmljRVVidnNsMW9ZVF93YjN3RzExbmRaZXpSREpmWlpsNGl3M3BtbWktbXpuNkdrQ2N4M0Uwb3BZczE2bXhDQmVMc1V0TW5yYW9CTlV2Tk1mQlE?oc=5) — Nordic infrastructure signal
