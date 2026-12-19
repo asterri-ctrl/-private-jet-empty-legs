@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
 UID:f08510a18b21afd72af6aac96259d0b982522899@globeair.com
-DTSTAMP:20261219T204700Z
+DTSTAMP:20261219T234104Z
 DTSTART:20261222T150200Z
 DTEND:20261222T155500Z
 SUMMARY:Nancy → Innsbruck
@@ -31,7 +31,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:78ab506f210e0c7bb3c3175539962d3b58c855f8@globeair.com
-DTSTAMP:20261219T204700Z
+DTSTAMP:20261219T234104Z
 DTSTART:20261224T075900Z
 DTEND:20261224T085400Z
 SUMMARY:Biarritz → Poitiers
@@ -53,21 +53,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:861ee7007aafb38af2608f2c6cbbae799bb059ec@globeair.com
-DTSTAMP:20261219T204700Z
-DTSTART:20261226T070700Z
-DTEND:20261226T085400Z
+DTSTAMP:20261219T234104Z
+DTSTART:20261224T144700Z
+DTEND:20261224T163400Z
 SUMMARY:London City → Biarritz
 LOCATION:London City
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  LCY → BIQ\nSource: GlobeAir\nLCY Sat\\\, 26 Dec 2026\\\, 07:07 to BIQ S
- at\\\, 26 Dec 2026\\\, 09:54 (local time at each airport)\nFlight time: 
+  LCY → BIQ\nSource: GlobeAir\nLCY Thu\\\, 24 Dec 2026\\\, 14:47 to BIQ T
+ hu\\\, 24 Dec 2026\\\, 17:34 (local time at each airport)\nFlight time: 
  1 h 47\nAircraft: Citation Mustang\nFlight number: GAC177V\nFBO: Lcy Jet
-  Centre\n\nNot confirmed yet: 10% likely to operate. Ask an advisor to h
- old it for you.\n\nEmpty legs are subject to schedule changes.\n\nPhone:
-  +43 7221 727400\nWhatsApp: https://wa.me/437221727400\nEmail: customerc
- are@globeair.com\nBooking / source: https://www.globeair.com/emptylegs/c
- alendar\nEmpty-leg schedules can change or disappear at short notice. Co
- nfirm with the operator/broker before making connecting travel plans.
+  Centre\n\nNot confirmed yet: 4% likely to operate. Ask an advisor to ho
+ ld it for you.\n\nEmpty legs are subject to schedule changes.\n\nPhone: 
+ +43 7221 727400\nWhatsApp: https://wa.me/437221727400\nEmail: customerca
+ re@globeair.com\nBooking / source: https://www.globeair.com/emptylegs/ca
+ lendar\nEmpty-leg schedules can change or disappear at short notice. Con
+ firm with the operator/broker before making connecting travel plans.
 URL:https://www.globeair.com/emptylegs/calendar
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
