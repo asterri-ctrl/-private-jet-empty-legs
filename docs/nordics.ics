@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
 UID:1e436c1ca65dd25dd9f7648eebcbc9a9a2bf5536@globeair.com
-DTSTAMP:20261219T132741Z
+DTSTAMP:20261219T174651Z
 DTSTART:20261223T082200Z
 DTEND:20261223T095400Z
 SUMMARY:Nancy → Wrocław
@@ -31,7 +31,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:78ab506f210e0c7bb3c3175539962d3b58c855f8@globeair.com
-DTSTAMP:20261219T132741Z
+DTSTAMP:20261219T174651Z
 DTSTART:20261224T075900Z
 DTEND:20261224T085400Z
 SUMMARY:Biarritz → Poitiers
@@ -52,23 +52,22 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:164a21944a08ab771d34c5eedf27e465569bbbb6@globeair.com
-DTSTAMP:20261219T132741Z
-DTSTART:20261226T081000Z
+UID:861ee7007aafb38af2608f2c6cbbae799bb059ec@globeair.com
+DTSTAMP:20261219T174651Z
+DTSTART:20261226T070700Z
 DTEND:20261226T085400Z
-SUMMARY:Toulouse → Biarritz
-LOCATION:Toulouse
+SUMMARY:London City → Biarritz
+LOCATION:London City
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  TLS → BIQ\nSource: GlobeAir\nTLS Sat\\\, 26 Dec 2026\\\, 09:10 to BIQ S
+  LCY → BIQ\nSource: GlobeAir\nLCY Sat\\\, 26 Dec 2026\\\, 07:07 to BIQ S
  at\\\, 26 Dec 2026\\\, 09:54 (local time at each airport)\nFlight time: 
- 44 min\nAircraft: Citation Mustang\nFlight number: GAC177V\nFBO: Aviapar
- tner Toulouse SAS\n\nNot confirmed yet: 10% likely to operate. Ask an ad
- visor to hold it for you.\n\nEmpty legs are subject to schedule changes.
- \n\nPhone: +43 7221 727400\nWhatsApp: https://wa.me/437221727400\nEmail:
-  customercare@globeair.com\nBooking / source: https://www.globeair.com/e
- mptylegs/calendar\nEmpty-leg schedules can change or disappear at short 
- notice. Confirm with the operator/broker before making connecting travel
-  plans.
+ 1 h 47\nAircraft: Citation Mustang\nFlight number: GAC177V\nFBO: Lcy Jet
+  Centre\n\nNot confirmed yet: 10% likely to operate. Ask an advisor to h
+ old it for you.\n\nEmpty legs are subject to schedule changes.\n\nPhone:
+  +43 7221 727400\nWhatsApp: https://wa.me/437221727400\nEmail: customerc
+ are@globeair.com\nBooking / source: https://www.globeair.com/emptylegs/c
+ alendar\nEmpty-leg schedules can change or disappear at short notice. Co
+ nfirm with the operator/broker before making connecting travel plans.
 URL:https://www.globeair.com/emptylegs/calendar
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
