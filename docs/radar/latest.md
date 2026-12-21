@@ -1,6 +1,6 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-20 23:28 UTC · public web sources only_
+_Updated 2026-12-21 05:27 UTC · public web sources only_
 
 ## AI / DC
 
@@ -19,4 +19,4 @@ _Updated 2026-12-20 23:28 UTC · public web sources only_
 - [EdgeConneX Enters Finland with €3 Billion Investment in Vaasa Data Center Campus - 01net](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0RMX3hsUVRZY0MxeExLbm1VZVVYeDFlN0dPSjY5cXFrYk5qWWVwaTFTcXV0MzIxUkJLZWJZcFlUcDFjRm1tUE5Ta2pid19lTUtSNnhydmJwb1FNZTdjQ0Q4WmdGS01lcUxHQzF4VVNzV095MWJPLUZxa2RxYmM2cHFDMG5qM1E4UXdIMUFZdG1razlWQTZNRkxGRVZvdm9TNmVIZg?oc=5) · 2026-12-09 — 01net
 - [EdgeConneX Announces €3 Billion Investment In Finland Data Center Campus To Support AI And Cloud Infrastructure - Pulse 2.0](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaEt2bGdrZHJZMjRWOGEwUlJ6cmFPaUZPZXU5NW5zYkwwVkFrUzB6WFhyQUVNWkN1OWljRlhXWkZsTnZtUTNjdXAwZXFOT3IzdWdiWTZXZm1IQVNWWURVT2tycXNXOXNRa2trcXZYWHNaRjNDa3J5bGZiWnlxVkpEbXVPNEI0VzlhUFZRNy1DWTN0Ui1rSWFwZGlIUUZYVGRDUTFRM1oxeVlsNkZ0SlRKZ2xuZ1ExTXhMVGhDRFlaQzBwN0prMndGanF4RQ?oc=5) · 2026-12-09 — Pulse 2.0
 - [Dark Fiber Network Market to Reach US$16.76 Billion by 2035 as - openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWlaZ25pZkJuaFhGWWxGRTFEdl9hdHdXYjFTYlE2cW5QQWpiY3ZtX3hqc0ZGdXEtQVdmSEc4NkY1ZVVQNW16eGUxRl9OaDhDMnJ0Q21wc2dsSjFMbWlMcW05SHJZTXZRQzZtVlBnR1ByUmtfWjBrMWVQWE1ZNHI0al93cHJOdzRxU0hVXy15QVNCQVhTWjdqWEFWLWFmZDg?oc=5) · 2026-12-08 — openPR.com
-- [GlobalConnect strengthens its fiber network in Norway with 446 kilometers of new routes - Mynewsdesk](https://news.google.com/rss/articles/CBMixwJBVV95cUxNTDFqRWk3dExsUmdUeElqNnRXaFhSOTlOaXNYNVEwSjJJSGlQV2thcXNpNmFDS0FvVEdQSVFpZW44QjVuNnE1RXV2ZWZlTXhaeERlWmlWbDNFdEtYNWtlN1FQamUzeFpzaFNHeXZncWJrdHlQV244aXJHSTJMbnZPZHZiTlNIZ3lpMjA0T2FvNExCSmVBTlFyaExDM3JQT2xYalBFRXZUbkZrMGlGV1JSTjJvZjlrX0Y5SmdzZnpiaEZ4T19TWDUzSlphZDg4T2JDSmJ1WkdKOXRVTGxheXhac1hwY0pOdzJMUUR1dkhNQURvSWdEdGFwS09PZlNnckZfbzAzWWFoN2hxNmkyWVBwZ0RoSVNrZHBEUkxMV0RXcGFMTFBNd1RTUGRhYmRJM2Q5cGluSUFmNGdTT3RMRUtLdnhhQUhRTm8?oc=5) · 2026-12-03 — Mynewsdesk
+- [GlobalConnect strengthens its fiber network in Norway with 446 kilometers of new routes - Mynewsdesk](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT2FRVUc1bTFIUGJ6MnB1MGpSWnZPTkRQZjkwT0MzNlFKclMxb3FGbEVSTjdWVGVkWnlqa1VRRl96ZkM1SlNkbmtIUjN0TEthdmJaZkZ5bEZ6aE45QWh3S0ZXQldrMkpBV3FVMlMxalpPM3lQdjFZQloyTlRmcXBMdWl6dXhSTHA4NEFTQmZTZWNBeVZRaXIzX1UxU2hDSkNsdFZIYzNuaERHcXFpY2NRX3ZzQ3hPbFd2Qy00WF9tN2ZXODdqWkFNcEdZTnFqLXkxY0NaSk85TXlBaW1vSmVvSUY2V1I?oc=5) · 2026-12-03 — Mynewsdesk
