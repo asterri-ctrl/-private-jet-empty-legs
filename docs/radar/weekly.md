@@ -1,6 +1,6 @@
 # Weekly Nordic Infrastructure Brief
 
-_Seven days through 2026-12-21 · public sources only_
+_Seven days through 2026-12-22 · public sources only_
 
 ## What matters
 
