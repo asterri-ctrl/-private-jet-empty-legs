@@ -7,19 +7,18 @@ X-WR-CALNAME:Empty Legs · Europe ≤ €3k
 X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
-UID:55bd0c577d9d66820226fd4c76f595aeb4da9fb0@emptylegs.local
-DTSTAMP:20261221T180315Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Frankfurt am Main International Airport → Paris-Le Bourget Airpor
- t
-LOCATION:Frankfurt am Main International Airport
-DESCRIPTION:Price: €2\,750\nAircraft: Citation XLS\nCapacity: 8 passenger
- s\nAirports: EDDF → LFPB\nSource: PrivJet\nPrice shown by PrivJet includ
- es its stated service fee. Confirm live availability before booking.\nBo
- oking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedul
- es can change or disappear at short notice. Confirm with the operator/br
- oker before making connecting travel plans.
+UID:770fbe0b35d50c802f1cb5067cdd37a97235e82e@emptylegs.local
+DTSTAMP:20261222T005514Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Berlin Brandenburg Airport → Bremen Airport
+LOCATION:Berlin Brandenburg Airport
+DESCRIPTION:Price: €2\,959\nAircraft: Cessna Citation CJ2\nCapacity: 6 pa
+ ssengers\nAirports: EDDB → EDDW\nSource: PrivJet\nPrice shown by PrivJet
+  includes its stated service fee. Confirm live availability before booki
+ ng.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg 
+ schedules can change or disappear at short notice. Confirm with the oper
+ ator/broker before making connecting travel plans.
 URL:https://www.privjet.net/en/empty-legs
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -27,7 +26,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7beb7e0efcc5ac11b0be5d25186ed28164315415@emptylegs.local
-DTSTAMP:20261221T180315Z
+DTSTAMP:20261222T005514Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Friedrichshafen Airport → Grenoble-Isere Airport
@@ -45,7 +44,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:67288e983561ef93ceeff4c6200789f98891d5ab@emptylegs.local
-DTSTAMP:20261221T180315Z
+DTSTAMP:20261222T005514Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Mengen-Hohentengen Airport → Sion Airport
@@ -63,7 +62,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3b27d2248616c9acdbeb2cdd64edd4a02475c32b@emptylegs.local
-DTSTAMP:20261221T180315Z
+DTSTAMP:20261222T005514Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Geneva Cointrin International Airport → Paris-Le Bourget Airport
@@ -81,7 +80,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2aa6ceb8eae84cd61e701fc3f4550a0d4a2df92b@emptylegs.local
-DTSTAMP:20261221T180315Z
+DTSTAMP:20261222T005514Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Zurich Airport → Innsbruck Airport
