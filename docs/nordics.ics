@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
 UID:b941b246d0d4e5fc349747a56068e2d9fc8014ce@globeair.com
-DTSTAMP:20261222T005514Z
+DTSTAMP:20261222T071419Z
 DTSTART:20261222T143600Z
 DTEND:20261222T154600Z
 SUMMARY:Nancy → Linz
@@ -32,7 +32,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:015c6969d160e216319e0de046ee9c5934e0072f@globeair.com
-DTSTAMP:20261222T005514Z
+DTSTAMP:20261222T071419Z
 DTSTART:20261223T121100Z
 DTEND:20261223T135400Z
 SUMMARY:Biarritz → Bournemouth
@@ -41,7 +41,7 @@ DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   BIQ → BOH\nSource: GlobeAir\nBIQ Wed\\\, 23 Dec 2026\\\, 13:11 to BOH W
  ed\\\, 23 Dec 2026\\\, 13:54 (local time at each airport)\nFlight time: 
  1 h 43\nAircraft: Citation Mustang\nFlight number: GAC393V\nFBO: B.A.S\n
- \nNot confirmed yet: 29% likely to operate. Ask an advisor to hold it fo
+ \nNot confirmed yet: 37% likely to operate. Ask an advisor to hold it fo
  r you.\n\nEmpty legs are subject to schedule changes.\n\nPhone: +43 7221
   727400\nWhatsApp: https://wa.me/437221727400\nEmail: customercare@globe
  air.com\nBooking / source: https://www.globeair.com/emptylegs/calendar\n
@@ -54,7 +54,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d1b5aa8dc92c2a01d55b2f7618c81ffabe461813@globeair.com
-DTSTAMP:20261222T005514Z
+DTSTAMP:20261222T071419Z
 DTSTART:20261226T074700Z
 DTEND:20261226T085400Z
 SUMMARY:Rennes → Biarritz
@@ -71,6 +71,24 @@ DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
  ce. Confirm with the operator/broker before making connecting travel pla
  ns.
 URL:https://www.globeair.com/emptylegs/calendar
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:02bad7a57c0bf3eafb631bd00baade4ea86fabdb@emptylegs.local
+DTSTAMP:20261222T071419Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Copenhagen Roskilde Airport → Braunschweig Wolfsburg Airport
+LOCATION:Copenhagen Roskilde Airport
+DESCRIPTION:Price: $2\,651\nAircraft: Phenom 300\nCapacity: 8 passengers\
+ nAirports: EKRK → EDVE\nSource: PrivJet\nPrice shown by PrivJet includes
+  its stated service fee. Confirm live availability before booking.\nBook
+ ing / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedules
+  can change or disappear at short notice. Confirm with the operator/brok
+ er before making connecting travel plans.
+URL:https://www.privjet.net/en/empty-legs
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
