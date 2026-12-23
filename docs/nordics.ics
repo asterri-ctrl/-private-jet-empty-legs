@@ -7,23 +7,23 @@ X-WR-CALNAME:Empty Legs · Nordics
 X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
-UID:9aaf77ad27efa8117cdd0c68b256613fd3752b0c@globeair.com
-DTSTAMP:20261223T144419Z
-DTSTART:20261225T123000Z
-DTEND:20261225T131400Z
-SUMMARY:Toulouse → Biarritz
-LOCATION:Toulouse
+UID:8152f8aba4beca270d9abdf1e0a9a8214706cf4c@globeair.com
+DTSTAMP:20261223T202217Z
+DTSTART:20261225T160500Z
+DTEND:20261225T180200Z
+SUMMARY:Zürich → Biarritz
+LOCATION:Zürich
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  TLS → BIQ\nSource: GlobeAir\nTLS Fri\\\, 25 Dec 2026\\\, 13:30 to BIQ F
- ri\\\, 25 Dec 2026\\\, 14:14 (local time at each airport)\nFlight time: 
- 44 min\nAircraft: Citation Mustang\nFlight number: GAC177V\nFBO: Aviapar
- tner Toulouse SAS\n\nNot confirmed yet: 56% likely to operate. Ask an ad
- visor to hold it for you.\n\nEmpty legs are subject to schedule changes.
- \n\nPhone: +43 7221 727400\nWhatsApp: https://wa.me/437221727400\nEmail:
-  customercare@globeair.com\nBooking / source: https://www.globeair.com/e
- mptylegs/calendar\nEmpty-leg schedules can change or disappear at short 
- notice. Confirm with the operator/broker before making connecting travel
-  plans.
+  ZRH → BIQ\nSource: GlobeAir\nZRH Fri\\\, 25 Dec 2026\\\, 17:05 to BIQ F
+ ri\\\, 25 Dec 2026\\\, 19:02 (local time at each airport)\nFlight time: 
+ 1 h 57\nAircraft: Citation Mustang\nFlight number: GAC177V\nFBO: Jet Avi
+ ation (South)\n\nNot confirmed yet: 22% likely to operate. Ask an adviso
+ r to hold it for you.\n\nEmpty legs are subject to schedule changes.\n\n
+ Phone: +43 7221 727400\nWhatsApp: https://wa.me/437221727400\nEmail: cus
+ tomercare@globeair.com\nBooking / source: https://www.globeair.com/empty
+ legs/calendar\nEmpty-leg schedules can change or disappear at short noti
+ ce. Confirm with the operator/broker before making connecting travel pla
+ ns.
 URL:https://www.globeair.com/emptylegs/calendar
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -31,7 +31,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:02bad7a57c0bf3eafb631bd00baade4ea86fabdb@emptylegs.local
-DTSTAMP:20261223T144419Z
+DTSTAMP:20261223T202217Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Copenhagen Roskilde Airport → Braunschweig Wolfsburg Airport
