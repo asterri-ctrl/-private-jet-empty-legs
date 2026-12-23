@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
 UID:015c6969d160e216319e0de046ee9c5934e0072f@globeair.com
-DTSTAMP:20261223T010011Z
+DTSTAMP:20261223T070004Z
 DTSTART:20261223T121100Z
 DTEND:20261223T135900Z
 SUMMARY:Biarritz → Bournemouth
@@ -31,7 +31,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9aaf77ad27efa8117cdd0c68b256613fd3752b0c@globeair.com
-DTSTAMP:20261223T010011Z
+DTSTAMP:20261223T070004Z
 DTSTART:20261225T123000Z
 DTEND:20261225T131400Z
 SUMMARY:Toulouse → Biarritz
@@ -40,7 +40,7 @@ DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   TLS → BIQ\nSource: GlobeAir\nTLS Fri\\\, 25 Dec 2026\\\, 13:30 to BIQ F
  ri\\\, 25 Dec 2026\\\, 14:14 (local time at each airport)\nFlight time: 
  44 min\nAircraft: Citation Mustang\nFlight number: GAC177V\nFBO: Aviapar
- tner Toulouse SAS\n\nNot confirmed yet: 40% likely to operate. Ask an ad
+ tner Toulouse SAS\n\nNot confirmed yet: 56% likely to operate. Ask an ad
  visor to hold it for you.\n\nEmpty legs are subject to schedule changes.
  \n\nPhone: +43 7221 727400\nWhatsApp: https://wa.me/437221727400\nEmail:
   customercare@globeair.com\nBooking / source: https://www.globeair.com/e
@@ -54,7 +54,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:02bad7a57c0bf3eafb631bd00baade4ea86fabdb@emptylegs.local
-DTSTAMP:20261223T010011Z
+DTSTAMP:20261223T070004Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Copenhagen Roskilde Airport → Braunschweig Wolfsburg Airport
