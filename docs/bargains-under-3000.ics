@@ -7,44 +7,8 @@ X-WR-CALNAME:Empty Legs · Europe ≤ €3k
 X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
-UID:33af177d72281d40988d317560977992af0621fc@emptylegs.local
-DTSTAMP:20261224T065720Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Leipzig Halle Airport → Poitiers-Biard Airport
-LOCATION:Leipzig Halle Airport
-DESCRIPTION:Price: €1\,650\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: EDDP → LFBI\nSource: PrivJet\nPrice shown by Pri
- vJet includes its stated service fee. Confirm live availability before b
- ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
- leg schedules can change or disappear at short notice. Confirm with the 
- operator/broker before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:7beb7e0efcc5ac11b0be5d25186ed28164315415@emptylegs.local
-DTSTAMP:20261224T065720Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Friedrichshafen Airport → Grenoble-Isere Airport
-LOCATION:Friedrichshafen Airport
-DESCRIPTION:Price: €2\,585\nAircraft: Phenom 300\nCapacity: 7 passengers\
- nAirports: EDNY → LFLS\nSource: PrivJet\nPrice shown by PrivJet includes
-  its stated service fee. Confirm live availability before booking.\nBook
- ing / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedules
-  can change or disappear at short notice. Confirm with the operator/brok
- er before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:ce77fb420bca33143a09f15b27f561cd8687a28b@emptylegs.local
-DTSTAMP:20261224T065720Z
+DTSTAMP:20261224T143943Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Salzburg Airport → Memmingen Allgau Airport
@@ -61,18 +25,39 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:79980bad24f47ea645d5d1e00862c69309eee35f@emptylegs.local
-DTSTAMP:20261224T065720Z
+UID:e5f1ed2161ac3f23d27c1703f8ccb8d9eb369ce6@emptylegs.local
+DTSTAMP:20261224T143943Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Samedan Airport → Nice-Cote d'Azur Airport
+LOCATION:Samedan Airport
+DESCRIPTION:Price: €1\,839\nAircraft: King Air 200GT\nCapacity: 8 passeng
+ ers\nAirports: LSZS → LFMN\nSource: PrivJet\nPrice shown by PrivJet incl
+ udes its stated service fee. Confirm live availability before booking.\n
+ Booking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg sched
+ ules can change or disappear at short notice. Confirm with the operator/
+ broker before making connecting travel plans.
+URL:https://www.privjet.net/en/empty-legs
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:953e4ee37a1b69281a6701b8ebe5ebafecc5ab79@emptylegs.local
+DTSTAMP:20261224T143943Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:Memmingen Allgau Airport → Sion Airport
-LOCATION:Memmingen Allgau Airport
-DESCRIPTION:Price: €2\,145\nAircraft: Phenom 300\nCapacity: 8 passengers\
- nAirports: EDJA → LSGS\nSource: PrivJet\nPrice shown by PrivJet includes
-  its stated service fee. Confirm live availability before booking.\nBook
- ing / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedules
-  can change or disappear at short notice. Confirm with the operator/brok
- er before making connecting travel plans.
+SUMMARY:Friedrichshafen → Sion
+LOCATION:Friedrichshafen
+DESCRIPTION:Price: €2\,585\nAircraft: Embraer Phenom 300 Total price €2\,
+ 145 incl. 10% service fee Price subject to operator confirmation Sat\, D
+ ecember 26 Friedrichshafen Airport EDNY · Friedrichshafen → — Grenoble-I
+ sere Airport LFLS · Grenoble/Saint-Geoirs Phenom 300\nCapacity: 7 passen
+ gers\nAirports: EDNY → LSGS\nSource: PrivJet\nPrice shown by PrivJet inc
+ ludes its stated service fee. Confirm live availability before booking.\
+ nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg sche
+ dules can change or disappear at short notice. Confirm with the operator
+ /broker before making connecting travel plans.
 URL:https://www.privjet.net/en/empty-legs
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -80,7 +65,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:67288e983561ef93ceeff4c6200789f98891d5ab@emptylegs.local
-DTSTAMP:20261224T065720Z
+DTSTAMP:20261224T143943Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Mengen-Hohentengen Airport → Sion Airport
@@ -97,8 +82,44 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:e4e650999e3bd387103c51de3bfa6befa27b0ba2@emptylegs.local
+DTSTAMP:20261224T143943Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Nice-Cote d'Azur Airport → Samedan Airport
+LOCATION:Nice-Cote d'Azur Airport
+DESCRIPTION:Price: €1\,839\nAircraft: King Air 200GT\nCapacity: 8 passeng
+ ers\nAirports: LFMN → LSZS\nSource: PrivJet\nPrice shown by PrivJet incl
+ udes its stated service fee. Confirm live availability before booking.\n
+ Booking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg sched
+ ules can change or disappear at short notice. Confirm with the operator/
+ broker before making connecting travel plans.
+URL:https://www.privjet.net/en/empty-legs
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3b27d2248616c9acdbeb2cdd64edd4a02475c32b@emptylegs.local
+DTSTAMP:20261224T143943Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Geneva Cointrin International Airport → Paris-Le Bourget Airport
+LOCATION:Geneva Cointrin International Airport
+DESCRIPTION:Price: €2\,820\nAircraft: Pilatus PC-12\nCapacity: 8 passenge
+ rs\nAirports: LSGG → LFPB\nSource: PrivJet\nPrice shown by PrivJet inclu
+ des its stated service fee. Confirm live availability before booking.\nB
+ ooking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedu
+ les can change or disappear at short notice. Confirm with the operator/b
+ roker before making connecting travel plans.
+URL:https://www.privjet.net/en/empty-legs
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:2aa6ceb8eae84cd61e701fc3f4550a0d4a2df92b@emptylegs.local
-DTSTAMP:20261224T065720Z
+DTSTAMP:20261224T143943Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Zurich Airport → Innsbruck Airport
