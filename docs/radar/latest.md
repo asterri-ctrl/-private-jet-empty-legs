@@ -1,13 +1,12 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-24 06:09 UTC · public web sources only_
+_Updated 2026-12-24 15:39 UTC · public web sources only_
 
 ## AI / DC
 
 - [Danske Bank Nordic Outlook: AI Infrastructure and Resilient Demand Drive Global Economic Growth - FF News](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zWHBCUXVIcGExTUZITUI4SmtBVUZiMzlWMjFnbU9FWnZIRFNGdjV3V2dEVVRSZVhpYzYzYU9mUFhpSVIyVFFrUnVZa0Z4c1JIMzV6SlNBYUJhb1JkU1VTOGVlbUtHTkNZNlU4NHZ0eUpPYm5zbHhEcVVFRXhnUUk?oc=5) · 2026-12-07 — FF News
 - [Telecom news: GlobalConnect, Project BRIDGE, Sequans, AT&T, Ericsson - TelecomLead](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVU8zN0NZUzNkXzVwaUVYUXZrTkRwMHpOOWRQaUR3eWFPckt4NFhsWTFULVBFREFiWVBXbHJPcXZoZno1RXlHZ1pmMGxpY1NqbUZVTTlHYnNhbkNkcXV4bmdMemd3M2M2cjF0Q21yVW1RbGxXc0QwbEZZVHFlZHNWMy1SQ3FEYnhCZEZsVGRNWW5IWmJNcTZnT01PVG5ZdHfSAacBQVVfeXFMUDdJeEdfcjhvRm5tTHZLak5vcUxVcHYxVWtvYTNBSHJ0eW9ZOFJLMUJOcWNxNmthd2MtcWNZLVhiTHhvaGo3OHlvX3ZjMkVhLXF5UFdIa1lDOXREMFNNRG1PcjlLdnBLWDNlU2M4eEpuaXJUcG1xVElUOVQyeEFBY2dGT2htSy1iRF9fQlNMRFFCX29vR1RwSnpDZ1YxYjRrX3ZzRk9sZms?oc=5) · 2026-12-04 — TelecomLead
 - [GlobalConnect beefs up Norwegian fiber network with 446km of new routes - Data Center Dynamics](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUERRa3k2QWhuaWNKSTBBbGgwMW9sRWtaQmhlY20yU3ZpWFF4ejZjY3FyZ0NXSnhsYVRHTFVIM3p3cDExNW90SjRTb1cycmhVRkRpdV9RenlxRUROV0FrUGd6WWx0WjB2MUc2eEZ0WXhYNmhlcGthbkU5Z2hCSHF5QVQ5SWJXUDVvVEcxaGtGVzhRMVJPOFA0cjQ2MGhIMzRWSV9ta25oYlV5MmtrX1ZMRUNQY2phdw?oc=5) · 2026-12-03 — Data Center Dynamics
-- [Nordic Outlook: Growth at different speeds - Danske Bank](https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHZsMUZzTHJoekFoYUR3R2dScEJLNVJ4S0R3ODk3cjVWenE3dmhUUFpzUGo2dldobjRvVTBlQUtQOFhEOFNUbXFYRTNObDROZ0NJLWpjaVB0ZjU5NG5jcVZGcHNhSGo5TU5BSXlJN2F6WUVtblZNSHg0aFk1V3k3ZmZB?oc=5) · 2026-12-03 — Danske Bank
 
 ## Telecom
 
@@ -19,4 +18,3 @@ _Updated 2026-12-24 06:09 UTC · public web sources only_
 - [EdgeConneX enters Finland with €3b investment - Institutional Real Estate, Inc.](https://news.google.com/rss/articles/CBMid0FVX3lxTFBOMDJVdTA5QWljOHFpVTl5Tk9fUXk2dUR2U1BzTFlQTTlaSzNaa3VzMkI5ckR5LTJFMVZDTHhTN0luT1RfV3FKYk1panhIM2IzRFF3SUJxRFdMUW9iSzhya1pPYzExSTlrbUNpNjd3dFFhcl9YVnBR?oc=5) · 2026-12-09 — Institutional Real Estate, Inc.
 - [EdgeConneX Enters Finland with €3 Billion Investment in Vaasa Data Center Campus - Business Wire](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR2dKa0czTGduaERSRVB5TkJDeVY0cnhfbk9yWWpzZ3ZNc29oVXd3YWlDVFRYUDIxaTF2dUtpQUx0SDhLY1F0aFZJQmhGcmNKQWR0ZHVXczI1S192STJtaHg4OU1VYlE5bWxMVDJRclNoV3ByZUExNVkxN2VCeWVEOVZ1S1lQbDhlZDdVRElfRzAtXzdmRzkzU0tQZ3VDS2FBM3pydHMtYzNkNGFjRlMtcDIwSU9tU3hBNFNTMWVXd0J4X3Y1TzdtNjlDZVV0OThlbklGMExVVG9GYWVKOUE?oc=5) · 2026-12-09 — Business Wire
 - [EdgeConneX Announces €3 Billion Investment In Finland Data Center Campus To Support AI And Cloud Infrastructure - Pulse 2.0](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaEt2bGdrZHJZMjRWOGEwUlJ6cmFPaUZPZXU5NW5zYkwwVkFrUzB6WFhyQUVNWkN1OWljRlhXWkZsTnZtUTNjdXAwZXFOT3IzdWdiWTZXZm1IQVNWWURVT2tycXNXOXNRa2trcXZYWHNaRjNDa3J5bGZiWnlxVkpEbXVPNEI0VzlhUFZRNy1DWTN0Ui1rSWFwZGlIUUZYVGRDUTFRM1oxeVlsNkZ0SlRKZ2xuZ1ExTXhMVGhDRFlaQzBwN0prMndGanF4RQ?oc=5) · 2026-12-09 — Pulse 2.0
-- [GlobalConnect strengthens its fiber network in Norway with 446 kilometers of new routes - Mynewsdesk](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT2FRVUc1bTFIUGJ6MnB1MGpSWnZPTkRQZjkwT0MzNlFKclMxb3FGbEVSTjdWVGVkWnlqa1VRRl96ZkM1SlNkbmtIUjN0TEthdmJaZkZ5bEZ6aE45QWh3S0ZXQldrMkpBV3FVMlMxalpPM3lQdjFZQloyTlRmcXBMdWl6dXhSTHA4NEFTQmZTZWNBeVZRaXIzX1UxU2hDSkNsdFZIYzNuaERHcXFpY2NRX3ZzQ3hPbFd2Qy00WF9tN2ZXODdqWkFNcEdZTnFqLXkxY0NaSk85TXlBaW1vSmVvSUY2V1I?oc=5) · 2026-12-03 — Mynewsdesk
