@@ -7,44 +7,8 @@ X-WR-CALNAME:Empty Legs · Riviera / Italy / Alps
 X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
-UID:jetfly-18813@emptylegs.local
-DTSTAMP:20261225T064923Z
-DTSTART:20261225T113000Z
-DTEND:20261225T121000Z
-SUMMARY:Saint Étienne de Saint Geoirs → Geneva
-LOCATION:Saint Étienne de Saint Geoirs
-DESCRIPTION:Aircraft: PC-12\nAirports: LFLS → LSGG\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-EVE. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:21f738ebdb3e0ee402438dffbfcb292bf24a3738@emptylegs.local
-DTSTAMP:20261225T064923Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Zurich Airport → Ostrava Leos Janacek Airport
-LOCATION:Zurich Airport
-DESCRIPTION:Price: €1\,683\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: LSZH → LKMT\nSource: PrivJet\nPrice shown by Pri
- vJet includes its stated service fee. Confirm live availability before b
- ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
- leg schedules can change or disappear at short notice. Confirm with the 
- operator/broker before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:jetfly-18843@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261226T135000Z
 DTEND:20261226T150500Z
 SUMMARY:Dresden → Salzburg
@@ -62,7 +26,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18917@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261226T150000Z
 DTEND:20261226T165000Z
 SUMMARY:Cannes → Salzburg
@@ -80,7 +44,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ce77fb420bca33143a09f15b27f561cd8687a28b@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Salzburg Airport → Memmingen Allgau Airport
@@ -98,7 +62,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18842@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261226T090000Z
 DTEND:20261226T103000Z
 SUMMARY:Salzburg → St. Stephan
@@ -116,7 +80,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18836@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261226T120000Z
 DTEND:20261226T124000Z
 SUMMARY:Geneva → Lausanne
@@ -134,7 +98,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18839@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261226T114000Z
 DTEND:20261226T130000Z
 SUMMARY:Saanen → Chateauroux
@@ -152,7 +116,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18868@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261226T133000Z
 DTEND:20261226T144000Z
 SUMMARY:Saanen → Nice
@@ -170,7 +134,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18845@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261226T092000Z
 DTEND:20261226T111500Z
 SUMMARY:Lausanne → Dresden
@@ -188,7 +152,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18840@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261226T080000Z
 DTEND:20261226T090000Z
 SUMMARY:Lausanne → Saint Moritz
@@ -205,8 +169,26 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:22a918e5647f34dcdbcad8b51776c461ae6d9d1f@emptylegs.local
+DTSTAMP:20261225T142752Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Zurich Airport → Eelde Airport
+LOCATION:Zurich Airport
+DESCRIPTION:Price: €1\,540\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: LSZH → EHGG\nSource: PrivJet\nPrice shown by Pri
+ vJet includes its stated service fee. Confirm live availability before b
+ ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
+ leg schedules can change or disappear at short notice. Confirm with the 
+ operator/broker before making connecting travel plans.
+URL:https://www.privjet.net/en/empty-legs
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:e5f1ed2161ac3f23d27c1703f8ccb8d9eb369ce6@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Samedan Airport → Nice-Cote d'Azur Airport
@@ -224,7 +206,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18977@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261226T114500Z
 DTEND:20261226T124000Z
 SUMMARY:Saint Moritz → Mulhouse
@@ -242,20 +224,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:953e4ee37a1b69281a6701b8ebe5ebafecc5ab79@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Friedrichshafen → Sion
 LOCATION:Friedrichshafen
-DESCRIPTION:Price: €2\,585\nAircraft: Embraer Phenom 300 Total price €2\,
- 145 incl. 10% service fee Price subject to operator confirmation Sat\, J
- anuary 2 Zurich Airport LSZH · Zurich → — Innsbruck Airport LOWI · Innsb
- ruck Pilatus PC12 NGX\nCapacity: 6 passengers\nAirports: EDNY → LSGS\nSo
- urce: PrivJet\nPrice shown by PrivJet includes its stated service fee. C
- onfirm live availability before booking.\nBooking / source: https://www.
- privjet.net/en/empty-legs\nEmpty-leg schedules can change or disappear a
- t short notice. Confirm with the operator/broker before making connectin
- g travel plans.
+DESCRIPTION:Price: $2\,530\nAircraft: Embraer Phenom 300 Total price €2\,
+ 145 incl. 10% service fee Price subject to operator confirmation Tue\, D
+ ecember 29 Saanen Airfield LSGK · Saanen → — Cannes-Mandelieu Airport LF
+ MD · Cannes Pilatus PC-12\nCapacity: 8 passengers\nAirports: EDNY → LSGS
+ \nSource: PrivJet\nPrice shown by PrivJet includes its stated service fe
+ e. Confirm live availability before booking.\nBooking / source: https://
+ www.privjet.net/en/empty-legs\nEmpty-leg schedules can change or disappe
+ ar at short notice. Confirm with the operator/broker before making conne
+ cting travel plans.
 URL:https://www.privjet.net/en/empty-legs
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -263,7 +245,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:67288e983561ef93ceeff4c6200789f98891d5ab@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Mengen-Hohentengen Airport → Sion Airport
@@ -281,7 +263,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18867@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261227T073000Z
 DTEND:20261227T090000Z
 SUMMARY: Saint-Tropez → La Seu d'Urgell
@@ -299,7 +281,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18888@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261228T103000Z
 DTEND:20261228T120000Z
 SUMMARY:Salzburg → Sion
@@ -317,7 +299,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18887@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261228T075000Z
 DTEND:20261228T100500Z
 SUMMARY:Geneva → Guernsey
@@ -335,7 +317,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18957@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261228T120000Z
 DTEND:20261228T131500Z
 SUMMARY:Bratislava → Salzburg
@@ -353,7 +335,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e4e650999e3bd387103c51de3bfa6befa27b0ba2@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Nice-Cote d'Azur Airport → Samedan Airport
@@ -370,35 +352,13 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:4df0222fbc5b5c40605a19b34e00158f01731789@globeair.com
-DTSTAMP:20261225T064923Z
-DTSTART:20261229T082300Z
-DTEND:20261229T095400Z
-SUMMARY:Milan Linate → Budapest
-LOCATION:Milan Linate
-DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  LIN → BUD\nSource: GlobeAir\nLIN Tue\\\, 29 Dec 2026\\\, 09:23 to BUD T
- ue\\\, 29 Dec 2026\\\, 10:54 (local time at each airport)\nFlight time: 
- 1 h 31\nAircraft: Citation Mustang\nFlight number: GAC837V\nFBO: AviaVIP
- \n\nNot confirmed yet: 15% likely to operate. Ask an advisor to hold it 
- for you.\n\nEmpty legs are subject to schedule changes.\n\nPhone: +43 72
- 21 727400\nWhatsApp: https://wa.me/437221727400\nEmail: customercare@glo
- beair.com\nBooking / source: https://www.globeair.com/emptylegs/calendar
- \nEmpty-leg schedules can change or disappear at short notice. Confirm w
- ith the operator/broker before making connecting travel plans.
-URL:https://www.globeair.com/emptylegs/calendar
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:183f70919276ce8f71eaac11a4ea03415adec47e@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Geneva Cointrin International Airport → Memmingen Allgau Airport
 LOCATION:Geneva Cointrin International Airport
-DESCRIPTION:Price: $2\,651\nAircraft: Phenom 300\nCapacity: 9 passengers\
+DESCRIPTION:Price: $2\,649\nAircraft: Phenom 300\nCapacity: 9 passengers\
  nAirports: LSGG → EDJA\nSource: PrivJet\nPrice shown by PrivJet includes
   its stated service fee. Confirm live availability before booking.\nBook
  ing / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedules
@@ -411,7 +371,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18921@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261229T070000Z
 DTEND:20261229T092000Z
 SUMMARY:Saanen → Cambridge
@@ -428,26 +388,8 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:460b2662e5e32fef806ce9374a57fe482da7b974@emptylegs.local
-DTSTAMP:20261225T064923Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Saanen Airfield → Cannes-Mandelieu Airport
-LOCATION:Saanen Airfield
-DESCRIPTION:Price: $2\,640\nAircraft: Pilatus PC-12\nCapacity: 8 passenge
- rs\nAirports: LSGK → LFMD\nSource: PrivJet\nPrice shown by PrivJet inclu
- des its stated service fee. Confirm live availability before booking.\nB
- ooking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedu
- les can change or disappear at short notice. Confirm with the operator/b
- roker before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:jetfly-18952@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261230T111500Z
 DTEND:20261230T123000Z
 SUMMARY:Nice → Payerne
@@ -465,7 +407,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18972@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261230T130000Z
 DTEND:20261230T150500Z
 SUMMARY:Salzburg → Cannes
@@ -482,26 +424,8 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:65dbeae243171a7a0681ba3e5e900883e8063630@emptylegs.local
-DTSTAMP:20261225T064923Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Vienna International Airport → Zagreb Airport
-LOCATION:Vienna International Airport
-DESCRIPTION:Price: $2\,651\nAircraft: Citation CJ2+\nCapacity: 7 passenge
- rs\nAirports: LOWW → LDZA\nSource: PrivJet\nPrice shown by PrivJet inclu
- des its stated service fee. Confirm live availability before booking.\nB
- ooking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedu
- les can change or disappear at short notice. Confirm with the operator/b
- roker before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:jetfly-18953@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20261230T090000Z
 DTEND:20261230T111000Z
 SUMMARY:Saanen → London
@@ -519,7 +443,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18997@emptylegs.local
-DTSTAMP:20261225T064923Z
+DTSTAMP:20261225T142752Z
 DTSTART:20270101T141000Z
 DTEND:20270101T150000Z
 SUMMARY:Saanen → Chambéry
@@ -531,6 +455,24 @@ DESCRIPTION:Aircraft: PC-12\nAirports: LSGK → LFLB\nSource: Jetfly\nJetfl
  t notice. Confirm with the operator/broker before making connecting trav
  el plans.
 URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2aa6ceb8eae84cd61e701fc3f4550a0d4a2df92b@emptylegs.local
+DTSTAMP:20261225T142752Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Zurich Airport → Innsbruck Airport
+LOCATION:Zurich Airport
+DESCRIPTION:Price: €2\,585\nAircraft: Pilatus PC12 NGX\nCapacity: 6 passe
+ ngers\nAirports: LSZH → LOWI\nSource: PrivJet\nPrice shown by PrivJet in
+ cludes its stated service fee. Confirm live availability before booking.
+ \nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg sch
+ edules can change or disappear at short notice. Confirm with the operato
+ r/broker before making connecting travel plans.
+URL:https://www.privjet.net/en/empty-legs
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
