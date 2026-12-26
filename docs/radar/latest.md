@@ -1,6 +1,6 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-26 20:05 UTC · public web sources only_
+_Updated 2026-12-26 23:38 UTC · public web sources only_
 
 ## AI / DC
 
@@ -15,4 +15,3 @@ _Updated 2026-12-26 20:05 UTC · public web sources only_
 - [EdgeConneX enters Finland with €3b investment - Institutional Real Estate, Inc.](https://news.google.com/rss/articles/CBMid0FVX3lxTFBOMDJVdTA5QWljOHFpVTl5Tk9fUXk2dUR2U1BzTFlQTTlaSzNaa3VzMkI5ckR5LTJFMVZDTHhTN0luT1RfV3FKYk1panhIM2IzRFF3SUJxRFdMUW9iSzhya1pPYzExSTlrbUNpNjd3dFFhcl9YVnBR?oc=5) · 2026-12-09 — Institutional Real Estate, Inc.
 - [EdgeConneX Enters Finland with €3 Billion Investment in Vaasa Data Center Campus - Business Wire](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR2dKa0czTGduaERSRVB5TkJDeVY0cnhfbk9yWWpzZ3ZNc29oVXd3YWlDVFRYUDIxaTF2dUtpQUx0SDhLY1F0aFZJQmhGcmNKQWR0ZHVXczI1S192STJtaHg4OU1VYlE5bWxMVDJRclNoV3ByZUExNVkxN2VCeWVEOVZ1S1lQbDhlZDdVRElfRzAtXzdmRzkzU0tQZ3VDS2FBM3pydHMtYzNkNGFjRlMtcDIwSU9tU3hBNFNTMWVXd0J4X3Y1TzdtNjlDZVV0OThlbklGMExVVG9GYWVKOUE?oc=5) · 2026-12-09 — Business Wire
 - [EdgeConneX Announces €3 Billion Investment In Finland Data Center Campus To Support AI And Cloud Infrastructure - Pulse 2.0](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaEt2bGdrZHJZMjRWOGEwUlJ6cmFPaUZPZXU5NW5zYkwwVkFrUzB6WFhyQUVNWkN1OWljRlhXWkZsTnZtUTNjdXAwZXFOT3IzdWdiWTZXZm1IQVNWWURVT2tycXNXOXNRa2trcXZYWHNaRjNDa3J5bGZiWnlxVkpEbXVPNEI0VzlhUFZRNy1DWTN0Ui1rSWFwZGlIUUZYVGRDUTFRM1oxeVlsNkZ0SlRKZ2xuZ1ExTXhMVGhDRFlaQzBwN0prMndGanF4RQ?oc=5) · 2026-12-09 — Pulse 2.0
-- [Swedish pension funds’ telecom company Arelion still earns millions in Russia - AMWatch](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zYThfSVVMd1p2bU5lUm9OdDhGZlQ0MGtHcGtqVHk4cHhZSFZkaXVKWENEcDFmUDNCcVJBdmxWUnB3ZExzUUdIWVZTcHl2NlZHazhseHFNeURBczRlVjU0Zy1haHE?oc=5) · 2026-12-07 — AMWatch
