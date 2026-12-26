@@ -8,9 +8,9 @@ X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
 UID:jetfly-18843@emptylegs.local
-DTSTAMP:20261226T040852Z
-DTSTART:20261226T135000Z
-DTEND:20261226T150500Z
+DTSTAMP:20261226T111106Z
+DTSTART:20261226T150500Z
+DTEND:20261226T162000Z
 SUMMARY:Dresden → Salzburg
 LOCATION:Dresden
 DESCRIPTION:Aircraft: PC-12\nAirports: EDDC → LOWS\nSource: Jetfly\nJetfl
@@ -25,44 +25,8 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:jetfly-18917@emptylegs.local
-DTSTAMP:20261226T040852Z
-DTSTART:20261226T101500Z
-DTEND:20261226T120000Z
-SUMMARY:Cannes → St. Johann Tirol
-LOCATION:Cannes
-DESCRIPTION:Aircraft: PC-12\nAirports: LFMD → LOIJ\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-YEA. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:jetfly-19036@emptylegs.local
-DTSTAMP:20261226T040852Z
-DTSTART:20261226T094500Z
-DTEND:20261226T102000Z
-SUMMARY: Saint-Tropez → Nice
-LOCATION: Saint-Tropez
-DESCRIPTION:Aircraft: PC-12\nAirports: LFTZ → LFMN\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-RJD. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:d38d6bcf6324bd3852047d288c478020a55561e0@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Budapest Ferenc Liszt International Airport → Vienna Internationa
@@ -81,7 +45,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ce77fb420bca33143a09f15b27f561cd8687a28b@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Salzburg Airport → Memmingen Allgau Airport
@@ -98,134 +62,8 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:jetfly-18842@emptylegs.local
-DTSTAMP:20261226T040852Z
-DTSTART:20261226T090000Z
-DTEND:20261226T103000Z
-SUMMARY:Salzburg → St. Stephan
-LOCATION:Salzburg
-DESCRIPTION:Aircraft: PC-12\nAirports: LOWS → LSTS\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-KBD. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:jetfly-18836@emptylegs.local
-DTSTAMP:20261226T040852Z
-DTSTART:20261226T120000Z
-DTEND:20261226T124000Z
-SUMMARY:Geneva → Lausanne
-LOCATION:Geneva
-DESCRIPTION:Aircraft: PC-12\nAirports: LSGG → LSGL\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-RDS. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:jetfly-18839@emptylegs.local
-DTSTAMP:20261226T040852Z
-DTSTART:20261226T114000Z
-DTEND:20261226T130000Z
-SUMMARY:Saanen → Chateauroux
-LOCATION:Saanen
-DESCRIPTION:Aircraft: PC-12\nAirports: LSGK → LFLX\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-FUK. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:jetfly-18868@emptylegs.local
-DTSTAMP:20261226T040852Z
-DTSTART:20261226T133000Z
-DTEND:20261226T144000Z
-SUMMARY:Saanen → Nice
-LOCATION:Saanen
-DESCRIPTION:Aircraft: PC-12\nAirports: LSGK → LFMN\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-RJD. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:jetfly-18845@emptylegs.local
-DTSTAMP:20261226T040852Z
-DTSTART:20261226T103500Z
-DTEND:20261226T123000Z
-SUMMARY:Lausanne → Dresden
-LOCATION:Lausanne
-DESCRIPTION:Aircraft: PC-12\nAirports: LSGL → EDDC\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-TWD. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:jetfly-18840@emptylegs.local
-DTSTAMP:20261226T040852Z
-DTSTART:20261226T080000Z
-DTEND:20261226T090000Z
-SUMMARY:Lausanne → Saint Moritz
-LOCATION:Lausanne
-DESCRIPTION:Aircraft: PC-12\nAirports: LSGL → LSZS\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-GEM. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:22a918e5647f34dcdbcad8b51776c461ae6d9d1f@emptylegs.local
-DTSTAMP:20261226T040852Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Zurich Airport → Eelde Airport
-LOCATION:Zurich Airport
-DESCRIPTION:Price: €1\,540\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: LSZH → EHGG\nSource: PrivJet\nPrice shown by Pri
- vJet includes its stated service fee. Confirm live availability before b
- ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
- leg schedules can change or disappear at short notice. Confirm with the 
- operator/broker before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:e5f1ed2161ac3f23d27c1703f8ccb8d9eb369ce6@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Samedan Airport → Nice-Cote d'Azur Airport
@@ -242,26 +80,8 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:jetfly-18977@emptylegs.local
-DTSTAMP:20261226T040852Z
-DTSTART:20261226T114500Z
-DTEND:20261226T124000Z
-SUMMARY:Saint Moritz → Mulhouse
-LOCATION:Saint Moritz
-DESCRIPTION:Aircraft: PC-12\nAirports: LSZS → LFSB\nSource: Jetfly\nJetfl
- y/Fly7 published empty leg. Aircraft registration: OH-PBL. Confirm live 
- availability directly with Jetfly.\nBooking / source: https://empty-legs
- .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://empty-legs.jetfly.com/watched
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:jetfly-19034@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20261226T151000Z
 DTEND:20261226T162500Z
 SUMMARY:Bratislava → Salzburg
@@ -279,7 +99,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:953e4ee37a1b69281a6701b8ebe5ebafecc5ab79@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Friedrichshafen → Sion
@@ -300,7 +120,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:67288e983561ef93ceeff4c6200789f98891d5ab@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Mengen-Hohentengen Airport → Sion Airport
@@ -318,7 +138,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18867@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20261227T073000Z
 DTEND:20261227T090000Z
 SUMMARY: Saint-Tropez → La Seu d'Urgell
@@ -336,7 +156,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18888@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20261228T103000Z
 DTEND:20261228T120000Z
 SUMMARY:Salzburg → Sion
@@ -354,7 +174,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18887@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20261228T075000Z
 DTEND:20261228T100500Z
 SUMMARY:Geneva → Guernsey
@@ -372,7 +192,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18957@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20261228T120000Z
 DTEND:20261228T131500Z
 SUMMARY:Bratislava → Salzburg
@@ -390,7 +210,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:6a6b171f6911d6f52166b0e5894da0d1a79862eb@globeair.com
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20261228T162200Z
 DTEND:20261228T165200Z
 SUMMARY:Sion → Milan Linate
@@ -399,7 +219,7 @@ DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   SIR → LIN\nSource: GlobeAir\nSIR Mon\\\, 28 Dec 2026\\\, 17:22 to LIN M
  on\\\, 28 Dec 2026\\\, 17:52 (local time at each airport)\nFlight time: 
  30 min\nAircraft: Citation Mustang\nFlight number: GAC857N\nFBO: Alpine 
- Jet Service\n\nNot confirmed yet: 45% likely to operate. Ask an advisor 
+ Jet Service\n\nNot confirmed yet: 62% likely to operate. Ask an advisor 
  to hold it for you.\n\nEmpty legs are subject to schedule changes.\n\nPh
  one: +43 7221 727400\nWhatsApp: https://wa.me/437221727400\nEmail: custo
  mercare@globeair.com\nBooking / source: https://www.globeair.com/emptyle
@@ -413,7 +233,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e4e650999e3bd387103c51de3bfa6befa27b0ba2@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Nice-Cote d'Azur Airport → Samedan Airport
@@ -430,8 +250,26 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jetfly-19046@emptylegs.local
+DTSTAMP:20261226T111106Z
+DTSTART:20261229T070000Z
+DTEND:20261229T080500Z
+SUMMARY:Salzburg → Saint Moritz
+LOCATION:Salzburg
+DESCRIPTION:Aircraft: PC-12\nAirports: LOWS → LSZS\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-KBD. Confirm live 
+ availability directly with Jetfly.\nBooking / source: https://empty-legs
+ .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
+ t notice. Confirm with the operator/broker before making connecting trav
+ el plans.
+URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:183f70919276ce8f71eaac11a4ea03415adec47e@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Geneva Cointrin International Airport → Memmingen Allgau Airport
@@ -449,7 +287,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18921@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20261229T070000Z
 DTEND:20261229T092000Z
 SUMMARY:Saanen → Cambridge
@@ -467,7 +305,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18952@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20261230T111500Z
 DTEND:20261230T123000Z
 SUMMARY:Nice → Payerne
@@ -485,7 +323,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:19a099f8d92e8fee21103659620fe7b9fb248e93@globeair.com
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20261230T121300Z
 DTEND:20261230T142400Z
 SUMMARY:Milan Linate → Bournemouth
@@ -507,7 +345,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18972@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20261230T130000Z
 DTEND:20261230T150500Z
 SUMMARY:Salzburg → Cannes
@@ -525,7 +363,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18953@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20261230T090000Z
 DTEND:20261230T111000Z
 SUMMARY:Saanen → London
@@ -542,8 +380,26 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jetfly-19047@emptylegs.local
+DTSTAMP:20261226T111106Z
+DTSTART:20261230T100000Z
+DTEND:20261230T110000Z
+SUMMARY:Saint Moritz → Salzburg
+LOCATION:Saint Moritz
+DESCRIPTION:Aircraft: PC-12\nAirports: LSZS → LOWS\nSource: Jetfly\nJetfl
+ y/Fly7 published empty leg. Aircraft registration: OH-KBD. Confirm live 
+ availability directly with Jetfly.\nBooking / source: https://empty-legs
+ .jetfly.com/watched\nEmpty-leg schedules can change or disappear at shor
+ t notice. Confirm with the operator/broker before making connecting trav
+ el plans.
+URL:https://empty-legs.jetfly.com/watched
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jetfly-18997@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20270101T141000Z
 DTEND:20270101T150000Z
 SUMMARY:Saanen → Chambéry
@@ -561,7 +417,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19042@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20270102T181000Z
 DTEND:20270102T195000Z
 SUMMARY:London → Geneva
@@ -579,7 +435,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19043@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20270102T110500Z
 DTEND:20270102T131000Z
 SUMMARY:Reading → Geneva
@@ -597,7 +453,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19041@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20270102T113500Z
 DTEND:20270102T122500Z
 SUMMARY:Milano → Saanen
@@ -615,7 +471,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19040@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART:20270102T113500Z
 DTEND:20270102T130000Z
 SUMMARY:Lausanne → Brussels
@@ -633,7 +489,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2aa6ceb8eae84cd61e701fc3f4550a0d4a2df92b@emptylegs.local
-DTSTAMP:20261226T040852Z
+DTSTAMP:20261226T111106Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Zurich Airport → Innsbruck Airport

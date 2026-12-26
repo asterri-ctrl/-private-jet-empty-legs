@@ -7,23 +7,19 @@ X-WR-CALNAME:Empty Legs · Nordics
 X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
-UID:57a3802ffaecba9cbbb24aa43ecd3ac7a29caf2a@globeair.com
-DTSTAMP:20261226T040852Z
-DTSTART:20261226T074500Z
-DTEND:20261226T084900Z
-SUMMARY:Rennes → Biarritz
-LOCATION:Rennes
-DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  RNS → BIQ\nSource: GlobeAir\nRNS Sat\\\, 26 Dec 2026\\\, 08:45 to BIQ S
- at\\\, 26 Dec 2026\\\, 09:49 (local time at each airport)\nFlight time: 
- 1 h 04\nAircraft: Citation Mustang\nFlight number: GAC177V\nFBO: Air Oue
- st Assistance\n\nBook now: https://fly.globeair.com/el/57a3802f\n\nEmpty
-  legs are subject to schedule changes.\n\nPhone: +43 7221 727400\nWhatsA
- pp: https://wa.me/437221727400\nEmail: customercare@globeair.com\nBookin
- g / source: https://fly.globeair.com/el/57a3802f\nEmpty-leg schedules ca
- n change or disappear at short notice. Confirm with the operator/broker 
- before making connecting travel plans.
-URL:https://fly.globeair.com/el/57a3802f
+UID:02bad7a57c0bf3eafb631bd00baade4ea86fabdb@emptylegs.local
+DTSTAMP:20261226T111106Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Copenhagen Roskilde Airport → Braunschweig Wolfsburg Airport
+LOCATION:Copenhagen Roskilde Airport
+DESCRIPTION:Price: $2\,649\nAircraft: Phenom 300\nCapacity: 8 passengers\
+ nAirports: EKRK → EDVE\nSource: PrivJet\nPrice shown by PrivJet includes
+  its stated service fee. Confirm live availability before booking.\nBook
+ ing / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedules
+  can change or disappear at short notice. Confirm with the operator/brok
+ er before making connecting travel plans.
+URL:https://www.privjet.net/en/empty-legs
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
