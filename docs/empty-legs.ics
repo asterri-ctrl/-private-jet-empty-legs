@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
 UID:953e4ee37a1b69281a6701b8ebe5ebafecc5ab79@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Friedrichshafen → Sion
@@ -29,7 +29,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:67288e983561ef93ceeff4c6200789f98891d5ab@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Mengen-Hohentengen Airport → Sion Airport
@@ -47,7 +47,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9d20153989c6153ff6018da8f61f5850cccec04b@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Zurich Airport → Nice-Cote d'Azur Airport
@@ -64,40 +64,16 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:3964dbf687048185bf33124879a31cdf082310ca@globeair.com
-DTSTAMP:20261227T134653Z
-DTSTART:20261228T081000Z
-DTEND:20261228T104000Z
-SUMMARY:London Biggin Hill → Warsaw
-LOCATION:London Biggin Hill
-DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  BQH → WAW\nSource: GlobeAir\nBQH Mon\\\, 28 Dec 2026\\\, 08:10 to WAW M
- on\\\, 28 Dec 2026\\\, 11:40 (local time at each airport)\nFlight time: 
- 2 h 30\nAircraft: Citation Mustang\nFlight number: GAC296C\nFBO: Jetex (
- former Signature)\n\nPrice: EUR 1\\\,290 for 1 passenger\\\, EUR 1\\\,29
- 0 for 4 passengers\nRegular price: EUR 23\\\,300 (94% off)\nBook now: ht
- tps://fly.globeair.com/el/3964dbf6\n\nEmpty legs are subject to schedule
-  changes.\n\nPhone: +43 7221 727400\nWhatsApp: https://wa.me/43722172740
- 0\nEmail: customercare@globeair.com\nBooking / source: https://fly.globe
- air.com/el/3964dbf6\nEmpty-leg schedules can change or disappear at shor
- t notice. Confirm with the operator/broker before making connecting trav
- el plans.
-URL:https://fly.globeair.com/el/3964dbf6
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:169413c1c673b5aedb434928b4a8c3483d5645ae@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261228T130600Z
-DTEND:20261228T140900Z
+DTEND:20261228T145500Z
 SUMMARY:Budapest → Linz
 LOCATION:Budapest
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   BUD → LNZ\nSource: GlobeAir\nBUD Mon\\\, 28 Dec 2026\\\, 14:06 to LNZ M
- on\\\, 28 Dec 2026\\\, 15:09 (local time at each airport)\nFlight time: 
- 1 h 03\nAircraft: Citation Mustang\nFlight number: GAC532E\nFBO: Celebi 
+ on\\\, 28 Dec 2026\\\, 15:55 (local time at each airport)\nFlight time: 
+ 1 h 49\nAircraft: Citation Mustang\nFlight number: GAC532E\nFBO: Celebi 
  Gh Terminal\n\nPrice: EUR 1\\\,290 for 1 passenger\\\, EUR 1\\\,290 for 
  4 passengers\nRegular price: EUR 8\\\,600 (85% off)\nBook now: https://f
  ly.globeair.com/el/169413c1\n\nEmpty legs are subject to schedule change
@@ -113,7 +89,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:02bad7a57c0bf3eafb631bd00baade4ea86fabdb@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Copenhagen Roskilde Airport → Braunschweig Wolfsburg Airport
@@ -131,15 +107,15 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c89db0f7c85c70683d7a7cb30437188a6c87fec0@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261228T063100Z
-DTEND:20261228T065700Z
+DTEND:20261228T065200Z
 SUMMARY:Hamburg → Bremen
 LOCATION:Hamburg
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   HAM → BRE\nSource: GlobeAir\nHAM Mon\\\, 28 Dec 2026\\\, 07:31 to BRE M
- on\\\, 28 Dec 2026\\\, 07:57 (local time at each airport)\nFlight time: 
- 26 min\nAircraft: Citation Mustang\nFlight number: GAC636Z\nFBO: Executi
+ on\\\, 28 Dec 2026\\\, 07:52 (local time at each airport)\nFlight time: 
+ 21 min\nAircraft: Citation Mustang\nFlight number: GAC636Z\nFBO: Executi
  ve Handling Hamburg\n\nBook now: https://fly.globeair.com/el/c89db0f7\n\
  nEmpty legs are subject to schedule changes.\n\nPhone: +43 7221 727400\n
  WhatsApp: https://wa.me/437221727400\nEmail: customercare@globeair.com\n
@@ -153,15 +129,15 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:499ab5959ad2d16e6986aba05a59e911b9a28d6c@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261228T120300Z
-DTEND:20261228T125200Z
+DTEND:20261228T125000Z
 SUMMARY:London City → Paris Le Bourget
 LOCATION:London City
 DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   LCY → LBG\nSource: GlobeAir\nLCY Mon\\\, 28 Dec 2026\\\, 12:03 to LBG M
- on\\\, 28 Dec 2026\\\, 13:52 (local time at each airport)\nFlight time: 
- 49 min\nAircraft: Citation Mustang\nFlight number: GAC871K\nFBO: Lcy Jet
+ on\\\, 28 Dec 2026\\\, 13:50 (local time at each airport)\nFlight time: 
+ 47 min\nAircraft: Citation Mustang\nFlight number: GAC871K\nFBO: Lcy Jet
   Centre\n\nPrice: EUR 1\\\,290 for 1 passenger\\\, EUR 1\\\,290 for 4 pa
  ssengers\nRegular price: EUR 5\\\,700 (77% off)\nBook now: https://fly.g
  lobeair.com/el/499ab595\n\nEmpty legs are subject to schedule changes.\n
@@ -176,7 +152,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19069@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261228T110000Z
 DTEND:20261228T115500Z
 SUMMARY:Ajaccio → Nice
@@ -194,7 +170,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f04127e3a70127fbaaa5c5b540ce5e77080804a6@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Vaclav Havel Airport → Berlin Brandenburg Airport
@@ -212,7 +188,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18888@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261228T103000Z
 DTEND:20261228T120000Z
 SUMMARY:Salzburg → Sion
@@ -230,7 +206,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18887@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261228T075000Z
 DTEND:20261228T100500Z
 SUMMARY:Geneva → Guernsey
@@ -248,7 +224,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19067@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261228T125000Z
 DTEND:20261228T140000Z
 SUMMARY:Geneva → Paris
@@ -266,7 +242,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19070@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261228T145500Z
 DTEND:20261228T160500Z
 SUMMARY:Sion → Clermont Ferrand
@@ -284,7 +260,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2dae90b301dd52b1ec69ee5194f2a82fb4ebe9b3@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261228T162500Z
 DTEND:20261228T174700Z
 SUMMARY:Sion → Linz
@@ -293,21 +269,22 @@ DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   SIR → LNZ\nSource: GlobeAir\nSIR Mon\\\, 28 Dec 2026\\\, 17:25 to LNZ M
  on\\\, 28 Dec 2026\\\, 18:47 (local time at each airport)\nFlight time: 
  1 h 22\nAircraft: Citation Mustang\nFlight number: GAC546B\nFBO: Alpine 
- Jet Service\n\nNot confirmed yet: 49% likely to operate. Ask an advisor 
- to hold it for you.\n\nEmpty legs are subject to schedule changes.\n\nPh
- one: +43 7221 727400\nWhatsApp: https://wa.me/437221727400\nEmail: custo
- mercare@globeair.com\nBooking / source: https://www.globeair.com/emptyle
- gs/calendar\nEmpty-leg schedules can change or disappear at short notice
- . Confirm with the operator/broker before making connecting travel plans
- .
-URL:https://www.globeair.com/emptylegs/calendar
+ Jet Service\n\nPrice: EUR 1\\\,290 for 1 passenger\\\, EUR 1\\\,290 for 
+ 4 passengers\nRegular price: EUR 8\\\,450 (85% off)\nBook now: https://f
+ ly.globeair.com/el/2dae90b3\n\nEmpty legs are subject to schedule change
+ s.\n\nPhone: +43 7221 727400\nWhatsApp: https://wa.me/437221727400\nEmai
+ l: customercare@globeair.com\nBooking / source: https://fly.globeair.com
+ /el/2dae90b3\nEmpty-leg schedules can change or disappear at short notic
+ e. Confirm with the operator/broker before making connecting travel plan
+ s.
+URL:https://fly.globeair.com/el/2dae90b3
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2b87f382c8b8269f8287c1232821f32bf5526839@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261228T082600Z
 DTEND:20261228T094700Z
 SUMMARY:Verona → Montpellier
@@ -330,7 +307,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f5f19285bf45ca65bfdd50adee369c75b81e9a8c@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261228T061000Z
 DTEND:20261228T072300Z
 SUMMARY:Zürich → Rome
@@ -354,7 +331,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b501cc71ff6ac83bbb71901c4d46f18f6adbc547@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261229T185200Z
 DTEND:20261229T202000Z
 SUMMARY:Figari → Zürich
@@ -376,7 +353,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f9c107e7fc8c305e68c507128260df0265ea0341@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261229T115500Z
 DTEND:20261229T122700Z
 SUMMARY:Lübeck → Hannover
@@ -398,7 +375,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18922@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261229T153000Z
 DTEND:20261229T172500Z
 SUMMARY:Figari → Clermont Ferrand
@@ -416,7 +393,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e4e650999e3bd387103c51de3bfa6befa27b0ba2@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Nice-Cote d'Azur Airport → Samedan Airport
@@ -434,7 +411,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e392510ba3f03140f9329db6a73d0b43d426218a@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Bolzano Airport → Samedan Airport
@@ -452,7 +429,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19046@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261229T070000Z
 DTEND:20261229T080500Z
 SUMMARY:Salzburg → Saint Moritz
@@ -470,7 +447,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:183f70919276ce8f71eaac11a4ea03415adec47e@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Geneva Cointrin International Airport → Memmingen Allgau Airport
@@ -488,7 +465,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18921@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261229T070000Z
 DTEND:20261229T092000Z
 SUMMARY:Saanen → Cambridge
@@ -506,7 +483,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4c671c270f2d71198ae22bb7c3c44c2065e872b8@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261229T081100Z
 DTEND:20261229T095400Z
 SUMMARY:Turin → Budapest
@@ -528,7 +505,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18951@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261230T132000Z
 DTEND:20261230T140000Z
 SUMMARY:Albacete → Valencia
@@ -546,7 +523,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18952@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261230T111500Z
 DTEND:20261230T123000Z
 SUMMARY:Nice → Payerne
@@ -564,7 +541,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18953@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261230T082000Z
 DTEND:20261230T103000Z
 SUMMARY:Saanen → London
@@ -582,7 +559,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19047@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261230T100000Z
 DTEND:20261230T110000Z
 SUMMARY:Saint Moritz → Salzburg
@@ -600,7 +577,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:75f12382e8895ca0a256d7757a1c23d33ebde4c9@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261230T084900Z
 DTEND:20261230T105400Z
 SUMMARY:Montpellier → Cranfield
@@ -622,8 +599,30 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:17c58023831067e5e77ecb6d3fa11f74ef2a5696@globeair.com
+DTSTAMP:20261227T184026Z
+DTSTART:20261230T150100Z
+DTEND:20261230T154200Z
+SUMMARY:Milan Malpensa → Venice
+LOCATION:Milan Malpensa
+DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
+  MXP → VCE\nSource: GlobeAir\nMXP Wed\\\, 30 Dec 2026\\\, 16:01 to VCE W
+ ed\\\, 30 Dec 2026\\\, 16:42 (local time at each airport)\nFlight time: 
+ 41 min\nAircraft: Citation Mustang\nFlight number: GAC422K\nFBO: AviaVIP
+ \n\nNot confirmed yet: 41% likely to operate. Ask an advisor to hold it 
+ for you.\n\nEmpty legs are subject to schedule changes.\n\nPhone: +43 72
+ 21 727400\nWhatsApp: https://wa.me/437221727400\nEmail: customercare@glo
+ beair.com\nBooking / source: https://www.globeair.com/emptylegs/calendar
+ \nEmpty-leg schedules can change or disappear at short notice. Confirm w
+ ith the operator/broker before making connecting travel plans.
+URL:https://www.globeair.com/emptylegs/calendar
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:d27e36683b3631a30baaf5555c07f92838bdcb21@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261230T133500Z
 DTEND:20261230T145400Z
 SUMMARY:Annecy → Brussels
@@ -646,7 +645,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:26ced8c183bfe6f54f7b55f8c03b8c280da4f1cd@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261230T132000Z
 DTEND:20261230T135500Z
 SUMMARY:Olbia → Cagliari
@@ -668,7 +667,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c7c70ac65f425d31842bb15418f1fac5d3660514@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261230T114700Z
 DTEND:20261230T125800Z
 SUMMARY:Poprad → Linz
@@ -690,7 +689,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:96d40a509d70f4660c9ebfddbde1610d7374b6e5@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261230T123000Z
 DTEND:20261230T142400Z
 SUMMARY:Zürich → Bournemouth
@@ -713,7 +712,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0d0b077e19eace87cad3eaa3cad82ae7d01834f2@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261231T060600Z
 DTEND:20261231T072200Z
 SUMMARY:Groningen → Paris Le Bourget
@@ -734,30 +733,8 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:17c58023831067e5e77ecb6d3fa11f74ef2a5696@globeair.com
-DTSTAMP:20261227T134653Z
-DTSTART:20261231T064100Z
-DTEND:20261231T072200Z
-SUMMARY:Milan Malpensa → Venice
-LOCATION:Milan Malpensa
-DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
-  MXP → VCE\nSource: GlobeAir\nMXP Thu\\\, 31 Dec 2026\\\, 07:41 to VCE T
- hu\\\, 31 Dec 2026\\\, 08:22 (local time at each airport)\nFlight time: 
- 41 min\nAircraft: Citation Mustang\nFlight number: GAC422K\nFBO: AviaVIP
- \n\nNot confirmed yet: 25% likely to operate. Ask an advisor to hold it 
- for you.\n\nEmpty legs are subject to schedule changes.\n\nPhone: +43 72
- 21 727400\nWhatsApp: https://wa.me/437221727400\nEmail: customercare@glo
- beair.com\nBooking / source: https://www.globeair.com/emptylegs/calendar
- \nEmpty-leg schedules can change or disappear at short notice. Confirm w
- ith the operator/broker before making connecting travel plans.
-URL:https://www.globeair.com/emptylegs/calendar
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:68d0637ae6ea11f78235a03309214248c738a04a@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20261231T170800Z
 DTEND:20261231T175500Z
 SUMMARY:Lamezia → Naples
@@ -779,7 +756,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-18997@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270101T142500Z
 DTEND:20270101T150000Z
 SUMMARY:Geneva → Chambéry
@@ -797,7 +774,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2fba503913489d32739981eb0d5c16f0b5146703@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270102T013600Z
 DTEND:20270102T030700Z
 SUMMARY:Amsterdam → Bolzano
@@ -806,12 +783,12 @@ DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
   AMS → BZO\nSource: GlobeAir\nAMS Sat\\\, 2 Jan 2027\\\, 02:36 to BZO Sa
  t\\\, 2 Jan 2027\\\, 04:07 (local time at each airport)\nFlight time: 1 
  h 31\nAircraft: Citation Mustang\nFlight number: GAC454S\nFBO: Jet Aviat
- ion\n\nNot confirmed yet: 10% likely to operate. Ask an advisor to hold 
- it for you.\n\nEmpty legs are subject to schedule changes.\n\nPhone: +43
-  7221 727400\nWhatsApp: https://wa.me/437221727400\nEmail: customercare@
- globeair.com\nBooking / source: https://www.globeair.com/emptylegs/calen
- dar\nEmpty-leg schedules can change or disappear at short notice. Confir
- m with the operator/broker before making connecting travel plans.
+ ion\n\nNot confirmed yet: 5% likely to operate. Ask an advisor to hold i
+ t for you.\n\nEmpty legs are subject to schedule changes.\n\nPhone: +43 
+ 7221 727400\nWhatsApp: https://wa.me/437221727400\nEmail: customercare@g
+ lobeair.com\nBooking / source: https://www.globeair.com/emptylegs/calend
+ ar\nEmpty-leg schedules can change or disappear at short notice. Confirm
+  with the operator/broker before making connecting travel plans.
 URL:https://www.globeair.com/emptylegs/calendar
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -819,7 +796,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:72f57681cb4f6b3b9ef3379f33f3849406014fbd@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270102T142600Z
 DTEND:20270102T155500Z
 SUMMARY:Comiso → Olbia
@@ -841,7 +818,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:92925ca97ce7b4315d576eedc1499a8611c46b1f@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270102T101700Z
 DTEND:20270102T115400Z
 SUMMARY:Chambéry → Dinard
@@ -864,7 +841,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19042@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270102T181000Z
 DTEND:20270102T195000Z
 SUMMARY:London → Geneva
@@ -882,7 +859,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19043@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270102T110500Z
 DTEND:20270102T131000Z
 SUMMARY:Reading → Geneva
@@ -900,7 +877,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19068@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270102T180000Z
 DTEND:20270102T191000Z
 SUMMARY:Paris → Geneva
@@ -918,7 +895,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19041@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270102T113500Z
 DTEND:20270102T122000Z
 SUMMARY:Milano → Saanen
@@ -936,7 +913,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:942a03d39f391dc00eda631f4d70c42ea3be1dc9@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270102T090800Z
 DTEND:20270102T095700Z
 SUMMARY:Linz → Bolzano
@@ -958,7 +935,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9ca8dafafe852881fc5ea4d2d5670e046bb00a05@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270102T085700Z
 DTEND:20270102T095700Z
 SUMMARY:Linz → St.Moritz - Samedan
@@ -980,7 +957,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19040@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270102T113500Z
 DTEND:20270102T130000Z
 SUMMARY:Lausanne → Brussels
@@ -998,7 +975,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2aa6ceb8eae84cd61e701fc3f4550a0d4a2df92b@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Zurich Airport → Innsbruck Airport
@@ -1016,7 +993,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:87c3e16640bfc8811c6b539b2cb0b34dd5edb949@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270102T154800Z
 DTEND:20270102T165000Z
 SUMMARY:Nice → Zürich
@@ -1039,7 +1016,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f40aea6bb2bd4b1f58012c15664f45371d35ea0f@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270102T091000Z
 DTEND:20270102T115200Z
 SUMMARY:Venice → Alicante
@@ -1061,7 +1038,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f7c34d8a0fb92b350142fb82e409303c1891a441@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270102T080200Z
 DTEND:20270102T095500Z
 SUMMARY:Warsaw → Innsbruck
@@ -1083,7 +1060,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d03b2ba5b8b285186dba26985f1571fa0510d6c7@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270102T101400Z
 DTEND:20270102T105500Z
 SUMMARY:Zürich → Verona
@@ -1105,8 +1082,30 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:f65c582db3154d89df93d61c393cba095b650881@globeair.com
+DTSTAMP:20261227T184026Z
+DTSTART:20270103T144400Z
+DTEND:20270103T153900Z
+SUMMARY:Berlin → Nürnberg
+LOCATION:Berlin
+DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
+  BER → NUE\nSource: GlobeAir\nBER Sun\\\, 3 Jan 2027\\\, 15:44 to NUE Su
+ n\\\, 3 Jan 2027\\\, 16:39 (local time at each airport)\nFlight time: 55
+  min\nAircraft: Citation Mustang\nFlight number: GAC122U\nFBO: Execujet 
+ Europe\n\nNot confirmed yet: 10% likely to operate. Ask an advisor to ho
+ ld it for you.\n\nEmpty legs are subject to schedule changes.\n\nPhone: 
+ +43 7221 727400\nWhatsApp: https://wa.me/437221727400\nEmail: customerca
+ re@globeair.com\nBooking / source: https://www.globeair.com/emptylegs/ca
+ lendar\nEmpty-leg schedules can change or disappear at short notice. Con
+ firm with the operator/broker before making connecting travel plans.
+URL:https://www.globeair.com/emptylegs/calendar
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:c0a6ebf713ae503e9e6bbf0aef0d567670120761@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270103T104400Z
 DTEND:20270103T115700Z
 SUMMARY:Chambéry → Salzburg
@@ -1129,7 +1128,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19074@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270103T120000Z
 DTEND:20270103T140000Z
 SUMMARY:London → Lausanne
@@ -1147,7 +1146,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19076@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270103T123000Z
 DTEND:20270103T142000Z
 SUMMARY:Rotterdam → Annemasse
@@ -1165,7 +1164,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9e7c8013885fa59758f5a7e26f9db7e431d5db0d@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Chambery Savoie Mont Blanc Airport → Geneva Cointrin Internationa
@@ -1184,7 +1183,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19078@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270103T063000Z
 DTEND:20270103T082000Z
 SUMMARY:Clermont Ferrand → Figari
@@ -1201,8 +1200,30 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:fc1c9f8780b460199629d8e53277abaa65ce9e6f@globeair.com
+DTSTAMP:20261227T184026Z
+DTSTART:20270103T170500Z
+DTEND:20270103T175400Z
+SUMMARY:Milan Linate → Perugia
+LOCATION:Milan Linate
+DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
+  LIN → PEG\nSource: GlobeAir\nLIN Sun\\\, 3 Jan 2027\\\, 18:05 to PEG Su
+ n\\\, 3 Jan 2027\\\, 18:54 (local time at each airport)\nFlight time: 49
+  min\nAircraft: Citation Mustang\nFlight number: GAC220W\nFBO: AviaVIP\n
+ \nNot confirmed yet: 10% likely to operate. Ask an advisor to hold it fo
+ r you.\n\nEmpty legs are subject to schedule changes.\n\nPhone: +43 7221
+  727400\nWhatsApp: https://wa.me/437221727400\nEmail: customercare@globe
+ air.com\nBooking / source: https://www.globeair.com/emptylegs/calendar\n
+ Empty-leg schedules can change or disappear at short notice. Confirm wit
+ h the operator/broker before making connecting travel plans.
+URL:https://www.globeair.com/emptylegs/calendar
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jetfly-19077@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270103T170000Z
 DTEND:20270103T192500Z
 SUMMARY:Naples → Geneva
@@ -1220,7 +1241,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jetfly-19075@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270103T080000Z
 DTEND:20270103T094500Z
 SUMMARY:Porto → Paris
@@ -1238,7 +1259,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:55be76fca4ba4563575383e9dfc7c6305f31174d@globeair.com
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART:20270103T074400Z
 DTEND:20270103T085400Z
 SUMMARY:Luxembourg → Tours
@@ -1259,8 +1280,31 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:d8811bdd0be9bfc260726155beefe71f27f035c1@globeair.com
+DTSTAMP:20261227T184026Z
+DTSTART:20270103T142600Z
+DTEND:20270103T145400Z
+SUMMARY:Montpellier → Perpignan
+LOCATION:Montpellier
+DESCRIPTION:Aircraft: Citation Mustang\nCapacity: 4 passengers\nAirports:
+  MPL → PGF\nSource: GlobeAir\nMPL Sun\\\, 3 Jan 2027\\\, 15:26 to PGF Su
+ n\\\, 3 Jan 2027\\\, 15:54 (local time at each airport)\nFlight time: 28
+  min\nAircraft: Citation Mustang\nFlight number: GAC706Q\nFBO: AVIAPARTN
+ ER Montpellier SAS\n\nNot confirmed yet: 10% likely to operate. Ask an a
+ dvisor to hold it for you.\n\nEmpty legs are subject to schedule changes
+ .\n\nPhone: +43 7221 727400\nWhatsApp: https://wa.me/437221727400\nEmail
+ : customercare@globeair.com\nBooking / source: https://www.globeair.com/
+ emptylegs/calendar\nEmpty-leg schedules can change or disappear at short
+  notice. Confirm with the operator/broker before making connecting trave
+ l plans.
+URL:https://www.globeair.com/emptylegs/calendar
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:cd1e4932d4a13ee46e05df881484a389d734ac09@emptylegs.local
-DTSTAMP:20261227T134653Z
+DTSTAMP:20261227T184026Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Stuttgart Airport → Munich Airport
