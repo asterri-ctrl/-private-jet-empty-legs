@@ -1,6 +1,6 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-27 15:16 UTC · public web sources only_
+_Updated 2026-12-27 20:37 UTC · public web sources only_
 
 ## AI / DC
 
