@@ -7,44 +7,8 @@ X-WR-CALNAME:Empty Legs · Europe ≤ €3k
 X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
-UID:7beb7e0efcc5ac11b0be5d25186ed28164315415@emptylegs.local
-DTSTAMP:20261226T203712Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Friedrichshafen Airport → Grenoble-Isere Airport
-LOCATION:Friedrichshafen Airport
-DESCRIPTION:Price: €2\,585\nAircraft: Phenom 300\nCapacity: 7 passengers\
- nAirports: EDNY → LFLS\nSource: PrivJet\nPrice shown by PrivJet includes
-  its stated service fee. Confirm live availability before booking.\nBook
- ing / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedules
-  can change or disappear at short notice. Confirm with the operator/brok
- er before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:e5f1ed2161ac3f23d27c1703f8ccb8d9eb369ce6@emptylegs.local
-DTSTAMP:20261226T203712Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Samedan Airport → Nice-Cote d'Azur Airport
-LOCATION:Samedan Airport
-DESCRIPTION:Price: €1\,839\nAircraft: King Air 200GT\nCapacity: 8 passeng
- ers\nAirports: LSZS → LFMN\nSource: PrivJet\nPrice shown by PrivJet incl
- udes its stated service fee. Confirm live availability before booking.\n
- Booking / source: https://www.privjet.net/en/empty-legs\nEmpty-leg sched
- ules can change or disappear at short notice. Confirm with the operator/
- broker before making connecting travel plans.
-URL:https://www.privjet.net/en/empty-legs
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:67288e983561ef93ceeff4c6200789f98891d5ab@emptylegs.local
-DTSTAMP:20261226T203712Z
+DTSTAMP:20261227T001723Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Mengen-Hohentengen Airport → Sion Airport
@@ -61,8 +25,26 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ef6fa50127a8460b0968f64f227a1da6ed055d1b@emptylegs.local
+DTSTAMP:20261227T001723Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Chambery-Savoie Airport → Mengen-Hohentengen Airport
+LOCATION:Chambery-Savoie Airport
+DESCRIPTION:Price: €2\,970\nAircraft: Phenom 300E\nCapacity: 9 passengers
+ \nAirports: LFLB → EDTM\nSource: PrivJet\nPrice shown by PrivJet include
+ s its stated service fee. Confirm live availability before booking.\nBoo
+ king / source: https://www.privjet.net/en/empty-legs\nEmpty-leg schedule
+ s can change or disappear at short notice. Confirm with the operator/bro
+ ker before making connecting travel plans.
+URL:https://www.privjet.net/en/empty-legs
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:798376982c3adf1107d22be182b867771a912603@emptylegs.local
-DTSTAMP:20261226T203712Z
+DTSTAMP:20261227T001723Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Zurich Airport → Nice-Cote d'Azur Airport
@@ -80,7 +62,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e4e650999e3bd387103c51de3bfa6befa27b0ba2@emptylegs.local
-DTSTAMP:20261226T203712Z
+DTSTAMP:20261227T001723Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Nice-Cote d'Azur Airport → Samedan Airport
@@ -98,7 +80,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2aa6ceb8eae84cd61e701fc3f4550a0d4a2df92b@emptylegs.local
-DTSTAMP:20261226T203712Z
+DTSTAMP:20261227T001723Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Zurich Airport → Innsbruck Airport
