@@ -7,14 +7,14 @@ X-WR-CALNAME:Empty Legs · Europe ≤ €3k
 X-PUBLISHED-TTL:PT30M
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 BEGIN:VEVENT
-UID:f1baaa091ef710b1a73371f74386123bca879660@emptylegs.local
-DTSTAMP:20261229T115524Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Lubeck Blankensee Airport → Hannover Airport
-LOCATION:Lubeck Blankensee Airport
-DESCRIPTION:Price: €1\,705\nAircraft: Cessna Citation Mustang\nCapacity: 
- 4 passengers\nAirports: EDHL → EDDV\nSource: PrivJet\nPrice shown by Pri
+UID:243e24fadf5c76f58b98243f18cff4daa0cda6a1@emptylegs.local
+DTSTAMP:20261229T193107Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Bolzano Airport → Linz Airport
+LOCATION:Bolzano Airport
+DESCRIPTION:Price: €1\,804\nAircraft: Cessna Citation Mustang\nCapacity: 
+ 4 passengers\nAirports: LIPB → LOWL\nSource: PrivJet\nPrice shown by Pri
  vJet includes its stated service fee. Confirm live availability before b
  ooking.\nBooking / source: https://www.privjet.net/en/empty-legs\nEmpty-
  leg schedules can change or disappear at short notice. Confirm with the 
@@ -26,7 +26,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3b27d2248616c9acdbeb2cdd64edd4a02475c32b@emptylegs.local
-DTSTAMP:20261229T115524Z
+DTSTAMP:20261229T193107Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Geneva Cointrin International Airport → Paris-Le Bourget Airport
@@ -44,7 +44,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2aa6ceb8eae84cd61e701fc3f4550a0d4a2df92b@emptylegs.local
-DTSTAMP:20261229T115524Z
+DTSTAMP:20261229T193107Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Zurich Airport → Innsbruck Airport
