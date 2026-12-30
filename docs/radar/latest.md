@@ -1,6 +1,6 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-29 22:11 UTC · public web sources only_
+_Updated 2026-12-30 06:09 UTC · public web sources only_
 
 ## Telecom
 
