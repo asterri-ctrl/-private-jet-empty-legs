@@ -1,9 +1,7 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2026-12-30 16:43 UTC · public web sources only_
+_Updated 2026-12-30 22:00 UTC · public web sources only_
 
 ## Telecom
 
 - [EdgeConneX makes Finland debut with EUR 3 bln investment in Vaasa campus - Telecompaper](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSkZNajFwY0t5XzZkWUpjZlM4N1R6eXphSWJSZm9zd1Y5WC1wREI0TzRBYm1rRERmc2dMc2xkSDluUk1NZUk3cVFvM0RGNnJMY3VELU5TMi15bXpISzl6VmdEazNlNEF2REVMdm1Xd09faUx5RTlPV0NqODltS3VkRmlnc3dtbnk0NXEyaFhVNHNqdno5cGZWYkpBUWljWHJkSUpGSUtGMld1Tkl0Sk1hNG55M1V3Zw?oc=5) · 2026-12-10 — Telecompaper
-- [EdgeConneX commits €3 billion to data center project in Vaasa, Finland - W.Media](https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDlwMnc0bFZFUVZkcGlPaDMtUW5qYkY0QXNEVW10QTR5UmhXS1g3dU43YVNCWlZ6RG9BeUJEUmdoS044MXI2QkJfUGZQSlJwRkZMaG1SbTBmQTZjcWw1MkFkV2VUVnJNR3NKaHJCc0JIekpPNEc5Wkl1aTFadmZaMm8yUm1aNUQ4N011dmJ5QQ?oc=5) · 2026-12-10 — W.Media
-- [EdgeConneX commits €3 billion to data center campus in Vaasa - ET Datacenters](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOFF6WTZxRi1xM2ZUUEdrck15OE51X0tVcUhteVpfcDE2VG80SV9qS0pieS05SVJpM0ZjRndZQm1XMGt0aGdOeUtSWHN1VG5mMDBWYzRmc1JGVnBGMEVDcTB6cUdFZ3dndER5TUVXRzJ3djRhdENMb1VtaFVpbDhWNW9CbHQwQWp4WWZOdWYtc18tUlFndE1QOWlPRTQxMlNORThsTS1oclh4VTRVY0MtdUFkcHZDMG45NEFaNkRublVQS0VTU1JrS3hhV1BSaEhlei1QdlBiMkjSAd4BQVVfeXFMT2thYzh1WVhrV3lEY3djYU8zb3ZPd2pScjlpY2I5T1ZDeTJoTmtORGdCZEJBZ21qdm1YcEx4dkZfenlwNnZxeW9xT0pRRDNTOTFNQm5Oem5jVFVlRER5eGp1OGRmX0FOekl3Yzk1RzVWV1docTVKcmZRb3VuVmVUeTB2aFlteHJ1T2wwNi1xZHh5THlmMkN3a1kyZERxYmZtdGl6cTRfLVJpUHBBLUItZXRkakdVZWJlbVVVWk5yOEVEV1kxb2FuTUo4a040dDUyX0cxd0MxTlcxNUVRM29B?oc=5) · 2026-12-10 — ET Datacenters
