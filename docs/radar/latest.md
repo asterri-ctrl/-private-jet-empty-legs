@@ -1,7 +1,3 @@
 # Nordic AI / Datacentre / Connectivity Radar
 
-_Updated 2027-01-01 01:22 UTC · public web sources only_
-
-## Telecom
-
-- [EdgeConneX commits €3 billion to data center campus in Vaasa - ET Datacenters](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOFF6WTZxRi1xM2ZUUEdrck15OE51X0tVcUhteVpfcDE2VG80SV9qS0pieS05SVJpM0ZjRndZQm1XMGt0aGdOeUtSWHN1VG5mMDBWYzRmc1JGVnBGMEVDcTB6cUdFZ3dndER5TUVXRzJ3djRhdENMb1VtaFVpbDhWNW9CbHQwQWp4WWZOdWYtc18tUlFndE1QOWlPRTQxMlNORThsTS1oclh4VTRVY0MtdUFkcHZDMG45NEFaNkRublVQS0VTU1JrS3hhV1BSaEhlei1QdlBiMkjSAd4BQVVfeXFMT2thYzh1WVhrV3lEY3djYU8zb3ZPd2pScjlpY2I5T1ZDeTJoTmtORGdCZEJBZ21qdm1YcEx4dkZfenlwNnZxeW9xT0pRRDNTOTFNQm5Oem5jVFVlRER5eGp1OGRmX0FOekl3Yzk1RzVWV1docTVKcmZRb3VuVmVUeTB2aFlteHJ1T2wwNi1xZHh5THlmMkN3a1kyZERxYmZtdGl6cTRfLVJpUHBBLUItZXRkakdVZWJlbVVVWk5yOEVEV1kxb2FuTUo4a040dDUyX0cxd0MxTlcxNUVRM29B?oc=5) · 2026-12-11 — ET Datacenters
+_Updated 2027-01-01 12:42 UTC · public web sources only_
